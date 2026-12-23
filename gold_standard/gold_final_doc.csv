@@ -1,0 +1,801 @@
+﻿sample_id,F1_rd_intensity,F2_specificity,F3_novelty,F4_rd_stage,F5_commercialization_distance,F6_risk_disclosure,F7_digital_transformation,applicability,F1_rd_intensity_source,F2_specificity_source,F3_novelty_source,F4_rd_stage_source,F5_commercialization_distance_source,F6_risk_disclosure_source,F7_digital_transformation_source,applicability_source,fy,sec_code,industry,cell,split,weight_gold
+GS001,5,5,5,5,1.5,4,1.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2022,688010,Optoelectronics,2022_Q5,pilot,27.281
+GS002,5,5,5,5,1,1,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,301511,Batteries,2023_Q4,pilot,28.719
+GS003,5,5,4.5,5,1,4,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,603051,Chemical Products,2023_Q3,pilot,28.75
+GS004,4,5,4,4.5,1,5,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2023,301299,Digital Media,2023_Q2,pilot,28.719
+GS005,5,5,4.5,5,1,4.5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,300507,Auto Parts,2021_Q3,pilot,25.219
+GS006,5,5,5,5,1,4.5,2.0,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A=B,2020,688256,Semiconductors,2020_Q5,pilot,22.281
+GS007,5,4.5,5,5,1,1,3.0,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,2024,600549,Minor Metals,2024_Q2,pilot,29.312
+GS008,5,5,5,5,1,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,000651,Major Home Appliances,2021_Q5,pilot,25.219
+GS009,4.5,4,3,3,,1,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,Both abstained (missing),A=B,A=B,A=B,2020,002686,General Equipment,2020_Q3,pilot,22.281
+GS010,4.5,4,4,4,1,4,2,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,688096,Environmental Governance,2020_Q4,pilot,22.25
+GS011,4.5,4.5,4.5,4,1,1,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,300239,Biological Products,2022_Q2,pilot,27.281
+GS012,5,5,5,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,688227,IT Services II,2024_Q5,pilot,29.344
+GS013,5,5,5,5,1,1.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,000528,Construction Machinery,2024_Q3,pilot,29.344
+GS014,5,5,5,4.5,1,1,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,300737,Decoration Materials,2022_Q3,pilot,27.281
+GS015,5,4.5,4,4,1,1,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,300337,Industrial Metals,2024_Q4,pilot,29.312
+GS016,3,3.5,2,3,,2.5,3,Partially related,A=B,A/B mean (diff 1),A=B,A=B,F5 evidence-sufficiency boundary (missing),A/B midpoint (diff ≥3),A=B,A=B,2021,603233,Pharmaceutical Commerce,2021_Q1,pilot,25.219
+GS017,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,000407,Gas II,2020_Q1,pilot,22.281
+GS018,5,4.5,4,5,1,5,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,688183,Electronic Components,2021_Q4,pilot,25.219
+GS019,5,5,4.5,5,1,3.5,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,300421,General Equipment,2023_Q5,pilot,28.75
+GS020,3.5,2.5,2.5,2.5,,4,3,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2022,301365,Engineering Consulting Services II,2022_Q1,pilot,27.312
+GS021,5,5,5,5,1,4,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,301263,Chemical Pharmaceuticals,2022_Q4,pilot,27.281
+GS022,4.5,4,4,4,1.5,1.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2021,002887,Environmental Governance,2021_Q2,pilot,25.219
+GS023,4,4,3,3.5,2.5,4,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2020,603021,Household Products,2020_Q2,pilot,22.25
+GS024,5,5,5,5,2,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,000002,Real Estate Development,2024_Q1,pilot,29.344
+GS025,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2023,300366,Software Development,2023_Q1,pilot,28.75
+GS026,4.5,4.5,4.5,5,1.5,5,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2022,300563,Telecom Equipment,2022_Q5,pilot,27.281
+GS027,5,5,4,4.5,1,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,300386,Computer Equipment,2023_Q4,pilot,28.719
+GS028,5,5,5,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,002833,Special Equipment,2023_Q3,pilot,28.75
+GS029,5,4.5,4.5,5,1,1,4.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,600970,Specialty Engineering,2023_Q2,pilot,28.719
+GS030,5,5,5,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,600970,Specialty Engineering,2021_Q3,pilot,25.219
+GS031,5,4,4,4.5,1,2.5,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2020,300327,Semiconductors,2020_Q5,pilot,22.281
+GS032,5,5,4,5,1,2.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,601231,Consumer Electronics,2024_Q2,pilot,29.312
+GS033,5,5,5,4.5,1,4.5,2.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,300333,Computer Equipment,2021_Q5,pilot,25.219
+GS034,3,3.5,3.5,4.0,4,1,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),F5 consensus (v1.4),A=B,A=B,A=B,2020,002517,Games II,2020_Q3,pilot,22.281
+GS035,5,5,5,4.5,1,1.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2020,300402,General Equipment,2020_Q4,pilot,22.25
+GS036,3,3,2.5,4,1,1.5,3,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2022,002150,Photovoltaic Equipment,2022_Q2,pilot,27.281
+GS037,5,5,4,5,1,3.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,688619,Computer Equipment,2024_Q5,pilot,29.344
+GS038,3.5,5,5,4.5,3,1,1,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,002253,Software Development,2024_Q3,pilot,29.344
+GS039,4.5,4,4,4.5,1.5,1,1.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2022,002496,Agrochemical Products,2022_Q3,pilot,27.281
+GS040,5,5,5,5,1,3.5,3,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2024,002940,Chemical Pharmaceuticals,2024_Q4,pilot,29.312
+GS041,3,2.5,4,4,2,1.5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,601388,Industrial Metals,2021_Q1,pilot,25.219
+GS042,2.5,2.5,3,2.5,,1,1,Partially related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),F5 evidence-sufficiency boundary (missing),A=B,A=B,applicability midpoint (inconsistent),2020,603098,Specialty Engineering,2020_Q1,pilot,22.281
+GS043,4,4,3,4,1.5,1,1,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2021,001313,Animal Feed,2021_Q4,pilot,25.219
+GS044,5,4.5,4,5,1,4,1.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,688213,Semiconductors,2023_Q5,pilot,28.75
+GS045,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2022,000090,Real Estate Development,2022_Q1,pilot,27.312
+GS046,4,4,4,4,1,2.5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2022,301100,Chemical Products,2022_Q4,pilot,27.281
+GS047,5,5,5,5,1,5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,002204,Special Equipment,2021_Q2,pilot,25.219
+GS048,4.5,4,5,4,2,1,2,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,601611,Infrastructure Construction,2020_Q2,pilot,22.25
+GS049,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2024,688611,Power Grid Equipment,2024_Q1,pilot,29.344
+GS050,5,5,5,5,1,2,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,002286,Agricultural Product Processing,2023_Q1,pilot,28.75
+GS051,5,5,4,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,300486,Automation Equipment,2022_Q5,dev,27.281
+GS052,5,5,4.5,5,1,5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,603666,Automation Equipment,2023_Q4,dev,28.719
+GS053,4,4,4.5,4.5,1,4,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,300893,Auto Parts,2023_Q3,dev,28.75
+GS054,5,4,4,4.5,1,5,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,603811,Chemical Pharmaceuticals,2023_Q2,dev,28.719
+GS055,5,4.5,5,5,1,1.5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,300067,Chemical Products,2021_Q3,dev,25.219
+GS056,5,4,4,4.0,3.5,1,2,R&D-related,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A=B,2020,603308,General Equipment,2020_Q5,dev,22.281
+GS057,4,3,3.5,4,1.5,1,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2024,000955,Textile Manufacturing,2024_Q2,dev,29.312
+GS058,5,5,5,4.5,1.5,2.0,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,applicability midpoint (inconsistent),2021,000100,Optoelectronics,2021_Q5,dev,25.219
+GS059,5,4,4,5,1,5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,002708,Auto Parts,2020_Q3,dev,22.281
+GS060,5,5,5,5,1.5,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2020,000630,Industrial Metals,2020_Q4,dev,22.25
+GS061,4.5,4,3.5,4,1.5,1,3.5,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2022,300735,Consumer Electronics,2022_Q2,dev,27.281
+GS062,5,5,5,5,1,3.5,4,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2024,002483,Special Equipment,2024_Q5,dev,29.344
+GS063,5,5,4.5,4.5,1,3.5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),F5 consensus (v1.4),A/B mean (diff 1),A=B,A=B,2024,688596,Special Equipment,2024_Q3,dev,29.344
+GS064,5,4,3.5,4.5,1.5,3.5,2.5,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2022,300713,Other Power Equipment II,2022_Q3,dev,27.281
+GS065,5,4.5,4.5,4.5,1.5,4,3.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2024,600085,Traditional Chinese Medicine II,2024_Q4,dev,29.312
+GS066,2.5,3,3,3.5,2,2.0,1,Partially related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2021,002746,Animal Husbandry,2021_Q1,dev,25.219
+GS067,4.0,4.5,5,5,1,1,3,R&D-related,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2020,002403,Small Appliances,2020_Q1,dev,22.281
+GS068,5,4.5,4,5,1,1.5,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,002209,Special Equipment,2021_Q4,dev,25.219
+GS069,5,5,4,5,1,2.0,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,300830,Software Development,2023_Q5,dev,28.75
+GS070,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2022,688630,Special Equipment,2022_Q1,dev,27.312
+GS071,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,300832,Medical Devices,2022_Q4,dev,27.281
+GS072,4,3,5,4.5,1,5,1.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,300518,Internet E-commerce,2021_Q2,dev,25.219
+GS073,4,3,2.5,2.0,,1,3,Partially related,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),Both abstained (missing),A=B,A=B,applicability midpoint (inconsistent),2020,603027,Condiments and Fermented Products II,2020_Q2,dev,22.25
+GS074,4,3.5,3.5,4,1.5,3,3,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2024,002461,Non-liquor Beverages,2024_Q1,dev,29.344
+GS075,4.5,4,3.5,4.5,2,1,3.5,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2023,601000,Shipping and Ports,2023_Q1,dev,28.75
+GS076,5,5,4.5,5,1,4,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,688035,Electronic Chemicals II,2022_Q5,dev,27.281
+GS077,5,5,5,5,1,1,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,300633,Medical Devices,2023_Q4,dev,28.719
+GS078,5,4,4,4,1,2.0,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,605166,Chemical Fibers,2023_Q3,dev,28.75
+GS079,5,5,5,5,1,4,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,301216,Plastics,2023_Q2,dev,28.719
+GS080,5,5,4,4.5,1,5,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,301186,Auto Parts,2021_Q3,dev,25.219
+GS081,4,4,4.0,4.5,2,2.0,2,R&D-related,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2020,300095,Special Equipment,2020_Q5,dev,22.281
+GS082,3,3.5,3,4,2,3.5,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,002743,Specialty Engineering,2024_Q2,dev,29.312
+GS083,5,5,5,4.5,1,4.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,688017,Automation Equipment,2021_Q5,dev,25.219
+GS084,4.5,3.5,4,3.5,2,1.5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2020,603316,Semiconductors,2020_Q3,dev,22.281
+GS085,3,5,4,5,2.5,2.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2020,002355,Auto Parts,2020_Q4,dev,22.25
+GS086,5,5,4,5,2,1,4.5,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2022,601611,Infrastructure Construction,2022_Q2,dev,27.281
+GS087,4,4,4,4.0,1.5,4.5,3,R&D-related,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2024,603626,Consumer Electronics,2024_Q5,dev,29.344
+GS088,4.5,4,4,4.5,2,3,1.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2024,920088,Oilfield Services and Engineering,2024_Q3,dev,29.344
+GS089,5,4.5,4,4.5,3,4,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),F5 consensus (v1.4),A=B,A/B mean (diff 1),A=B,2022,300928,Auto Parts,2022_Q3,dev,27.281
+GS090,5,5,5,5,1,4,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,688716,Plastics,2024_Q4,dev,29.312
+GS091,2.5,2.5,2.0,2.0,,1,2.5,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2021,603877,Apparel and Home Textiles,2021_Q1,dev,25.219
+GS092,,,,,,,,Partially related,One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),applicability midpoint (inconsistent),2020,000796,Tourism and Scenic Areas,2020_Q1,dev,22.281
+GS093,4,4,3.5,4,2,1,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,600233,Logistics,2021_Q4,dev,25.219
+GS094,5,5,5,5,1,1,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,688122,Aviation Equipment II,2023_Q5,dev,28.75
+GS095,4,4,3,4,2,1,3,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,600971,Coal Mining,2022_Q1,dev,27.312
+GS096,5,4.5,3.5,4.0,2,3,2.0,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),F5 consensus (v1.4),A=B,A/B midpoint (diff 2),A=B,2022,002802,Chemical Products,2022_Q4,dev,27.281
+GS097,3,4,4,4,1.5,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2021,603917,Auto Parts,2021_Q2,dev,25.219
+GS098,4,3.5,3.5,4.5,1.5,2.0,1.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A/B mean (diff 1),A=B,2020,002626,Food Processing,2020_Q2,dev,22.25
+GS099,3,3,3,3.5,1.5,1,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2024,600660,Auto Parts,2024_Q1,dev,29.344
+GS100,3,3.5,3,4,2,1,3,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2023,600428,Shipping and Ports,2023_Q1,dev,28.75
+GS101,5,5,5,5,1,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2022,300168,IT Services II,2022_Q5,dev,27.281
+GS102,5,5,4,5,1,1.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,600521,Chemical Pharmaceuticals,2023_Q4,dev,28.719
+GS103,5,5,5,4.5,1.5,2.0,1.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,300851,Rail Transit Equipment II,2023_Q3,dev,28.75
+GS104,4.5,3.5,3.5,4.0,2,2.5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A/B mean (diff 1),A=B,A=B,2023,605222,Power Grid Equipment,2023_Q2,dev,28.719
+GS105,5,4.5,4.5,4.5,1.5,4.5,2.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2021,300105,Environmental Protection Equipment II,2021_Q3,dev,25.219
+GS106,4.5,4,3.5,4.0,3,4.5,1,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B midpoint (diff 2),F5 consensus (v1.4),A/B mean (diff 1),A=B,A=B,2020,600645,Medical Devices,2020_Q5,dev,22.281
+GS107,5,4,4.5,4,2,1,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,601866,Shipping and Ports,2024_Q2,dev,29.312
+GS108,4,3.5,3.5,3,3,1,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,F5 consensus (v1.4),A=B,A=B,A=B,2021,300530,Batteries,2021_Q5,dev,25.219
+GS109,3.5,4,3.5,4.5,2,4,2,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,600103,Paper Making,2020_Q3,dev,22.281
+GS110,4,4,3,5,3,4,1,R&D-related,A=B,A=B,A=B,A=B,F5 consensus (v1.4),A=B,A=B,A=B,2020,600038,Aviation Equipment II,2020_Q4,dev,22.25
+GS111,4,4,3,4.5,1,1.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,603023,Auto Parts,2022_Q2,dev,27.281
+GS112,5,5,5,4.5,1.5,4,1.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2024,688166,Chemical Pharmaceuticals,2024_Q5,dev,29.344
+GS113,5,5,5,5,1,2.0,4.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2024,601717,Special Equipment,2024_Q3,dev,29.344
+GS114,3,3.5,2.5,3.5,,2.0,3.5,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),F5 consensus (abstention → missing),A/B midpoint (diff 2),A/B mean (diff 1),A=B,2022,603877,Apparel and Home Textiles,2022_Q3,dev,27.281
+GS115,5,5,5,5,1,1.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,300398,Electronic Chemicals II,2024_Q4,dev,29.312
+GS116,,,,,,,,Partially related,One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),applicability midpoint (inconsistent),2021,000605,Environmental Governance,2021_Q1,dev,25.219
+GS117,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,000761,Ordinary Steel,2020_Q1,dev,22.281
+GS118,3,3.5,3,4,1,1.5,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,002117,Packaging and Printing,2021_Q4,dev,25.219
+GS119,5,4,4,5,1,4.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,600967,Ground Armaments II,2023_Q5,dev,28.75
+GS120,4.5,4.5,3.0,4.5,1.5,1,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,603105,Electric Power,2022_Q1,dev,27.312
+GS121,3,4,3,3,,1,2,R&D-related,A=B,A=B,A=B,A=B,F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2022,600119,Logistics,2022_Q4,dev,27.281
+GS122,3,3,3,3.5,3,1,2.5,Partially related,A=B,A=B,A=B,A/B mean (diff 1),F5 consensus (v1.4),A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2021,600573,Non-liquor Beverages,2021_Q2,dev,25.219
+GS123,4.5,3,4,5,3,3,1,Partially related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,000531,Electric Power,2020_Q2,dev,22.25
+GS124,3,3,3.5,4,1,1,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2024,002481,Agricultural Product Processing,2024_Q1,dev,29.344
+GS125,4,4,4,4,1,1.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,603156,Beverages and Dairy,2023_Q1,dev,28.75
+GS126,4,3.5,3.5,4,2,3.5,2,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,000678,Auto Parts,2022_Q5,dev,27.281
+GS127,4.5,4.5,3.5,4.5,1.5,3,3,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2023,300846,Telecom Services,2023_Q4,dev,28.719
+GS128,3.5,4,4.5,4,2.5,1,1.5,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2023,002753,Rubber,2023_Q3,dev,28.75
+GS129,3,5,4,5,1,3,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,688428,Chemical Pharmaceuticals,2023_Q2,dev,28.719
+GS130,5,4,4,5,3,1.5,4,R&D-related,A=B,A=B,A=B,A=B,F5 consensus (v1.4),A/B mean (diff 1),A=B,A=B,2021,600448,Textile Manufacturing,2021_Q3,dev,25.219
+GS131,4.5,4.5,4,5,1.5,5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,002199,Electronic Components,2020_Q5,dev,22.281
+GS132,3,4,4,4,1,1,3,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2024,601188,Railways and Highways,2024_Q2,dev,29.312
+GS133,5,5,5,4.5,1.5,4,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2021,688057,Environmental Governance,2021_Q5,dev,25.219
+GS134,3.5,4,4,4.5,1.5,2.0,4,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2020,600050,Telecom Services,2020_Q3,dev,22.281
+GS135,5,4.5,4,5,1,5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2020,300139,Precious Metals,2020_Q4,dev,22.25
+GS136,5,5,4.5,5,2,2.0,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,F5 consensus (v1.4),A/B midpoint (diff 2),A=B,A=B,2022,601212,Industrial Metals,2022_Q2,dev,27.281
+GS137,3,4,4,4,1.5,1,3,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2024,300884,Computer Equipment,2024_Q5,dev,29.344
+GS138,5,5,4.5,5,1,4.5,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,000050,Optoelectronics,2024_Q3,dev,29.344
+GS139,5,5,5,5,1,2.5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2022,002189,Military Electronics II,2022_Q3,dev,27.281
+GS140,5,4,4,4.5,1,3,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,300126,General Equipment,2024_Q4,dev,29.312
+GS141,3,3,3,2.5,,1,2.5,Partially related,A=B,A=B,A=B,A/B midpoint (diff ≥3),F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2021,600519,Liquor II,2021_Q1,dev,25.219
+GS142,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,000825,Special Steel II,2020_Q1,dev,22.281
+GS143,5,4,4,5,2,1.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,300234,Decoration Materials,2021_Q4,dev,25.219
+GS144,5,5,5,4.5,1.5,2.0,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2023,603011,Special Equipment,2023_Q5,dev,28.75
+GS145,3,3.5,2.5,4,2,3,3.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2022,001203,Steelmaking Raw Materials,2022_Q1,dev,27.312
+GS146,4.0,4.5,4.5,5,1.5,5,3,R&D-related,A/B midpoint (diff 2),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2022,603969,General Equipment,2022_Q4,dev,27.281
+GS147,4.5,4.5,4,5,1,3,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2021,600006,Commercial Vehicles,2021_Q2,dev,25.219
+GS148,3,3,3,3.5,,1.5,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A/B mean (diff 1),A=B,A=B,2020,600375,Commercial Vehicles,2020_Q2,dev,22.25
+GS149,5,4,4,4.5,1,1.5,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2024,300665,Chemical Products,2024_Q1,dev,29.344
+GS150,3.5,3.5,3,3,,1,2.5,Partially related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,Both abstained (missing),A=B,A/B mean (diff 1),A=B,2023,001309,Semiconductors,2023_Q1,dev,28.75
+GS151,5,5,4.5,4.5,1,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,688202,Medical Services,2022_Q5,dev,27.281
+GS152,3,4,4.5,4,1,2.0,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,301533,Special Equipment,2023_Q4,dev,28.719
+GS153,4,4,3.5,4,1,4.0,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,001234,Apparel and Home Textiles,2023_Q3,dev,28.75
+GS154,5,4,4,4,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,600133,Environmental Governance,2023_Q2,dev,28.719
+GS155,4.5,4.5,3.5,5,1,5,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,300960,Rail Transit Equipment II,2021_Q3,dev,25.219
+GS156,4,3,3.5,3.5,,4,2,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2020,603527,Industrial Metals,2020_Q5,dev,22.281
+GS157,4,3.5,3.5,4.5,1.5,4.0,2,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2024,002190,Auto Parts,2024_Q2,dev,29.312
+GS158,4.5,4,5,4.5,1,2.5,1,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,000859,Plastics,2021_Q5,dev,25.219
+GS159,3,4.5,3.5,4.5,1.5,1,3,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2020,000062,Other Electronics II,2020_Q3,dev,22.281
+GS160,5,4,4,4.5,1,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,300420,General Equipment,2020_Q4,dev,22.25
+GS161,5,4,4.5,4,1,1,4.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2022,300729,Household Products,2022_Q2,dev,27.281
+GS162,5,5,4.5,5,1,4.5,2.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,688567,Batteries,2024_Q5,dev,29.344
+GS163,4,4.5,4,4.5,1,1.5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2024,301008,Home Appliance Components II,2024_Q3,dev,29.344
+GS164,5,4.5,4,4,1,1.5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,300386,Computer Equipment,2022_Q3,dev,27.281
+GS165,3,5,4.5,5,1,4.5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,300449,Computer Equipment,2024_Q4,dev,29.312
+GS166,5,4,4,4.5,1,1,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,002950,Medical Devices,2021_Q1,dev,25.219
+GS167,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,002100,Animal Husbandry,2020_Q1,dev,22.281
+GS168,5,5,5,4.5,1,3,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,300512,Special Equipment,2021_Q4,dev,25.219
+GS169,5,5,5,5,1,1.5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,300070,Environmental Governance,2023_Q5,dev,28.75
+GS170,3,3,2.5,3.5,1,1,3,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2022,300892,Beverages and Dairy,2022_Q1,dev,27.312
+GS171,5,5,5,5,1,4.5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2022,300617,Power Grid Equipment,2022_Q4,dev,27.281
+GS172,1.5,1.5,1.5,1,,1,2,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2021,000564,General Retail,2021_Q2,dev,25.219
+GS173,4,3,3,4,1.5,1,2,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,002810,Chemical Products,2020_Q2,dev,22.25
+GS174,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2024,688362,Semiconductors,2024_Q1,dev,29.344
+GS175,2.5,1.5,2.0,1,,1,2,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2023,600578,Electric Power,2023_Q1,dev,28.75
+GS176,5,5,5,5,1,1.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,603590,Biological Products,2022_Q5,dev,27.281
+GS177,4.5,4,4,4.5,4,2.0,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),F5 consensus (v1.4),A/B midpoint (diff 2),A=B,A=B,2023,603217,Chemical Products,2023_Q4,dev,28.719
+GS178,5,5,5,5,1,2.0,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,603087,Biological Products,2023_Q3,dev,28.75
+GS179,4,3.5,4.5,4,1,4.5,1,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,002213,Semiconductors,2023_Q2,dev,28.719
+GS180,5,4.5,4.5,4.5,1.5,4,1.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2021,603051,Chemical Products,2021_Q3,dev,25.219
+GS181,5,5,5,5,1,4,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,688586,Aviation Equipment II,2020_Q5,dev,22.281
+GS182,3,3.5,3,4,1,1,2,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2024,300591,Apparel and Home Textiles,2024_Q2,dev,29.312
+GS183,5,5,5,5,1,3.0,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2021,600276,Chemical Pharmaceuticals,2021_Q5,dev,25.219
+GS184,3,4,3,3,2.5,1.5,1,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2020,000731,Agrochemical Products,2020_Q3,dev,22.281
+GS185,5,5,5,4.5,1,4,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,688310,Automation Equipment,2020_Q4,dev,22.25
+GS186,4,4,4,4.0,3,1.5,3,R&D-related,A=B,A=B,A=B,A/B midpoint (diff 2),F5 consensus (v1.4),A/B mean (diff 1),A=B,A=B,2022,603277,General Equipment,2022_Q2,dev,27.281
+GS187,3.5,3.5,3.5,4,1.5,3,3,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2024,002243,Cosmetics,2024_Q5,dev,29.344
+GS188,3,4,3.5,4,1,2.0,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2024,301533,Special Equipment,2024_Q3,dev,29.344
+GS189,5,5,5,5,1,4.5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,301095,Software Development,2022_Q3,dev,27.281
+GS190,5,3.5,3.5,4.5,1,3.5,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2024,603980,Chemical Products,2024_Q4,dev,29.312
+GS191,3,3,3,3,3.5,1.5,1.5,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2021,000601,Electric Power,2021_Q1,dev,25.219
+GS192,3,4,3,4.5,1,1,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,300083,General Equipment,2020_Q1,dev,22.281
+GS193,5,5,4,4.5,1,4,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,300469,Software Development,2021_Q4,dev,25.219
+GS194,4,4.5,4,4.5,1,4.5,4,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2023,600410,IT Services II,2023_Q5,dev,28.75
+GS195,3.5,3.5,4.5,4,1,3,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,000530,General Equipment,2022_Q1,dev,27.312
+GS196,4,4,3.5,4.0,2,5,2.5,R&D-related,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,A/B mean (diff 1),A=B,2022,605180,Textile Manufacturing,2022_Q4,dev,27.281
+GS197,3,3,2,4,1.5,4,2,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2021,002437,Chemical Pharmaceuticals,2021_Q2,dev,25.219
+GS198,4,3,2.5,4,1.5,1,1,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,002521,Paper Making,2020_Q2,dev,22.25
+GS199,3,3.5,2.5,4,3,1,4,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2024,002968,Real Estate Services,2024_Q1,dev,29.344
+GS200,4,4,3.5,4,1,1,3,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,002515,Food Processing,2023_Q1,dev,28.75
+GS201,5,5,4,5,1,5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,300741,Chemical Products,2022_Q5,test,27.281
+GS202,4.5,4,4,4.5,2.5,4,2,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2023,002846,Packaging and Printing,2023_Q4,test,28.719
+GS203,5,5,5,5,1.5,1.5,3.0,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,2023,300397,Military Electronics II,2023_Q3,test,28.75
+GS204,4.5,4.5,5,4,1,1.5,2.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,300854,Environmental Governance,2023_Q2,test,28.719
+GS205,5,5,5,5,1,1,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,600764,Marine Equipment II,2021_Q3,test,25.219
+GS206,5,4,4.5,4.5,1,5,1,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,688309,Environmental Protection Equipment II,2020_Q5,test,22.281
+GS207,5,4,3.5,4.5,1.5,4.5,4,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2024,601098,Publishing,2024_Q2,test,29.312
+GS208,5,5,4,5,1,4.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,688511,Military Electronics II,2021_Q5,test,25.219
+GS209,4.5,4,4,4.5,1.5,2.0,2.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A/B mean (diff 1),A=B,2020,300121,Rubber,2020_Q3,test,22.281
+GS210,4,3.5,3,3.5,2,2.0,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2020,002757,Special Equipment,2020_Q4,test,22.25
+GS211,3,3.5,3,4.0,1.5,4,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A=B,2022,300903,Electronic Components,2022_Q2,test,27.281
+GS212,5,5,4,5,1,5,3.0,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,2024,600118,Aerospace Equipment II,2024_Q5,test,29.344
+GS213,5,5,5,5,1,1,4.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,300229,Software Development,2024_Q3,test,29.344
+GS214,5,4,5,4.5,1,1.5,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2022,002073,Special Equipment,2022_Q3,test,27.281
+GS215,5,4.5,4,5,1,5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2024,300204,Chemical Pharmaceuticals,2024_Q4,test,29.312
+GS216,4,3.5,3.5,4.5,2.5,1.5,3,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2021,600395,Coal Mining,2021_Q1,test,25.219
+GS217,2,2,1,1,,1,1,Partially related,A=B,A=B,A=B,A=B,Both abstained (missing),A=B,A=B,A=B,2020,300027,Film and Cinema,2020_Q1,test,22.281
+GS218,4,4,4,4,1.5,3.5,3,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2021,300883,Packaging and Printing,2021_Q4,test,25.219
+GS219,4.5,4.5,4.5,4.5,2,5,3.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2023,300113,Games II,2023_Q5,test,28.75
+GS220,5,4.5,5,5,1,1,2,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,601390,Infrastructure Construction,2022_Q1,test,27.312
+GS221,5,4.5,4.5,5,1,4,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,688419,Semiconductors,2022_Q4,test,27.281
+GS222,5,5,5,5,1.5,1,1.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2021,002460,Energy Metals,2021_Q2,test,25.219
+GS223,3,3,2,3,3,1,4,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2020,001872,Shipping and Ports,2020_Q2,test,22.25
+GS224,5,4,4,4.5,2,1,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,000027,Electric Power,2024_Q1,test,29.344
+GS225,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2023,300745,Auto Parts,2023_Q1,test,28.75
+GS226,5,4.5,4,5,1,4,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,688392,Batteries,2022_Q5,test,27.281
+GS227,3.5,4,3.5,4.5,1.5,5,3,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2023,600218,Auto Parts,2023_Q4,test,28.719
+GS228,4,4,3.5,4,2,1.5,2,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2023,600293,Glass and Fiberglass,2023_Q3,test,28.75
+GS229,3,4,2,4,1.5,4,3,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2023,603226,Household Products,2023_Q2,test,28.719
+GS230,4.5,4,4,4.5,1.5,1,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2021,300374,Decoration Materials,2021_Q3,test,25.219
+GS231,4.5,3.5,2.5,4,1,2.0,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2020,300962,Professional Services,2020_Q5,test,22.281
+GS232,4.5,4.5,4,4.5,1,1,3.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2024,001211,Household Products,2024_Q2,test,29.312
+GS233,5,5,4,4.5,1,1,2.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,300935,Software Development,2021_Q5,test,25.219
+GS234,4,3.5,4,4,1,1,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2020,605218,Optoelectronics,2020_Q3,test,22.281
+GS235,5,4,3.5,4,1.5,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,000727,Optoelectronics,2020_Q4,test,22.25
+GS236,5,4,4,4,1,4.0,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2022,300824,Small Appliances,2022_Q2,test,27.281
+GS237,5,5,4.5,5,1,1.5,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,688320,Automation Equipment,2024_Q5,test,29.344
+GS238,5,5,5,4.5,1,4.5,2.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,301137,General Equipment,2024_Q3,test,29.344
+GS239,5,4,4,4,1,1,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,301087,Medical Devices,2022_Q3,test,27.281
+GS240,5,5,4,5,1,5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,603728,Electric Motors II,2024_Q4,test,29.312
+GS241,4,3.5,4,3.5,2,3,2,Partially related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2021,002641,Decoration Materials,2021_Q1,test,25.219
+GS242,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,300124,Automation Equipment,2020_Q1,test,22.281
+GS243,5,4.5,4.5,5,1,5,3,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,300757,Automation Equipment,2021_Q4,test,25.219
+GS244,5,5,4,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,688799,Chemical Pharmaceuticals,2023_Q5,test,28.75
+GS245,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2022,601882,General Equipment,2022_Q1,test,27.312
+GS246,4.5,4,5,4.5,1,5,2.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,002880,Biological Products,2022_Q4,test,27.281
+GS247,4.5,3.5,4,4.5,1.5,1,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2021,000637,Refining and Trade,2021_Q2,test,25.219
+GS248,3.5,4,3.5,4.5,2,5,3,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,300565,Telecom Equipment,2020_Q2,test,22.25
+GS249,3,2,2.5,1,,2.5,1.5,Partially related,A=B,A=B,A/B mean (diff 1),A=B,Both abstained (missing),A/B mean (diff 1),A/B mean (diff 1),A=B,2024,600620,Conglomerates II,2024_Q1,test,29.344
+GS250,3,3.5,3,4.5,1,1,1,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,002763,Apparel and Home Textiles,2023_Q1,test,28.75
+GS251,4.5,4,4,4.5,1,4,4,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,603613,Internet E-commerce,2022_Q5,test,27.281
+GS252,5,5,5,5,1,4.5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,688505,Chemical Pharmaceuticals,2023_Q4,test,28.719
+GS253,3,4,3,4.5,2,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,301036,Chemical Products,2023_Q3,test,28.75
+GS254,5,5,4,4.5,1,1.5,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2023,300963,New Metal Materials,2023_Q2,test,28.719
+GS255,3,3.5,3.5,4,1,3.5,2,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,300478,Plastics,2021_Q3,test,25.219
+GS256,5,5,5,5,1.5,1,3,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,600817,Environmental Protection Equipment II,2020_Q5,test,22.281
+GS257,5,5,5,5,1.5,2.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2024,002037,Chemical Products,2024_Q2,test,29.312
+GS258,5,4.5,5,5,1,4.5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,688339,Batteries,2021_Q5,test,25.219
+GS259,5,4,4,4,1.5,2.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2020,002394,Textile Manufacturing,2020_Q3,test,22.281
+GS260,3,3.5,2.5,4.5,1,4,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,002813,Auto Parts,2020_Q4,test,22.25
+GS261,5,4.5,5,4.5,1,2.0,3.0,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B midpoint (diff 2),A=B,2022,002533,Power Grid Equipment,2022_Q2,test,27.281
+GS262,5,5,5,4.5,1,4,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2024,688125,Automation Equipment,2024_Q5,test,29.344
+GS263,3,3.5,3.5,4.5,1,4.5,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2024,300533,Games II,2024_Q3,test,29.344
+GS264,5,4.5,5,4.5,1,3.5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,002122,General Equipment,2022_Q3,test,27.281
+GS265,5,5,5,5,1,2.0,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2024,000400,Power Grid Equipment,2024_Q4,test,29.312
+GS266,5,4.5,5,5,2,1,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2021,300761,Animal Husbandry,2021_Q1,test,25.219
+GS267,,,,,,,,Partially related,One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided abstention (missing),One-sided invalid (missing),One-sided invalid (missing),applicability midpoint (inconsistent),2020,600956,Electric Power,2020_Q1,test,22.281
+GS268,5,5,4.5,5,1,4.5,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,002456,Optoelectronics,2021_Q4,test,25.219
+GS269,5,5,4,5,1.5,4.5,4.0,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,2023,688618,Telecom Equipment,2023_Q5,test,28.75
+GS270,5,4,4,5,1.5,2.5,1,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff ≥3),A=B,A=B,2022,600688,Refining and Trade,2022_Q1,test,27.312
+GS271,5,5,4,5,1,4,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,688252,Semiconductors,2022_Q4,test,27.281
+GS272,4,4,5,4,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,002718,Decoration Materials,2021_Q2,test,25.219
+GS273,4.5,4,3.5,4.0,,3,3,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2020,601068,Specialty Engineering,2020_Q2,test,22.25
+GS274,5,4.5,4,5,1,2.5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,002050,Home Appliance Components II,2024_Q1,test,29.344
+GS275,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2023,603662,General Equipment,2023_Q1,test,28.75
+GS276,5,5,4.5,5,1,4,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,688307,Optoelectronics,2022_Q5,test,27.281
+GS277,3,4,4,4.5,1,1,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2023,000034,IT Services II,2023_Q4,test,28.719
+GS278,3,4,4,4,1,1,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,002803,Internet E-commerce,2023_Q3,test,28.75
+GS279,4,3,2.5,3,1,1,2,Partially related,A=B,A=B,A/B mean (diff 1),A=B,F5 consensus (v1.4),A=B,A=B,A=B,2023,601005,Ordinary Steel,2023_Q2,test,28.719
+GS280,5,5,5,5,1,1,4.0,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,2021,300961,Environmental Governance,2021_Q3,test,25.219
+GS281,4.5,3.5,4,4,1,3,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2020,300749,Household Products,2020_Q5,test,22.281
+GS282,4.5,4,4,4,1.5,3.5,3,Partially related,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2024,002361,Plastics,2024_Q2,test,29.312
+GS283,5,5,5,5,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,688663,Power Grid Equipment,2021_Q5,test,25.219
+GS284,4.5,4.5,4.5,5,1,1,1.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,300201,Construction Machinery,2020_Q3,test,22.281
+GS285,3.5,3.5,3,4,1,1.5,2,Partially related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2020,603683,Chemical Products,2020_Q4,test,22.25
+GS286,4.5,4,4,4.5,1.5,1,1,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,002091,Trading II,2022_Q2,test,27.281
+GS287,5,5,5,4.5,1,4,1.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2024,688589,Semiconductors,2024_Q5,test,29.344
+GS288,4,4,3,4.5,1.5,4,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2024,600664,Chemical Pharmaceuticals,2024_Q3,test,29.344
+GS289,4,3,4,4,1,1.5,2,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2022,002685,Construction Machinery,2022_Q3,test,27.281
+GS290,5,5,5,5,1,1,3.0,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,2024,300768,Software Development,2024_Q4,test,29.312
+GS291,5,4,4,4.5,2,2.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,600502,Infrastructure Construction,2021_Q1,test,25.219
+GS292,5,4.5,3.5,4,2,1,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2020,600740,Coke II,2020_Q1,test,22.281
+GS293,4,3.5,3.5,3,4,1,4,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,000678,Auto Parts,2021_Q4,test,25.219
+GS294,4,4,4,4.5,1.5,5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2023,600071,Optoelectronics,2023_Q5,test,28.75
+GS295,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2022,601633,Passenger Vehicles,2022_Q1,test,27.312
+GS296,5,5,4,4.5,1,1,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,002378,Minor Metals,2022_Q4,test,27.281
+GS297,4,4,3.5,4,1.5,1.5,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2021,603577,Power Grid Equipment,2021_Q2,test,25.219
+GS298,3,3,2,3,,1,3,Partially related,A=B,A=B,A=B,A=B,F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2020,600880,Software Development,2020_Q2,test,22.25
+GS299,4.5,4,3.5,4,1,1,3.5,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2024,600612,Jewelry,2024_Q1,test,29.344
+GS300,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2023,000565,Chemical Products,2023_Q1,test,28.75
+GS301,5,4,4,4,2,3,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2022,300597,Telecom Services,2022_Q5,test,27.281
+GS302,5,4.5,4.5,5,1,5,2.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,000790,Traditional Chinese Medicine II,2023_Q4,test,28.719
+GS303,5,5,4,5,1,5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,300275,Software Development,2023_Q3,test,28.75
+GS304,3,4,5,4.5,1,2.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,003023,Small Appliances,2023_Q2,test,28.719
+GS305,4.5,4.5,5,4.5,1.5,2.0,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2021,600889,General Equipment,2021_Q3,test,25.219
+GS306,4.5,4,4,4.5,1,5,2,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,600855,Military Electronics II,2020_Q5,test,22.281
+GS307,4,4.5,5,5,1,5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2024,300817,General Equipment,2024_Q2,test,29.312
+GS308,5,5,5,5,1,1,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,688083,Software Development,2021_Q5,test,25.219
+GS309,5,4.5,4,5,1,2.0,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2020,300582,Optoelectronics,2020_Q3,test,22.281
+GS310,4.5,4,4.5,4,1.5,4.5,1,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2020,688679,Environmental Governance,2020_Q4,test,22.25
+GS311,3.5,4,4,4.5,1,2.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,300920,Plastics,2022_Q2,test,27.281
+GS312,5,5,4,5,1,1.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,301213,Military Electronics II,2024_Q5,test,29.344
+GS313,4.5,4,4,4,1,2.0,1.5,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2024,300697,Industrial Metals,2024_Q3,test,29.344
+GS314,3,4,2.5,4,1.5,3,2,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2022,000910,Household Products,2022_Q3,test,27.281
+GS315,5,4.5,4.5,5,1,1.5,4,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,300740,Cosmetics,2024_Q4,test,29.312
+GS316,,,,,,,,Partially related,One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided abstention (missing),One-sided invalid (missing),One-sided invalid (missing),applicability midpoint (inconsistent),2021,600301,Minor Metals,2021_Q1,test,25.219
+GS317,3,3,3,4,2,4,2,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2020,603993,Industrial Metals,2020_Q1,test,22.281
+GS318,5,5,4,5,1,5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,300679,Consumer Electronics,2021_Q4,test,25.219
+GS319,5,5,4.5,5,1,4,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,688311,Military Electronics II,2023_Q5,test,28.75
+GS320,3,3.0,2.5,3.0,,1,3,Partially related,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2022,002524,Medical Services,2022_Q1,test,27.312
+GS321,4,4,4,4.5,1.5,3.5,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2022,301300,Rubber,2022_Q4,test,27.281
+GS322,5,5,4,5,1,4,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,002106,Optoelectronics,2021_Q2,test,25.219
+GS323,3,3.5,2.5,3.5,1,3.5,2,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2020,600609,Auto Parts,2020_Q2,test,22.25
+GS324,5,4,5,5,1,2.0,3,Partially related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,applicability midpoint (inconsistent),2024,300767,Rubber,2024_Q1,test,29.344
+GS325,3,3.5,3.5,3.5,1.5,2.5,3,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2023,603027,Condiments and Fermented Products II,2023_Q1,test,28.75
+GS326,5,5,4,5,1.5,4.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2022,688260,Consumer Electronics,2022_Q5,test,27.281
+GS327,5,4,4.5,4.5,2,1,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2023,601958,Minor Metals,2023_Q4,test,28.719
+GS328,5,4,4,4.5,1,2.0,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2023,301517,Military Electronics II,2023_Q3,test,28.75
+GS329,3,3.5,2.5,4.0,1,1,1.5,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2023,001239,Construction Machinery,2023_Q2,test,28.719
+GS330,4,3.5,4,4.5,1,1.5,3,Partially related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2021,300438,Batteries,2021_Q3,test,25.219
+GS331,5,5,4,4.5,1,5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,605398,IT Services II,2020_Q5,test,22.281
+GS332,4.5,4,4,5,1,4.5,3.5,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,002001,Chemical Products,2024_Q2,test,29.312
+GS333,4.5,4,4,4.5,1,3,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,300838,General Equipment,2021_Q5,test,25.219
+GS334,4.5,3.5,3.5,4,2,1.5,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2020,002685,Construction Machinery,2020_Q3,test,22.281
+GS335,4,2,3.5,1,,1,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2020,000880,General Equipment,2020_Q4,test,22.25
+GS336,5,4.5,5,5,2,1.5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,601568,Chemical Raw Materials,2022_Q2,test,27.281
+GS337,5,5,4,4,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,605009,Personal Care Products,2024_Q5,test,29.344
+GS338,5,5,5,4.5,1,2.0,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2024,603700,General Equipment,2024_Q3,test,29.344
+GS339,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,002038,Chemical Pharmaceuticals,2022_Q3,test,27.281
+GS340,5,5,5,5,1,2.0,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2024,000903,Auto Parts,2024_Q4,test,29.312
+GS341,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2021,603693,Electric Power,2021_Q1,test,25.219
+GS342,3,3,3,3,1.5,3,3,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,605088,Auto Parts,2020_Q1,test,22.281
+GS343,3,3,2.5,4,1,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,301222,Batteries,2021_Q4,test,25.219
+GS344,5,5,5,5,1,1.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,300759,Medical Services,2023_Q5,test,28.75
+GS345,4,3,3.5,3,2,1.5,3,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2022,000598,Environmental Governance,2022_Q1,test,27.312
+GS346,5,5,5,5,1.5,3.0,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2022,600066,Commercial Vehicles,2022_Q4,test,27.281
+GS347,5,5,5,5,1,4,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,300850,Wind Power Equipment,2021_Q2,test,25.219
+GS348,3,3,3,3,,1,2,Partially related,A=B,A=B,A=B,A=B,Both abstained (missing),A=B,A=B,A=B,2020,601599,Textile Manufacturing,2020_Q2,test,22.25
+GS349,3,3.5,2.5,3.5,,5,4,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2024,600115,Airlines and Airports,2024_Q1,test,29.344
+GS350,3,3.5,2.5,4,2,3.5,3,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2023,301500,Environmental Governance,2023_Q1,test,28.75
+GS351,5,5,4.5,4.5,1,5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,688168,Software Development,2022_Q5,test,27.281
+GS352,4.0,5,5,5,1,1.5,3,R&D-related,A/B midpoint (diff 2),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,300440,IT Services II,2023_Q4,test,28.719
+GS353,4.5,4.5,4,5,1,4.5,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,603160,Semiconductors,2023_Q3,test,28.75
+GS354,5,4,4,5,1,4.5,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,600590,Other Power Equipment II,2023_Q2,test,28.719
+GS355,5,5,5,5,1,1.5,4.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,002271,Decoration Materials,2021_Q3,test,25.219
+GS356,5,5,5,5,1,3.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2020,300520,Software Development,2020_Q5,test,22.281
+GS357,4,3,3.5,3.5,,1,2,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2024,600439,Jewelry,2024_Q2,test,29.312
+GS358,5,5,4,5,1,1.5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,600980,Special Equipment,2021_Q5,test,25.219
+GS359,3,4,2.5,4,1,1,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,002523,Special Equipment,2020_Q3,test,22.281
+GS360,4,3.5,3,3.5,,4,2.0,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A=B,A/B midpoint (diff 2),A=B,2020,300864,Environmental Governance,2020_Q4,test,22.25
+GS361,3,3,2,3.5,2,2.5,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2022,002344,General Retail,2022_Q2,test,27.281
+GS362,5,5,4,5,1,1.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,002614,Other Home Appliances II,2024_Q5,test,29.344
+GS363,3,3,3,3.5,1.5,1,2,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2024,600177,Apparel and Home Textiles,2024_Q3,test,29.344
+GS364,3.5,4,3,4.5,1,1,3.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,002976,Auto Parts,2022_Q3,test,27.281
+GS365,5,5,5,5,1.5,4,2.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2024,688138,Semiconductors,2024_Q4,test,29.312
+GS366,5,4,5,4.5,1,1,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,603369,Liquor II,2021_Q1,test,25.219
+GS367,4,3.5,3,4,1,1,1.5,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,000895,Food Processing,2020_Q1,test,22.281
+GS368,5,5,4.5,5,1,3,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,002768,Plastics,2021_Q4,test,25.219
+GS369,5,5,5,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,603859,IT Services II,2023_Q5,test,28.75
+GS370,3,3.5,2,3,3,1,4,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,002285,Real Estate Services,2022_Q1,test,27.312
+GS371,3.5,4.5,5,5,1,5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,300255,Chemical Pharmaceuticals,2022_Q4,test,27.281
+GS372,4.5,4,3.5,4.0,4,1,3,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B midpoint (diff 2),F5 consensus (v1.4),A=B,A=B,A=B,2021,000557,Railways and Highways,2021_Q2,test,25.219
+GS373,2,2,2,1,,2.0,1.5,Partially related,A=B,A=B,A=B,A=B,F5 evidence-sufficiency boundary (missing),A/B midpoint (diff 2),A/B mean (diff 1),A=B,2020,603220,Telecom Services,2020_Q2,test,22.25
+GS374,4.5,4,3,4.5,2,1,3,Partially related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2024,600546,Coal Mining,2024_Q1,test,29.344
+GS375,4,3.5,3.5,3.0,,1,1,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A=B,applicability midpoint (inconsistent),2023,000812,Packaging and Printing,2023_Q1,test,28.75
+GS376,4.5,4.5,4,5,1.5,1,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2022,000957,Commercial Vehicles,2022_Q5,test,27.281
+GS377,4,4,3.5,4,1,1.5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,003018,Packaging and Printing,2023_Q4,test,28.719
+GS378,4.5,4,5,4,1,3.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,001259,Small Appliances,2023_Q3,test,28.75
+GS379,4,3,3,4,1,1,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,301252,General Equipment,2023_Q2,test,28.719
+GS380,5,4.5,4.5,5,1,2.0,2,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2021,300041,Chemical Products,2021_Q3,test,25.219
+GS381,5,5,4,5,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,688277,Medical Devices,2020_Q5,test,22.281
+GS382,3,4,4,4,1,1.5,1,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2024,002953,Power Grid Equipment,2024_Q2,test,29.312
+GS383,5,5,4,4.5,1,3.5,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,688135,Semiconductors,2021_Q5,test,25.219
+GS384,4,3,3,4.0,1.5,1,1,Partially related,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A=B,2020,002826,Chemical Pharmaceuticals,2020_Q3,test,22.281
+GS385,5,4,4,5,1,5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,603566,Animal Health II,2020_Q4,test,22.25
+GS386,4.5,4,4,4,1.5,1,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2022,605303,Infrastructure Construction,2022_Q2,test,27.281
+GS387,5,5,5,5,1,2.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,603357,Engineering Consulting Services II,2024_Q5,test,29.344
+GS388,4,4,4,4.5,1,2.0,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2024,603681,Chemical Products,2024_Q3,test,29.344
+GS389,4,4.5,4,5,2,2.0,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2022,002068,Rubber,2022_Q3,test,27.281
+GS390,4.5,4.5,4,5,1,2.5,3.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2024,300151,Special Equipment,2024_Q4,test,29.312
+GS391,2.5,2.5,2,1,,1,2.5,Partially related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2021,601006,Railways and Highways,2021_Q1,test,25.219
+GS392,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,300527,Ground Armaments II,2020_Q1,test,22.281
+GS393,5,5,4,5,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,600288,Software Development,2021_Q4,test,25.219
+GS394,5,5,5,5,1,2.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,002907,Traditional Chinese Medicine II,2023_Q5,test,28.75
+GS395,4,3.5,3.5,4,1.5,1,4,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2022,600153,Logistics,2022_Q1,test,27.312
+GS396,4,4,5,3.5,2.5,1,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,002253,Software Development,2022_Q4,test,27.281
+GS397,3,3.5,3,4,2.5,1,4,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2021,601933,General Retail,2021_Q2,test,25.219
+GS398,4.0,4.5,5,5,1,1,4,Partially related,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2020,600104,Passenger Vehicles,2020_Q2,test,22.25
+GS399,5,5,5,5,2,2.0,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2024,600323,Environmental Governance,2024_Q1,test,29.344
+GS400,5,5,5,5,1,1,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,601800,Infrastructure Construction,2023_Q1,test,28.75
+GS401,5,5,4,4.5,1,4,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,688455,General Equipment,2022_Q5,test,27.281
+GS402,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,300265,Power Grid Equipment,2023_Q4,test,28.719
+GS403,5,5,4,5,1,2.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2023,300684,Electronic Chemicals II,2023_Q3,test,28.75
+GS404,4,4,4,4,1,1.5,1,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,000985,Refining and Trade,2023_Q2,test,28.719
+GS405,4.5,3.5,3.5,4,1,5,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,300651,Cultural and Entertainment Products,2021_Q3,test,25.219
+GS406,5,5,5,5,1,4,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,688002,Semiconductors,2020_Q5,test,22.281
+GS407,4.5,4,3.5,4,1,1,3,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2024,300115,Consumer Electronics,2024_Q2,test,29.312
+GS408,3,3.5,2.5,3.5,1,1.5,3,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,003032,Education,2021_Q5,test,25.219
+GS409,3.5,3,3,3,,1,1.5,Partially related,A/B mean (diff 1),A=B,A=B,A=B,F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2020,002222,Optoelectronics,2020_Q3,test,22.281
+GS410,4,3,3,4.0,2.5,4,2,R&D-related,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A=B,2020,300923,Rail Transit Equipment II,2020_Q4,test,22.25
+GS411,5,4,4.5,4.5,1,1.5,4,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,300218,Plastics,2022_Q2,test,27.281
+GS412,5,5,5,4.5,1,1,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2024,688583,General Equipment,2024_Q5,test,29.344
+GS413,5,5,5,5,1,2.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,300146,Food Processing,2024_Q3,test,29.344
+GS414,5,4,4.5,4.5,1,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,003033,Motorcycles and Others,2022_Q3,test,27.281
+GS415,5,4.5,5,4.5,1,2.0,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2024,603867,Chemical Products,2024_Q4,test,29.312
+GS416,4,3,3,3.5,1.5,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2021,605089,Food Processing,2021_Q1,test,25.219
+GS417,1.5,1.5,1.5,1,,1,1,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2020,600052,Electric Power,2020_Q1,test,22.281
+GS418,5,5,5,5,1,2.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2021,300409,Batteries,2021_Q4,test,25.219
+GS419,5,5,5,5,1,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,002402,Home Appliance Components II,2023_Q5,test,28.75
+GS420,4.5,4.5,5,5,1,1,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,300881,Special Steel II,2022_Q1,test,27.312
+GS421,4.5,4,4,4.5,1.5,1.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2022,300423,Power Grid Equipment,2022_Q4,test,27.281
+GS422,4,3.5,3,4.0,2.5,2.0,2.5,Partially related,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A/B midpoint (diff 2),A/B mean (diff 1),applicability midpoint (inconsistent),2021,300148,Publishing,2021_Q2,test,25.219
+GS423,4.5,4,4,4,1.5,2.0,1,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2020,002545,Agrochemical Products,2020_Q2,test,22.25
+GS424,2.5,3,2.5,4,2,1,3.5,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,600221,Airlines and Airports,2024_Q1,test,29.344
+GS425,2,2,1.5,1,,1,1,Partially related,A=B,A=B,A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2023,000669,Gas II,2023_Q1,test,28.75
+GS426,5,5,5,5,1,5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,000066,Computer Equipment,2022_Q5,test,27.281
+GS427,4,4,4,4,1,5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,301108,Personal Care Products,2023_Q4,test,28.719
+GS428,5,5,4.5,5,2,2.0,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,600259,Minor Metals,2023_Q3,test,28.75
+GS429,5,5,4,5,1,2.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,603639,Agrochemical Products,2023_Q2,test,28.719
+GS430,4,3.5,3.5,4,1,2.5,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2021,300214,Chemical Products,2021_Q3,test,25.219
+GS431,5,4,4,4.5,1,5,1.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2020,002241,Consumer Electronics,2020_Q5,test,22.281
+GS432,4.0,4,3.5,4.5,1,2.0,2,R&D-related,A/B midpoint (diff 2),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2024,001313,Animal Feed,2024_Q2,test,29.312
+GS433,4.5,4,4,4.5,1,4.5,1,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,300304,Auto Parts,2021_Q5,test,25.219
+GS434,4,3,3.5,4,1,1,2.5,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2020,002668,Major Home Appliances,2020_Q3,test,22.281
+GS435,5,4.5,4,5,1,1,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2020,600055,Medical Devices,2020_Q4,test,22.25
+GS436,4.5,4,4.5,4.5,1.5,2.0,4,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2022,301039,Commercial Vehicles,2022_Q2,test,27.281
+GS437,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,300683,Medical Services,2024_Q5,test,29.344
+GS438,5,5,4.5,5,1,1.5,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,600765,Aviation Equipment II,2024_Q3,test,29.344
+GS439,4.5,4,3,4.5,1,1,3.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,002847,Snack Foods,2022_Q3,test,27.281
+GS440,5,5,4,4,1,5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,688087,Household Products,2024_Q4,test,29.312
+GS441,5,4,4,4.5,1,1,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,600352,Chemical Products,2021_Q1,test,25.219
+GS442,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,000656,Real Estate Development,2020_Q1,test,22.281
+GS443,5,5,5,4.5,1,2.0,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2021,300663,Software Development,2021_Q4,test,25.219
+GS444,5,5,5,4.5,1,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,002171,Industrial Metals,2023_Q5,test,28.75
+GS445,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2022,603530,Power Grid Equipment,2022_Q1,test,27.312
+GS446,5,4,4,4.5,1.5,4,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,605199,Traditional Chinese Medicine II,2022_Q4,test,27.281
+GS447,5,4,4,4.0,2,1,3.5,R&D-related,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,A/B mean (diff 1),A=B,2021,601699,Coal Mining,2021_Q2,test,25.219
+GS448,4,3.5,3,4,1,5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2020,300785,Digital Media,2020_Q2,test,22.25
+GS449,2,2,1.5,1,,3,2,Partially related,A=B,A=B,A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2024,002040,Shipping and Ports,2024_Q1,test,29.344
+GS450,4,4,4,4.5,1,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,000981,Auto Parts,2023_Q1,test,28.75
+GS451,5,5,5,5,1,4.5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,300672,Semiconductors,2022_Q5,test,27.281
+GS452,5,5,4.5,4.5,1,4,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,688558,General Equipment,2023_Q4,test,28.719
+GS453,5,5,4.5,5,1,3,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,300285,Electronic Chemicals II,2023_Q3,test,28.75
+GS454,5,5,4.5,5,1,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,300607,Automation Equipment,2023_Q2,test,28.719
+GS455,4.0,4.5,3.5,5,1,4,1,R&D-related,A/B midpoint (diff 2),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,603798,Refining and Trade,2021_Q3,test,25.219
+GS456,5,5,3.5,5,1,4,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2020,603456,Medical Services,2020_Q5,test,22.281
+GS457,3,4,3.5,4.5,1.5,4,4,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2024,002908,IT Services II,2024_Q2,test,29.312
+GS458,5,5,5,5,1,1.5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,300782,Semiconductors,2021_Q5,test,25.219
+GS459,3,4,3.5,5,1,4,1,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2020,603121,Auto Parts,2020_Q3,test,22.281
+GS460,4,3,3,4,1,1,1.5,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2020,300959,Telecom Services,2020_Q4,test,22.25
+GS461,4,3.5,3,3.5,2,3,3,Partially related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2022,605289,Decoration and Furnishing II,2022_Q2,test,27.281
+GS462,4,4,4,4,1,1,2.5,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2024,301396,IT Services II,2024_Q5,test,29.344
+GS463,4.5,4,4,4,2,1,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,605303,Infrastructure Construction,2024_Q3,test,29.344
+GS464,5,4.5,4,5,1,1,4,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,600560,Special Equipment,2022_Q3,test,27.281
+GS465,3.5,5,5,5,1,1,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,300424,Aviation Equipment II,2024_Q4,test,29.312
+GS466,4,3,1.5,3,1,1,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,603558,Apparel and Home Textiles,2021_Q1,test,25.219
+GS467,4.5,3.5,3.5,4,1,1,3,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2020,300295,Digital Media,2020_Q1,test,22.281
+GS468,5,5,5,4.5,1,2.0,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2021,300818,Special Equipment,2021_Q4,test,25.219
+GS469,5,5,5,5,1,2.0,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,688389,Medical Devices,2023_Q5,test,28.75
+GS470,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2022,002989,Decoration and Furnishing II,2022_Q1,test,27.312
+GS471,5,4,5,4.5,1,4.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,688258,IT Services II,2022_Q4,test,27.281
+GS472,4,4,4,4,1,2.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2021,002606,Power Grid Equipment,2021_Q2,test,25.219
+GS473,5,5,5,4,1,2.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2020,002841,Consumer Electronics,2020_Q2,test,22.25
+GS474,4,3,2.5,2.0,,1,2.5,Partially related,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2024,600163,Electric Power,2024_Q1,test,29.344
+GS475,4,4,4,3.5,2,1,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,603116,Apparel and Home Textiles,2023_Q1,test,28.75
+GS476,5,4.5,5,4.5,1,4,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,688395,Automation Equipment,2022_Q5,test,27.281
+GS477,5,5,4,5,1,5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,301165,Telecom Equipment,2023_Q4,test,28.719
+GS478,5,4,4,4.5,1,4,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,603809,Auto Parts,2023_Q3,test,28.75
+GS479,5,5,5,5,1,3.0,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,601311,Batteries,2023_Q2,test,28.719
+GS480,5,5,4.5,5,1,2.0,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2021,601163,Auto Parts,2021_Q3,test,25.219
+GS481,5,5,4,4.5,1.5,3.5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2020,603637,Specialty Engineering,2020_Q5,test,22.281
+GS482,5,4.5,4,5,1,2.5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,603002,Electronic Chemicals II,2024_Q2,test,29.312
+GS483,5,5,4,5,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,688670,Biological Products,2021_Q5,test,25.219
+GS484,4,4,3.5,3,3,2.5,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2020,600076,Packaging and Printing,2020_Q3,test,22.281
+GS485,5,5,4,4.5,1,4,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,688106,Electronic Chemicals II,2020_Q4,test,22.25
+GS486,3,2.5,2.0,2.0,,1,2.5,Partially related,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2022,600573,Non-liquor Beverages,2022_Q2,test,27.281
+GS487,5,5,5,5,1,5,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,688702,Semiconductors,2024_Q5,test,29.344
+GS488,5,5,5,5,1,4.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,600973,Power Grid Equipment,2024_Q3,test,29.344
+GS489,5,4.5,4,4.5,1,1.5,4,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,603355,Small Appliances,2022_Q3,test,27.281
+GS490,5,4.5,4,4.5,1,1.5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2024,603217,Chemical Products,2024_Q4,test,29.312
+GS491,3,4,4,4.5,1,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,002548,Animal Feed,2021_Q1,test,25.219
+GS492,3,3,2,3.5,2,2.5,4,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2020,002277,General Retail,2020_Q1,test,22.281
+GS493,5,4.5,4,4.5,1,5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,603595,Consumer Electronics,2021_Q4,test,25.219
+GS494,5,5,5,5,1,2.0,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,688262,Semiconductors,2023_Q5,test,28.75
+GS495,3,3,2,4,1.5,1,3.5,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2022,603069,Railways and Highways,2022_Q1,test,27.312
+GS496,5,5,4,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,000591,Electric Power,2022_Q4,test,27.281
+GS497,4,4.5,5,4.5,1,2.5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2021,002876,Optoelectronics,2021_Q2,test,25.219
+GS498,2.5,2.5,3,2.5,1.5,3.5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2020,002005,Small Appliances,2020_Q2,test,22.25
+GS499,4,3.5,3.5,4,1,1,2,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2024,605162,Electric Power,2024_Q1,test,29.344
+GS500,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2023,688019,Electronic Chemicals II,2023_Q1,test,28.75
+GS501,3,4,3.5,4,1,2.0,4,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2022,000021,Consumer Electronics,2022_Q5,test,27.281
+GS502,5,5,4.5,4.5,1,2.0,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,002528,Computer Equipment,2023_Q4,test,28.719
+GS503,5,4.5,4,4.5,1,2.5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,300885,General Equipment,2023_Q3,test,28.75
+GS504,4,4,5,4,1,1.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,300377,Software Development,2023_Q2,test,28.719
+GS505,5,5,5,4.5,1,2.0,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,A=B,2021,300335,Electric Power,2021_Q3,test,25.219
+GS506,5,5,5,5,1,5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,000938,IT Services II,2020_Q5,test,22.281
+GS507,3,3.5,3,4.5,1,2.0,2.5,Partially related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2024,003019,Optoelectronics,2024_Q2,test,29.312
+GS508,5,5,4,5,1,1,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,300674,IT Services II,2021_Q5,test,25.219
+GS509,4.5,4.5,3.5,3.5,3,4,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,002675,Chemical Pharmaceuticals,2020_Q3,test,22.281
+GS510,4,3.5,4.5,3.5,1.5,1,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2020,603429,Packaging and Printing,2020_Q4,test,22.25
+GS511,5,4,4,4.5,2.5,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,603815,Infrastructure Construction,2022_Q2,test,27.281
+GS512,5,5,5,5,1,4,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,688108,Medical Devices,2024_Q5,test,29.344
+GS513,3,4,4,5,1,2.0,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2024,603070,Power Grid Equipment,2024_Q3,test,29.344
+GS514,4.5,5,4,4.5,1,3.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,300278,Automation Equipment,2022_Q3,test,27.281
+GS515,4,3,4,4,1,1,3.5,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2024,300883,Packaging and Printing,2024_Q4,test,29.312
+GS516,1.5,2,1.5,1,,3,2,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2021,600386,Automotive Services,2021_Q1,test,25.219
+GS517,2.5,2.5,2,1,,1,2.5,Partially related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,Both abstained (missing),A=B,A/B mean (diff 1),A=B,2020,002400,Advertising and Marketing,2020_Q1,test,22.281
+GS518,5,5,4.5,5,1,5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,300354,General Equipment,2021_Q4,test,25.219
+GS519,5,5,5,4.5,1,5,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,002955,Optoelectronics,2023_Q5,test,28.75
+GS520,4,3,3,3.5,1,1,1,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,600243,General Equipment,2022_Q1,test,27.312
+GS521,4,4,3,4,1,2.5,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2022,300184,Other Electronics II,2022_Q4,test,27.281
+GS522,5,4,4,5,1,3.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,600479,Traditional Chinese Medicine II,2021_Q2,test,25.219
+GS523,5,4,4,4.5,1.5,2.0,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2020,002203,Industrial Metals,2020_Q2,test,22.25
+GS524,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2024,603324,Environmental Protection Equipment II,2024_Q1,test,29.344
+GS525,1.5,1.5,1.5,1,,1,1,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,Both abstained (missing),A=B,A=B,A=B,2023,600250,Tourism and Scenic Areas,2023_Q1,test,28.75
+GS526,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,688739,Biological Products,2022_Q5,test,27.281
+GS527,5,4.5,4,5,1,1,4,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2023,300249,Computer Equipment,2023_Q4,test,28.719
+GS528,5,4.5,4,4.5,1,1.5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2023,300870,Other Power Equipment II,2023_Q3,test,28.75
+GS529,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,300656,Other Electronics II,2023_Q2,test,28.719
+GS530,4.5,4,4,4.5,1.5,1.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2021,605018,Auto Parts,2021_Q3,test,25.219
+GS531,5,4,4.5,4.5,1,3.5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2020,300950,Special Equipment,2020_Q5,test,22.281
+GS532,5,5,5,5,1,2.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,601238,Passenger Vehicles,2024_Q2,test,29.312
+GS533,5,5,5,5,1,2.0,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2021,301021,Automation Equipment,2021_Q5,test,25.219
+GS534,3.5,3.5,2.5,3,3,3.5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2020,000661,Biological Products,2020_Q3,test,22.281
+GS535,3.5,4.5,4.0,4.0,1,3.0,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A/B midpoint (diff 2),F5 consensus (v1.4),A/B midpoint (diff ≥3),A=B,A=B,2020,002848,Consumer Electronics,2020_Q4,test,22.25
+GS536,4.5,4,4,4.5,3,4.5,1,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),F5 consensus (v1.4),A/B mean (diff 1),A=B,A=B,2022,000766,Chemical Pharmaceuticals,2022_Q2,test,27.281
+GS537,5,4,3.5,4,1,2.0,4,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2024,600210,Packaging and Printing,2024_Q5,test,29.344
+GS538,4.5,4.5,3.5,4.5,1,2.5,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,603219,Small Appliances,2024_Q3,test,29.344
+GS539,5,4.5,4,5,1,2.0,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2022,002831,Packaging and Printing,2022_Q3,test,27.281
+GS540,3,3.5,4.5,5,1,3,1.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,600198,Semiconductors,2024_Q4,test,29.312
+GS541,5,4.5,5,4.5,1,1,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,603759,Environmental Governance,2021_Q1,test,25.219
+GS542,3,3,2.5,3.5,1,1,2,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,600676,Sports II,2020_Q1,test,22.281
+GS543,5,5,4,5,1,4,2.0,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,2021,300916,Consumer Electronics,2021_Q4,test,25.219
+GS544,5,5,5,5,1,4,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,688716,Plastics,2023_Q5,test,28.75
+GS545,4,4,2.5,4,1,4,2,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2022,000553,Agrochemical Products,2022_Q1,test,27.312
+GS546,5,5,5,5,1,2.5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2022,300567,General Equipment,2022_Q4,test,27.281
+GS547,4,4,3,4,1,2.0,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2021,003011,Household Products,2021_Q2,test,25.219
+GS548,2.5,2,2.5,1.5,,1,2,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),Both abstained (missing),A=B,A=B,A=B,2020,600133,Environmental Governance,2020_Q2,test,22.25
+GS549,5,5,5,4.5,1,1.5,4.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,601168,Industrial Metals,2024_Q1,test,29.344
+GS550,4.5,4.5,3.5,5,1,1,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,603059,Personal Care Products,2023_Q1,test,28.75
+GS551,4,4,3.5,4.5,1,5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,301380,Telecom Services,2022_Q5,test,27.281
+GS552,5,4.5,4,5,1,4.0,2,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,002385,Animal Feed,2023_Q4,test,28.719
+GS553,5,4,4,4.5,3.5,4,3.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2023,300798,Chemical Products,2023_Q3,test,28.75
+GS554,4.5,3.5,3.5,4,1,1,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,603609,Animal Feed,2023_Q2,test,28.719
+GS555,5,5,5,5,1,4,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,600862,Aviation Equipment II,2021_Q3,test,25.219
+GS556,4,3,4,3,,4,1,R&D-related,A=B,A=B,A=B,A=B,F5 evidence-sufficiency boundary (missing),A=B,A=B,A=B,2020,600172,General Equipment,2020_Q5,test,22.281
+GS557,5,4.5,4,4.5,1,5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,002418,Home Appliance Components II,2024_Q2,test,29.312
+GS558,5,5,4,5,1,4,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,301096,Medical Services,2021_Q5,test,25.219
+GS559,4,3,3.5,4.0,,1,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A=B,A/B mean (diff 1),A=B,2020,002054,Chemical Products,2020_Q3,test,22.281
+GS560,5,5,4.5,4.5,1,4.5,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2020,002368,IT Services II,2020_Q4,test,22.25
+GS561,5,5,4.5,5,1,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,603301,Medical Devices,2022_Q2,test,27.281
+GS562,5,5,4.5,4,1,4,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2024,603391,Special Equipment,2024_Q5,test,29.344
+GS563,5,4.5,5,5,1,4.5,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,920098,Rubber,2024_Q3,test,29.344
+GS564,1.5,2,1.5,1,,2.0,1,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,Both abstained (missing),A/B midpoint (diff 2),A=B,A=B,2022,001267,Telecom Equipment,2022_Q3,test,27.281
+GS565,5,5,5,5,1,2.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,600869,Power Grid Equipment,2024_Q4,test,29.312
+GS566,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2021,300738,Telecom Services,2021_Q1,test,25.219
+GS567,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,300427,Power Grid Equipment,2020_Q1,test,22.281
+GS568,5,4,3.5,4.5,1,2.5,4,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2021,605033,Agrochemical Products,2021_Q4,test,25.219
+GS569,5,5,5,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,688420,Special Equipment,2023_Q5,test,28.75
+GS570,5,4,4,4.5,1.5,1.5,2.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2022,600127,Agricultural Product Processing,2022_Q1,test,27.312
+GS571,4.5,4,4,4,1,2.0,2,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2022,002553,Auto Parts,2022_Q4,test,27.281
+GS572,4,4.5,5,5,1,2.0,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2021,002434,Auto Parts,2021_Q2,test,25.219
+GS573,4.5,4,5,4.5,1,1.5,2.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2020,002601,Chemical Raw Materials,2020_Q2,test,22.25
+GS574,2,1.5,1.5,1,,3,1.5,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,Both abstained (missing),A=B,A/B mean (diff 1),A=B,2024,603955,Infrastructure Construction,2024_Q1,test,29.344
+GS575,3.5,4,4.5,4.5,1.5,4,3,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2023,000552,Coal Mining,2023_Q1,test,28.75
+GS576,5,5,4.5,5,1,4,3.5,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2022,688662,Other Electronics II,2022_Q5,test,27.281
+GS577,3,5,4,4.5,1,5,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,300278,Automation Equipment,2023_Q4,test,28.719
+GS578,4.5,4.5,4,4.5,1,5,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,600520,Semiconductors,2023_Q3,test,28.75
+GS579,4.5,4,5,4,1,1,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,003002,Chemical Products,2023_Q2,test,28.719
+GS580,4,4.5,4,4.5,1,1,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,002686,General Equipment,2021_Q3,test,25.219
+GS581,4,3,3.5,4,1,4,3,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2020,603990,Software Development,2020_Q5,test,22.281
+GS582,3,3,3,3,5,2.0,3,Partially related,A=B,A=B,A=B,A=B,F5 consensus (v1.4),A/B midpoint (diff 2),A=B,A=B,2024,600671,Traditional Chinese Medicine II,2024_Q2,test,29.312
+GS583,5,5,5,5,1,4.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,688139,Medical Devices,2021_Q5,test,25.219
+GS584,3,3.5,3.5,4.5,1,1.5,1.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2020,000801,Black Home Appliances,2020_Q3,test,22.281
+GS585,4.5,4.5,4.5,5,1,5,1.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,300097,Automation Equipment,2020_Q4,test,22.25
+GS586,5,4,4,4.5,1.5,1,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,600985,Coal Mining,2022_Q2,test,27.281
+GS587,5,5,5,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,688819,Batteries,2024_Q5,test,29.344
+GS588,4.5,4,4,4,1.5,3.5,2,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2024,600714,Chemical Raw Materials,2024_Q3,test,29.344
+GS589,4,4,3,4,1,2.5,1,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,603222,Medical Devices,2022_Q3,test,27.281
+GS590,5,5,5,5,1,4.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,002049,Semiconductors,2024_Q4,test,29.312
+GS591,4,5,3.5,4,1,4,4,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,603967,Logistics,2021_Q1,test,25.219
+GS592,4,3,3,4,1.5,1,3,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,000065,Specialty Engineering,2020_Q1,test,22.281
+GS593,5,4.5,4,5,2,3,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2021,300091,General Equipment,2021_Q4,test,25.219
+GS594,5,5,5,5,1,5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,688157,Chemical Products,2023_Q5,test,28.75
+GS595,3,3,3,3.5,1.5,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,002726,Food Processing,2022_Q1,test,27.312
+GS596,5,4.5,4,4.5,1,4,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,300081,Telecom Services,2022_Q4,test,27.281
+GS597,4.5,4.5,4,4.5,1,4.5,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,300752,Optoelectronics,2021_Q2,test,25.219
+GS598,5,4.5,5,5,1.5,1,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2020,002386,Chemical Raw Materials,2020_Q2,test,22.25
+GS599,3,4,3,4.5,1.5,2.5,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff ≥3),A=B,A=B,2024,002541,Specialty Engineering,2024_Q1,test,29.344
+GS600,3,3.5,2.5,4,1.5,4,2.5,Partially related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2023,000635,Chemical Raw Materials,2023_Q1,test,28.75
+GS601,5,5,5,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,002821,Medical Services,2022_Q5,test,27.281
+GS602,5,4.5,5,4.5,1.5,2.0,4,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2023,002066,Decoration Materials,2023_Q4,test,28.719
+GS603,5,4,4,4.0,1,1,3,R&D-related,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,A=B,A=B,2023,603089,Auto Parts,2023_Q3,test,28.75
+GS604,3,4,2.5,4,1,2.5,2,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2023,603607,Packaging and Printing,2023_Q2,test,28.719
+GS605,4,4,3.5,4,1,1,3.5,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,300735,Consumer Electronics,2021_Q3,test,25.219
+GS606,5,4,4,4.5,1,4,2.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2020,300853,Automation Equipment,2020_Q5,test,22.281
+GS607,4,4,3.5,4,1,1,1,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2024,000985,Refining and Trade,2024_Q2,test,29.312
+GS608,4,4,4,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,300683,Medical Services,2021_Q5,test,25.219
+GS609,5,4.5,4,4.5,1.5,4,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2020,688616,Power Grid Equipment,2020_Q3,test,22.281
+GS610,5,4,4,4.5,1,4,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,688536,Semiconductors,2020_Q4,test,22.25
+GS611,4,3.5,4,4,1,2.5,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2022,000691,Chemical Raw Materials,2022_Q2,test,27.281
+GS612,5,5,5,5,1,5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,688690,Chemical Pharmaceuticals,2024_Q5,test,29.344
+GS613,5,5,5,4.5,1.5,4,4.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2024,301066,Textile Manufacturing,2024_Q3,test,29.344
+GS614,4,4,3.5,4,1,3.5,2,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,300626,Electric Motors II,2022_Q3,test,27.281
+GS615,5,4,3.5,4.5,1,5,2,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),F5 consensus (v1.4),A=B,A=B,A=B,2024,600080,Traditional Chinese Medicine II,2024_Q4,test,29.312
+GS616,4,4,4,4.5,1,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,600860,General Equipment,2021_Q1,test,25.219
+GS617,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,002022,Medical Devices,2020_Q1,test,22.281
+GS618,5,4.5,4,4.5,1,1.5,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,600894,Special Equipment,2021_Q4,test,25.219
+GS619,5,5,4,5,1,2.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,300476,Electronic Components,2023_Q5,test,28.75
+GS620,4.5,4.5,4,4.5,2.5,1,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,001205,Shipping and Ports,2022_Q1,test,27.312
+GS621,4,4,4,4,1,2.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A=B,A=B,2022,301296,Packaging and Printing,2022_Q4,test,27.281
+GS622,4,3,3.5,3.5,,1,2,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),F5 evidence-sufficiency boundary (missing),A=B,A=B,applicability midpoint (inconsistent),2021,605006,Glass and Fiberglass,2021_Q2,test,25.219
+GS623,4.5,4,5,5,1,2.0,2.5,Partially related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),applicability midpoint (inconsistent),2020,600968,Oilfield Services and Engineering,2020_Q2,test,22.25
+GS624,5,4.5,5,5,1,1,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,601200,Environmental Governance,2024_Q1,test,29.344
+GS625,3,3,2.5,4,1.5,1,3,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2023,600963,Paper Making,2023_Q1,test,28.75
+GS626,5,5,5,5,3.5,5,3,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2022,688197,Chemical Pharmaceuticals,2022_Q5,test,27.281
+GS627,5,4.5,5,5,1,3.5,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,002368,IT Services II,2023_Q4,test,28.719
+GS628,3.5,3.5,4.5,3,4,1,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,002617,Electric Power,2023_Q3,test,28.75
+GS629,5,5,5,5,1,3,4.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,601369,Special Equipment,2023_Q2,test,28.719
+GS630,4,4,3.5,4.5,1,2.5,1,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2021,002882,Power Grid Equipment,2021_Q3,test,25.219
+GS631,4.5,4.5,4.5,4,1,4,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2020,002298,Power Grid Equipment,2020_Q5,test,22.281
+GS632,5,5,4,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,603166,Auto Parts,2024_Q2,test,29.312
+GS633,5,4.5,4.5,5,1,5,2,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,688136,Biological Products,2021_Q5,test,25.219
+GS634,5,4,4,5,1,2.0,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2020,300261,Agrochemical Products,2020_Q3,test,22.281
+GS635,4.5,3.5,2.5,3.5,1.5,1,2.5,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2020,603303,Lighting Equipment II,2020_Q4,test,22.25
+GS636,3,4,4.5,5,1,1,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,600219,Industrial Metals,2022_Q2,test,27.281
+GS637,5,4.5,4,4.5,1,4,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,688601,Semiconductors,2024_Q5,test,29.344
+GS638,5,5,5,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,002833,Special Equipment,2024_Q3,test,29.344
+GS639,5,5,5,5,1,2.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2022,000035,Environmental Governance,2022_Q3,test,27.281
+GS640,3.5,3,2.5,4.0,1,4,3,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,A=B,A=B,2024,300148,Publishing,2024_Q4,test,29.312
+GS641,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2021,601919,Shipping and Ports,2021_Q1,test,25.219
+GS642,3,4,4,4,1,1,1,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2020,002594,Passenger Vehicles,2020_Q1,test,22.281
+GS643,5,5,4,5,1,3.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2021,300250,IT Services II,2021_Q4,test,25.219
+GS644,5,5,5,4.5,1,4.5,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2023,688045,Semiconductors,2023_Q5,test,28.75
+GS645,3,4,3,4,1,1,3.5,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2022,002507,Condiments and Fermented Products II,2022_Q1,test,27.312
+GS646,4,4,3,4,2,3,3,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,601518,Railways and Highways,2022_Q4,test,27.281
+GS647,4.5,4,4,4,1,1,1.5,Partially related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2021,002868,Animal Health II,2021_Q2,test,25.219
+GS648,4.5,4.5,4,4.5,1,5,2,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,002756,Energy Metals,2020_Q2,test,22.25
+GS649,5,4,4,4,1,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2024,301283,Chemical Products,2024_Q1,test,29.344
+GS650,3.5,2.5,2.5,2.5,,2.0,2,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff ≥3),F5 evidence-sufficiency boundary (missing),A/B midpoint (diff 2),A=B,A=B,2023,002628,Infrastructure Construction,2023_Q1,test,28.75
+GS651,5,5,5,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,688363,Medical Aesthetics,2022_Q5,test,27.281
+GS652,5,5,5,4.5,1,2.5,5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,002410,Software Development,2023_Q4,test,28.719
+GS653,4,4,4,4,1,2.0,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,600771,Traditional Chinese Medicine II,2023_Q3,test,28.75
+GS654,5,5,4.5,5,1,4.5,2.0,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A=B,2023,300308,Telecom Equipment,2023_Q2,test,28.719
+GS655,3,4.5,3,4,2,3.5,4,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2021,300635,Engineering Consulting Services II,2021_Q3,test,25.219
+GS656,4.5,4.5,3,4.5,1,4.5,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2020,600570,Software Development,2020_Q5,test,22.281
+GS657,3,3.5,4.0,4.5,1,2.5,2,R&D-related,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2024,603701,Auto Parts,2024_Q2,test,29.312
+GS658,4.5,4,4,4.5,1.5,2.0,4,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2021,601616,Power Grid Equipment,2021_Q5,test,25.219
+GS659,5,4,4,4.5,1,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,300218,Plastics,2020_Q3,test,22.281
+GS660,4.5,4,4,4,1,1,2,Partially related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2020,300293,Special Equipment,2020_Q4,test,22.25
+GS661,5,4,4.5,4.5,1,1,1,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2022,600500,Chemical Products,2022_Q2,test,27.281
+GS662,5,5,5,4.5,1,4,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,688031,Software Development,2024_Q5,test,29.344
+GS663,4.5,3.5,4,4.5,1.5,1.5,3.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,2024,000544,Environmental Governance,2024_Q3,test,29.344
+GS664,4,3.5,3,4.5,1,4.5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,600285,Traditional Chinese Medicine II,2022_Q3,test,27.281
+GS665,5,5,5,5,1,4.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,300516,Other Electronics II,2024_Q4,test,29.312
+GS666,3,3,3,3,3,1,2.5,Partially related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,600125,Railways and Highways,2021_Q1,test,25.219
+GS667,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2020,002360,Chemical Products,2020_Q1,test,22.281
+GS668,4.5,4,4,5,1,1,1,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,002824,Industrial Metals,2021_Q4,test,25.219
+GS669,4.5,4,4,4.5,1,5,3.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2023,002199,Electronic Components,2023_Q5,test,28.75
+GS670,2.5,2,2.0,2.0,,1.5,3,Partially related,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B midpoint (diff 2),F5 evidence-sufficiency boundary (missing),A/B mean (diff 1),A=B,A=B,2022,301126,Pharmaceutical Commerce,2022_Q1,test,27.312
+GS671,4.5,4,4,4.5,1,4,1,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,603669,Chemical Pharmaceuticals,2022_Q4,test,27.281
+GS672,5,5,5,5,1,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,600309,Chemical Products,2021_Q2,test,25.219
+GS673,3,3,2.5,3.5,1,2.5,3,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2020,603197,Auto Parts,2020_Q2,test,22.25
+GS674,2.5,2,2.5,1,,1,2.5,Partially related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,Both abstained (missing),A=B,A/B mean (diff 1),A=B,2024,600026,Shipping and Ports,2024_Q1,test,29.344
+GS675,5,5,5,5,1,2.0,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2023,601200,Environmental Governance,2023_Q1,test,28.75
+GS676,5,5,4,5,1,1.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2022,603390,Auto Parts,2022_Q5,test,27.281
+GS677,3,3.5,3.5,4,1,4.5,1,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,300835,New Metal Materials,2023_Q4,test,28.719
+GS678,5,4,4,4.5,1,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,002779,Special Equipment,2023_Q3,test,28.75
+GS679,5,5,5,5,1,1,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,000970,New Metal Materials,2023_Q2,test,28.719
+GS680,5,4.5,4,5,1,2.0,1,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2021,301031,Other Electronics II,2021_Q3,test,25.219
+GS681,5,5,4,5,3,1,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,300576,Electronic Chemicals II,2020_Q5,test,22.281
+GS682,4,3.5,3,4.5,1.5,5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2024,002728,Traditional Chinese Medicine II,2024_Q2,test,29.312
+GS683,5,5,4,5,1,4,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,688598,Non-metallic Materials II,2021_Q5,test,25.219
+GS684,3,3.5,3,4,1,4,3.5,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2020,300863,Auto Parts,2020_Q3,test,22.281
+GS685,3,3,3.5,4.5,1.5,2.0,3,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,2020,002843,General Equipment,2020_Q4,test,22.25
+GS686,5,4,4,4.5,1,1.5,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2022,300933,Power Grid Equipment,2022_Q2,test,27.281
+GS687,5,5,5,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,002063,Software Development,2024_Q5,test,29.344
+GS688,4,4,4,4,1.5,1,4,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2024,600794,Logistics,2024_Q3,test,29.344
+GS689,5,4,4,5,1,2.0,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2022,600819,Glass and Fiberglass,2022_Q3,test,27.281
+GS690,5,5,4,4.5,1.5,2.5,4.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2024,301027,Engineering Consulting Services II,2024_Q4,test,29.312
+GS691,4,3.5,4,3.5,1.5,1,1,Partially related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2021,002542,Specialty Engineering,2021_Q1,test,25.219
+GS692,2.5,2,1,2.0,,1,1.5,Partially related,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),Both abstained (missing),A=B,A/B mean (diff 1),A=B,2020,600575,Electric Power,2020_Q1,test,22.281
+GS693,5,5,4,4.5,1,4,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,301043,General Equipment,2021_Q4,test,25.219
+GS694,5,5,5,5,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,688468,Medical Devices,2023_Q5,test,28.75
+GS695,5,5,4,4.5,1.5,1,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,000761,Ordinary Steel,2022_Q1,test,27.312
+GS696,4.5,4,4,4.0,1,1.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A/B midpoint (diff 2),A=B,A/B mean (diff 1),A=B,A=B,2022,002290,Home Appliance Components II,2022_Q4,test,27.281
+GS697,3,3,2.5,4,1,1,1,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2021,000659,Packaging and Printing,2021_Q2,test,25.219
+GS698,3,3,3,3,4,4.5,3,Partially related,A=B,A=B,A=B,A=B,F5 consensus (v1.4),A/B mean (diff 1),A=B,A=B,2020,603322,IT Services II,2020_Q2,test,22.25
+GS699,5,5,5,5,1,1.5,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,300389,Optoelectronics,2024_Q1,test,29.344
+GS700,,,,,,,,Partially related,One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided invalid (missing),One-sided abstention (missing),One-sided invalid (missing),One-sided invalid (missing),applicability midpoint (inconsistent),2023,000419,General Retail,2023_Q1,test,28.75
+GS701,5,5,5,5,1,5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,688048,Semiconductors,2022_Q5,test,27.281
+GS702,5,5,5,5,1,5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,688066,IT Services II,2023_Q4,test,28.719
+GS703,4.5,4.5,5,4.5,1,2.0,3,Partially related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B midpoint (diff 2),A=B,applicability midpoint (inconsistent),2023,300079,IT Services II,2023_Q3,test,28.75
+GS704,5,4.5,4,4.5,1,1.5,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,2023,603008,Household Products,2023_Q2,test,28.719
+GS705,5,5,5,5,1,4,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,300329,Cultural and Entertainment Products,2021_Q3,test,25.219
+GS706,5,4.5,4,4,1,3.5,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2020,600268,Power Grid Equipment,2020_Q5,test,22.281
+GS707,4,3.5,4,4,1,5,2,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,applicability midpoint (inconsistent),2024,603568,Environmental Governance,2024_Q2,test,29.312
+GS708,5,5,3.0,4.5,1,5,4.5,R&D-related,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,002929,Telecom Services,2021_Q5,test,25.219
+GS709,4,3,3,4,1,3.5,3,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2020,300713,Other Power Equipment II,2020_Q3,test,22.281
+GS710,5,5,5,5,1,4,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2020,300177,Military Electronics II,2020_Q4,test,22.25
+GS711,5,5,5,5,1,1,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,000652,Conglomerates II,2022_Q2,test,27.281
+GS712,5,5,4.5,5,1,4,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2024,688558,General Equipment,2024_Q5,test,29.344
+GS713,4.5,4,3.5,4,2,1,2,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2024,600527,Chemical Fibers,2024_Q3,test,29.344
+GS714,5,4,3,4.5,1,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2022,603719,Snack Foods,2022_Q3,test,27.281
+GS715,4,3,4,4,1,1.5,2.5,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,603638,Construction Machinery,2024_Q4,test,29.312
+GS716,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2021,300057,Industrial Metals,2021_Q1,test,25.219
+GS717,2,2,2.0,1,,2.0,1,Partially related,A=B,A=B,A/B midpoint (diff 2),A=B,Both abstained (missing),A/B midpoint (diff 2),A=B,A=B,2020,603399,Energy Metals,2020_Q1,test,22.281
+GS718,5,5,4,5,1,2.0,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2021,002855,Consumer Electronics,2021_Q4,test,25.219
+GS719,5,5,4.5,5,1,5,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,688739,Biological Products,2023_Q5,test,28.75
+GS720,3,3,3,3.5,1.5,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2022,600660,Auto Parts,2022_Q1,test,27.312
+GS721,5,5,4,5,1,4.5,2.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2022,301150,Batteries,2022_Q4,test,27.281
+GS722,3,4,3,4,1.5,1,3.5,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),applicability midpoint (inconsistent),2021,603598,Advertising and Marketing,2021_Q2,test,25.219
+GS723,4,3,3,3,,1,1,R&D-related,A=B,A=B,A=B,A=B,Both abstained (missing),A=B,A=B,A=B,2020,000510,Chemical Raw Materials,2020_Q2,test,22.25
+GS724,3,3,2.5,3,4,1.5,1,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2024,600125,Railways and Highways,2024_Q1,test,29.344
+GS725,3,4,5,4.5,1,2.5,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2023,002258,Agrochemical Products,2023_Q1,test,28.75
+GS726,5,5,4,5,1,4,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,600222,Traditional Chinese Medicine II,2022_Q5,test,27.281
+GS727,5,5,5,4.5,1,1,3,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2023,300619,Batteries,2023_Q4,test,28.719
+GS728,3,3.5,3.5,4.5,1,2.0,1.5,R&D-related,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2023,300227,Automation Equipment,2023_Q3,test,28.75
+GS729,4.5,4,4,4,1,3.5,3,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,002303,Packaging and Printing,2023_Q2,test,28.719
+GS730,5,5,5,5,1,2.0,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2021,600320,Special Equipment,2021_Q3,test,25.219
+GS731,5,5,4.5,5,1,4,1,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2020,688126,Semiconductors,2020_Q5,test,22.281
+GS732,5,5,5,5,2.5,4.5,2,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2024,002550,Chemical Pharmaceuticals,2024_Q2,test,29.312
+GS733,5,4,4,4.5,1,4,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,300968,Consumer Electronics,2021_Q5,test,25.219
+GS734,4,3,5,4.5,1,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,300381,Chemical Pharmaceuticals,2020_Q3,test,22.281
+GS735,4,4,4,4,1.5,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2020,300513,Telecom Services,2020_Q4,test,22.25
+GS736,4,4,3.5,4.0,3,3,2,Partially related,A=B,A=B,A/B mean (diff 1),A/B midpoint (diff 2),A=B,A=B,A=B,A=B,2022,002654,Optoelectronics,2022_Q2,test,27.281
+GS737,5,5,5,5,1,4,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,688576,Medical Devices,2024_Q5,test,29.344
+GS738,5,4.5,5,5,1,4,3,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2024,000837,General Equipment,2024_Q3,test,29.344
+GS739,4.5,4,4,4,1,2,1,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,002890,Special Equipment,2022_Q3,test,27.281
+GS740,5,5,4,4.5,1,4,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,603321,Special Equipment,2024_Q4,test,29.312
+GS741,,,,,,,,Non-R&D text,Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),Both blank (missing),A=B,2021,601678,Chemical Raw Materials,2021_Q1,test,25.219
+GS742,3,3,3,3.5,4,1,1,Partially related,A=B,A=B,A=B,A/B mean (diff 1),F5 consensus (v1.4),A=B,A=B,applicability midpoint (inconsistent),2020,300406,Medical Devices,2020_Q1,test,22.281
+GS743,3,3,3,3.5,1.5,5,1,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,2021,002471,Power Grid Equipment,2021_Q4,test,25.219
+GS744,5,5,5,5,1,4.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,688478,Semiconductors,2023_Q5,test,28.75
+GS745,2.5,2.5,1.5,4,1.5,1,1,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2022,600854,Major Home Appliances,2022_Q1,test,27.312
+GS746,5,4.5,4,4.5,1,3.5,2.5,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2022,603181,Chemical Products,2022_Q4,test,27.281
+GS747,4.5,4.5,3.5,4.5,1,4,1,Partially related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,applicability midpoint (inconsistent),2021,605158,New Metal Materials,2021_Q2,test,25.219
+GS748,4,4,4,4,1,1,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,002481,Agricultural Product Processing,2020_Q2,test,22.25
+GS749,4,4,3.5,4,1.5,2.5,3.5,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B midpoint (diff ≥3),A/B mean (diff 1),applicability midpoint (inconsistent),2024,600037,TV and Broadcasting II,2024_Q1,test,29.344
+GS750,1,1.5,1,1,,1,3,Partially related,A=B,A/B mean (diff 1),A=B,A=B,Both abstained (missing),A=B,A=B,A=B,2023,600657,Real Estate Development,2023_Q1,test,28.75
+GS751,5,5,4,5,1,3.5,2,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,600721,Medical Services,2022_Q5,test,27.281
+GS752,5,5,5,5,1,2.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff ≥3),A/B mean (diff 1),A=B,2023,002037,Chemical Products,2023_Q4,test,28.719
+GS753,5,4,4,5,1,1,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2023,000559,Auto Parts,2023_Q3,test,28.75
+GS754,3,4,3.5,4,1,4.5,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,301390,Engineering Consulting Services II,2023_Q2,test,28.719
+GS755,5,4,4,4.5,1,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,002723,Lighting Equipment II,2021_Q3,test,25.219
+GS756,5,4,4,4,1,2.0,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2020,300126,General Equipment,2020_Q5,test,22.281
+GS757,5,4,4,4.5,1,1,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,002470,Agrochemical Products,2024_Q2,test,29.312
+GS758,5,5,5,5,1,5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,000977,Computer Equipment,2021_Q5,test,25.219
+GS759,4,4,3,3.5,2.5,1,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,applicability midpoint (inconsistent),2020,603970,Agrochemical Products,2020_Q3,test,22.281
+GS760,5,4,3,4,1,5,1,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2020,000536,Optoelectronics,2020_Q4,test,22.25
+GS761,4.5,4,4,4.5,1,3,2.5,R&D-related,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,603757,General Equipment,2022_Q2,test,27.281
+GS762,5,5,4,5,1,5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,300853,Automation Equipment,2024_Q5,test,29.344
+GS763,4,3.5,3,4,2,3,3,Partially related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2024,603022,Packaging and Printing,2024_Q3,test,29.344
+GS764,4,4,3.5,5,1,4,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2022,603786,Auto Parts,2022_Q3,test,27.281
+GS765,3,4,3.5,4,1.5,4,4,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2024,300838,General Equipment,2024_Q4,test,29.312
+GS766,5,4.5,5,5,2,1,3.5,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2021,601899,Precious Metals,2021_Q1,test,25.219
+GS767,4,3,2,3,2.5,1.5,1,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2020,002868,Animal Health II,2020_Q1,test,22.281
+GS768,5,5,5,5,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,688039,IT Services II,2021_Q4,test,25.219
+GS769,5,5,5,5,1,4.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,688819,Batteries,2023_Q5,test,28.75
+GS770,4.5,4,4,5,1,1,1,R&D-related,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,A=B,2022,003816,Electric Power,2022_Q1,test,27.312
+GS771,5,5,4,5,1,4.5,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2022,688390,Photovoltaic Equipment,2022_Q4,test,27.281
+GS772,3,3,3,4,1.5,1.5,1.5,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),applicability midpoint (inconsistent),2021,603937,Industrial Metals,2021_Q2,test,25.219
+GS773,4.5,4,2.5,4.5,1.5,4,3.5,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,2020,300867,Environmental Governance,2020_Q2,test,22.25
+GS774,3,3,2,3.5,,1,3,Partially related,A=B,A=B,A=B,A/B mean (diff 1),F5 consensus (abstention → missing),A=B,A=B,A=B,2024,002128,Coal Mining,2024_Q1,test,29.344
+GS775,3,3,3,4,1,1.5,3.5,Partially related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2023,603898,Household Products,2023_Q1,test,28.75
+GS776,5,4.5,4,5,1,5,2,R&D-related,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,A=B,2022,300102,Optoelectronics,2022_Q5,test,27.281
+GS777,3.5,4.5,4,4.5,1,1,2.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2023,603901,Special Equipment,2023_Q4,test,28.719
+GS778,4.5,4.5,4.5,5,1,1,3,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,A=B,2023,300534,Traditional Chinese Medicine II,2023_Q3,test,28.75
+GS779,5,5,5,5,2,1,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,2023,000543,Electric Power,2023_Q2,test,28.719
+GS780,3.5,4.5,5,4.5,1,1,1.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2021,301082,Power Grid Equipment,2021_Q3,test,25.219
+GS781,5,5,4,4.5,1,5,4.5,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2020,600131,IT Services II,2020_Q5,test,22.281
+GS782,5,4,4,4.5,1,2.5,4,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A/B midpoint (diff ≥3),A=B,A=B,2024,002937,Auto Parts,2024_Q2,test,29.312
+GS783,5,5,5,5,1,4,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2021,688007,Consumer Electronics,2021_Q5,test,25.219
+GS784,5,4,4,4.5,2,1,2,R&D-related,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2020,000930,Agricultural Product Processing,2020_Q3,test,22.281
+GS785,5,4,3.5,4.5,1,1.5,3,Partially related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2020,603390,Auto Parts,2020_Q4,test,22.25
+GS786,5,5,5,5,1,2.0,1.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A/B mean (diff 1),A=B,2022,603690,Semiconductors,2022_Q2,test,27.281
+GS787,5,5,5,5,1,2.0,4,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2024,688105,Biological Products,2024_Q5,test,29.344
+GS788,5,5,5,5,1,4.5,3.5,R&D-related,A=B,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2024,300745,Auto Parts,2024_Q3,test,29.344
+GS789,4,4,3,4,2.5,1.5,3,Partially related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,2022,001287,Other Electronics II,2022_Q3,test,27.281
+GS790,5,5,5,5,1,1,3,R&D-related,A=B,A=B,A=B,A=B,A=B,A=B,A=B,A=B,2024,600226,Electric Power,2024_Q4,test,29.312
+GS791,4,3.5,3,3.5,2,1,3,R&D-related,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,A=B,2021,000596,Liquor II,2021_Q1,test,25.219
+GS792,3.0,2.5,3,1,,1,1,Partially related,A/B midpoint (diff 2),A/B mean (diff 1),A=B,A=B,Both abstained (missing),A=B,A=B,A=B,2020,600156,Textile Manufacturing,2020_Q1,test,22.281
+GS793,4.5,3.5,3.5,4.5,1,4.5,1.5,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,2021,300533,Games II,2021_Q4,test,25.219
+GS794,4.5,4.5,5,4,1,3.5,1,R&D-related,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,2023,300042,Computer Equipment,2023_Q5,test,28.75
+GS795,3,3,3,4,1,2.0,2,Partially related,A=B,A=B,A=B,A=B,A=B,A/B midpoint (diff 2),A=B,A=B,2022,603697,Snack Foods,2022_Q1,test,27.312
+GS796,4.5,5,4.5,4.5,1,1,3.5,R&D-related,A/B mean (diff 1),A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,2022,603601,Glass and Fiberglass,2022_Q4,test,27.281
+GS797,5,5,5,5,1.5,1,4,R&D-related,A=B,A=B,A=B,A=B,A/B mean (diff 1),A=B,A=B,A=B,2021,600111,Minor Metals,2021_Q2,test,25.219
+GS798,3,3,2.5,5,2,3.5,4,Partially related,A=B,A=B,A/B mean (diff 1),A=B,A=B,A/B mean (diff 1),A=B,applicability midpoint (inconsistent),2020,603118,Telecom Equipment,2020_Q2,test,22.25
+GS799,5,4,4.5,4.5,1,5,1,R&D-related,A=B,A=B,A/B mean (diff 1),A/B mean (diff 1),A=B,A=B,A=B,A=B,2024,920008,Military Electronics II,2024_Q1,test,29.344
+GS800,4,4,3.5,4,1.5,1,3,R&D-related,A=B,A=B,A/B mean (diff 1),A=B,A/B mean (diff 1),A=B,A=B,A=B,2023,000426,Precious Metals,2023_Q1,test,28.75

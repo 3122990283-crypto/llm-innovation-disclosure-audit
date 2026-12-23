@@ -1,0 +1,19 @@
+﻿outcome,arm_or_spec,probe,δ_main,main_bound_verdict,δ_rel,relative_bound_verdict,upper95,MDE80
+Revenue growth,Qwen,3-axis composite,0.0016,T1 sufficient,0.0016001,T1 sufficient,0.000481,0.00033
+Revenue growth,Qwen,3-axis parallel,0.0016,T2,0.0016001,T2,0.001696,0.001375
+Revenue growth,Qwen,4-axis parallel,0.0016,T3,0.0016001,T3,0.001798,0.002007
+Revenue growth,ens,3-axis composite,0.0016,T1 sufficient,0.0016001,T1 sufficient,0.000512,0.00033
+Revenue growth,ens,3-axis parallel,0.0016,T1 sufficient,0.0016001,T1 sufficient,0.001415,0.001375
+Revenue growth,ens,4-axis parallel,0.0016,T1 narrow,0.0016001,T1 narrow,0.001514,0.002006
+Earnings quality,Qwen,3-axis composite,0.0016,T1 sufficient,0.0002728,T2,0.000308,0.000223
+Earnings quality,Qwen,3-axis parallel,0.0016,T2,0.0002728,T3,0.001937,0.000929
+Earnings quality,Qwen,4-axis parallel,0.0016,T2,0.0002728,T3,0.001998,0.001357
+Earnings quality,ens,3-axis composite,0.0016,T1 sufficient,0.0002728,T2,0.000356,0.000224
+Earnings quality,ens,3-axis parallel,0.0016,T2,0.0002728,T3,0.001989,0.00093
+Earnings quality,ens,4-axis parallel,0.0016,T2,0.0002728,T3,0.002112,0.001357
+Gross margin,Qwen,3-axis composite,0.0016,T1 sufficient,2.79e-05,T3,0.000138,3.9e-05
+Gross margin,Qwen,3-axis parallel,0.0016,T1 sufficient,2.79e-05,T3,0.000167,0.000164
+Gross margin,Qwen,4-axis parallel,0.0016,T1 sufficient,2.79e-05,T3,0.000174,0.00024
+Gross margin,ens,3-axis composite,0.0016,T1 sufficient,2.79e-05,T3,0.000131,3.9e-05
+Gross margin,ens,3-axis parallel,0.0016,T1 sufficient,2.79e-05,T3,0.00016,0.000164
+Gross margin,ens,4-axis parallel,0.0016,T1 sufficient,2.79e-05,T3,0.000174,0.00024

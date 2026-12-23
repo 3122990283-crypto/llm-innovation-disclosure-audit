@@ -1,0 +1,13 @@
+﻿outcome,Y,N,model,k_added,R2_base,dR2,Innov_RDI_Pearson_r,Innov_RDI_R2,ln_REXP_RDI_corr,RESEARCH_YOY_RDI_corr
+Revenue growth,YSTZ,25245,Parallel 3 components (3 cols),3,0.144675,0.026976,0.9601,0.9218,0.2703,-0.0007
+Revenue growth,YSTZ,25245,Entropy-TOPSIS composite Innov (1 col),1,0.144675,0.020469,0.9601,0.9218,0.2703,-0.0007
+Revenue growth,YSTZ,25245,Equal-weight TOPSIS composite Innov_eq (1 col),1,0.144675,0.00727,0.9601,0.9218,0.2703,-0.0007
+Revenue growth,YSTZ,25245,RDI single column (1 col),1,0.144675,0.021422,0.9601,0.9218,0.2703,-0.0007
+ROE,ROE,25156,Parallel 3 components (3 cols),3,0.44616,0.006426,0.9601,0.9218,0.27,-0.0007
+ROE,ROE,25156,Entropy-TOPSIS composite Innov (1 col),1,0.44616,0.001467,0.9601,0.9218,0.27,-0.0007
+ROE,ROE,25156,Equal-weight TOPSIS composite Innov_eq (1 col),1,0.44616,3.4e-05,0.9601,0.9218,0.27,-0.0007
+ROE,ROE,25156,RDI single column (1 col),1,0.44616,0.00223,0.9601,0.9218,0.27,-0.0007
+Gross margin,XSMLL,25242,Parallel 3 components (3 cols),3,0.893463,0.000463,0.9601,0.9218,0.2704,-0.0009
+Gross margin,XSMLL,25242,Entropy-TOPSIS composite Innov (1 col),1,0.893463,0.000393,0.9601,0.9218,0.2704,-0.0009
+Gross margin,XSMLL,25242,Equal-weight TOPSIS composite Innov_eq (1 col),1,0.893463,0.000411,0.9601,0.9218,0.2704,-0.0009
+Gross margin,XSMLL,25242,RDI single column (1 col),1,0.893463,0.000352,0.9601,0.9218,0.2704,-0.0009

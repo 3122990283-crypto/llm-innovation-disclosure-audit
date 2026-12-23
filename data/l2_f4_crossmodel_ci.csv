@@ -1,0 +1,2 @@
+﻿item,column,n,n_firms,rho,rho_CI95,rho_p,ICC21,ICC_CI95,boot_n,mean_qwen,mean_gemma
+F4 R&D stage,stage_ord,21095,4798,0.649,"[0.637, 0.662]",0.706,0.674,"[0.661, 0.688]",1000,4.414,4.109

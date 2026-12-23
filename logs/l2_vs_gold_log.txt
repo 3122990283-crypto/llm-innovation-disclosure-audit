@@ -1,0 +1,82 @@
+
+### l2_local_scores.csv ｜ matched gold standard 800/800 docs(OK rows in result file: 21240)
+           n      ρ     τb    ±1band  model_mean  human_mean     top_band   human≥4  rho(chars)  human_rho(chars)  d(chars)_vs_human
+field                                                                                    
+F1 rd_intensity  766  0.644  0.596  0.749  3.96  4.34  0.913  0.795  0.597    0.569      0.027
+F2 specificity   766  0.683  0.624  0.860  3.93  4.18  0.897  0.764  0.586    0.706     -0.119
+F3 novelty   766  0.599  0.540  0.406  2.78  3.97  0.285  0.679  0.532    0.552     -0.020
+F4 rd_stage  766  0.342  0.308  0.552  3.43  4.33  0.242  0.871  0.374    0.622     -0.248
+F5 commercial_distance  715  0.075  0.069  0.628  2.07  1.30  0.112  0.013 -0.060   -0.423      0.364
+F6 risk_disclosure  766  0.690  0.597  0.598  1.88  2.58  0.021  0.321  0.272    0.361     -0.088
+F7 digital   766  0.774  0.680  0.873  2.76  2.58  0.470  0.124  0.246    0.217      0.028
+7-field value vectors: 159 distinct (n=800) | top-10 share 46.0% | human same-scale 606 distinct
+
+### l2_local_scores_v2.csv ｜ matched gold standard 799/800 docs(OK rows: 799)
+           n      ρ     τb    ±1band  model_mean  human_mean     top_band   human≥4  rho(chars)  human_rho(chars)  d(chars)_vs_human
+field                                                                                    
+F1 rd_intensity  765  0.826  0.713  0.790  3.64  4.34  0.507  0.795  0.698    0.569      0.128
+F2 specificity   765  0.853  0.737  0.959  3.71  4.18  0.554  0.763  0.702    0.706     -0.004
+F3 novelty   765  0.822  0.711  0.583  3.01  3.97  0.152  0.678  0.593    0.552      0.041
+F4 rd_stage  765  0.449  0.405  0.902  4.51  4.33  0.779  0.871  0.484    0.622     -0.138
+F5 commercial_distance  714  0.454  0.425  0.752  0.48  1.30  0.003  0.013 -0.407   -0.424      0.017
+F6 risk_disclosure  765  0.863  0.741  0.686  1.65  2.58  0.088  0.322  0.391    0.361      0.031
+F7 digital   765  0.860  0.747  0.877  2.21  2.58  0.052  0.123  0.324    0.217      0.107
+7-field value vectors: 716 distinct (n=799) | top-10 share 4.4% | human same-scale 606 distinct
+
+### l2_local_scores_v3.csv ｜ matched gold standard 798/800 docs(OK rows: 798)
+           n      ρ     τb    ±1band  model_mean  human_mean     top_band   human≥4  rho(chars)  human_rho(chars)  d(chars)_vs_human
+field                                                                                    
+F1 rd_intensity  764  0.802  0.693  0.669  3.48  4.34  0.411  0.796  0.669    0.572      0.098
+F2 specificity   764  0.829  0.707  0.880  3.52  4.18  0.435  0.764  0.666    0.708     -0.042
+F3 novelty   764  0.814  0.704  0.423  2.84  3.97  0.096  0.681  0.563    0.554      0.008
+F4 rd_stage  764  0.301  0.268  0.501  3.26  4.33  0.181  0.870  0.269    0.624     -0.355
+F5 commercial_distance  713  0.215  0.188  0.586  2.02  1.30  0.008  0.013 -0.383   -0.428      0.045
+F6 risk_disclosure  764  0.873  0.754  0.648  1.53  2.58  0.081  0.321  0.370    0.365      0.006
+F7 digital   764  0.867  0.754  0.859  2.12  2.59  0.029  0.124  0.299    0.215      0.084
+7-field value vectors: 764 distinct (n=798) | top-10 share 3.0% | human same-scale 606 distinct
+
+### Side-by-side comparison (baseline l2_local_scores.csv)
+--- l2_local_scores.csv
+           n      ρ    ±1band     top_band   human≥4  rho(chars)  human_rho(chars)  d(chars)_vs_human
+field                                                                 
+F1 rd_intensity  766  0.644  0.749  0.913  0.795  0.597    0.569      0.027
+F2 specificity   766  0.683  0.860  0.897  0.764  0.586    0.706     -0.119
+F3 novelty   766  0.599  0.406  0.285  0.679  0.532    0.552     -0.020
+F4 rd_stage  766  0.342  0.552  0.242  0.871  0.374    0.622     -0.248
+F5 commercial_distance  715  0.075  0.628  0.112  0.013 -0.060   -0.423      0.364
+F6 risk_disclosure  766  0.690  0.598  0.021  0.321  0.272    0.361     -0.088
+F7 digital   766  0.774  0.873  0.470  0.124  0.246    0.217      0.028
+--- l2_local_scores_v2.csv
+           n      ρ    ±1band     top_band   human≥4  rho(chars)  human_rho(chars)  d(chars)_vs_human
+field                                                                 
+F1 rd_intensity  765  0.826  0.790  0.507  0.795  0.698    0.569      0.128
+F2 specificity   765  0.853  0.959  0.554  0.763  0.702    0.706     -0.004
+F3 novelty   765  0.822  0.583  0.152  0.678  0.593    0.552      0.041
+F4 rd_stage  765  0.449  0.902  0.779  0.871  0.484    0.622     -0.138
+F5 commercial_distance  714  0.454  0.752  0.003  0.013 -0.407   -0.424      0.017
+F6 risk_disclosure  765  0.863  0.686  0.088  0.322  0.391    0.361      0.031
+F7 digital   765  0.860  0.877  0.052  0.123  0.324    0.217      0.107
+--- l2_local_scores_v3.csv
+           n      ρ    ±1band     top_band   human≥4  rho(chars)  human_rho(chars)  d(chars)_vs_human
+field                                                                 
+F1 rd_intensity  764  0.802  0.669  0.411  0.796  0.669    0.572      0.098
+F2 specificity   764  0.829  0.880  0.435  0.764  0.666    0.708     -0.042
+F3 novelty   764  0.814  0.423  0.096  0.681  0.563    0.554      0.008
+F4 rd_stage  764  0.301  0.501  0.181  0.870  0.269    0.624     -0.355
+F5 commercial_distance  713  0.215  0.586  0.008  0.013 -0.383   -0.428      0.045
+F6 risk_disclosure  764  0.873  0.648  0.081  0.321  0.370    0.365      0.006
+F7 digital   764  0.867  0.859  0.029  0.124  0.299    0.215      0.084
+
+### Gates (l2_local_scores_v2.csv vs l2_local_scores.csv)
+  ① No ρ regression (per-field Δρ ≥ −0.02): PASS | Δρ = {'F1 rd_intensity': 0.182, 'F2 specificity': 0.17, 'F3 novelty': 0.223, 'F4 rd_stage': 0.107, 'F5 commercial_distance': 0.379, 'F6 risk_disclosure': 0.173, 'F7 digital': 0.086}
+  ② Break ceiling (numeric field top-band share < 0.70): PASS | measured = {'F1 rd_intensity': 0.507, 'F2 specificity': 0.554, 'F3 novelty': 0.152, 'F5 commercial_distance': 0.003, 'F6 risk_disclosure': 0.088, 'F7 digital': 0.052}
+  ③ Length coupling same level as human (per-field |Δ − human| ≤ 0.10): FAIL | deviation = {'F1 rd_intensity': 0.128, 'F2 specificity': -0.004, 'F3 novelty': 0.041, 'F4 rd_stage': -0.138, 'F5 commercial_distance': 0.017, 'F6 risk_disclosure': 0.031, 'F7 digital': 0.107}
+     Legacy metric (Δρ(chars) vs l2_local_scores.csv) mean 0.034 ｜ {'F1 rd_intensity': 0.101, 'F2 specificity': 0.116, 'F3 novelty': 0.061, 'F4 rd_stage': 0.11, 'F5 commercial_distance': -0.347, 'F6 risk_disclosure': 0.119, 'F7 digital': 0.078} -- humans themselves are strongly coupled; diagnostic only
+
+### Gates (l2_local_scores_v3.csv vs l2_local_scores.csv)
+  ① No ρ regression (per-field Δρ ≥ −0.02): FAIL | Δρ = {'F1 rd_intensity': 0.158, 'F2 specificity': 0.146, 'F3 novelty': 0.215, 'F4 rd_stage': -0.041, 'F5 commercial_distance': 0.14, 'F6 risk_disclosure': 0.183, 'F7 digital': 0.093}
+  ② Break ceiling (numeric field top-band share < 0.70): PASS | measured = {'F1 rd_intensity': 0.411, 'F2 specificity': 0.435, 'F3 novelty': 0.096, 'F5 commercial_distance': 0.008, 'F6 risk_disclosure': 0.081, 'F7 digital': 0.029}
+  ③ Length coupling same level as human (per-field |Δ − human| ≤ 0.10): FAIL | deviation = {'F1 rd_intensity': 0.098, 'F2 specificity': -0.042, 'F3 novelty': 0.008, 'F4 rd_stage': -0.355, 'F5 commercial_distance': 0.045, 'F6 risk_disclosure': 0.006, 'F7 digital': 0.084}
+     Legacy metric (Δρ(chars) vs l2_local_scores.csv) mean -0.013 ｜ {'F1 rd_intensity': 0.072, 'F2 specificity': 0.08, 'F3 novelty': 0.031, 'F4 rd_stage': -0.105, 'F5 commercial_distance': -0.323, 'F6 risk_disclosure': 0.098, 'F7 digital': 0.053} -- humans themselves are strongly coupled; diagnostic only
+
+Overall verdict: v2 failed the gates; revise the prompt before full scoring

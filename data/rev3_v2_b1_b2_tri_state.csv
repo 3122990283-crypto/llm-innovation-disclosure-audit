@@ -1,0 +1,16 @@
+﻿baseline_arm,outcome,Y,probe,N,R2_base,ΔR²,CI95,upper95,MDE80,δ_main,δ_rel,main_bound_verdict,relative_bound_verdict
+B1 same start (baseline excl. RDI),Revenue growth,YSTZ,3-axis composite,21242,0.112134,9.3e-05,"[0.000001,0.000481]",0.000481,0.00033,0.0016,0.0016001,T1 sufficient,T1 sufficient
+B1 same start (baseline excl. RDI),Revenue growth,YSTZ,3-axis parallel,21242,0.112134,0.000671,"[0.000220,0.001696]",0.001696,0.001375,0.0016,0.0016001,T2,T2
+B2 controlling RDI (baseline incl. RDI),Revenue growth,YSTZ,3-axis composite,21242,0.128134,4e-06,"[0.000000,0.000232]",0.000232,0.000324,0.0016,0.0016001,T1 sufficient,T1 sufficient
+B2 controlling RDI (baseline incl. RDI),Revenue growth,YSTZ,3-axis parallel,21242,0.128134,9e-05,"[0.000014,0.000631]",0.000631,0.001351,0.0016,0.0016001,T1 sufficient,T1 sufficient
+B1 same start (baseline excl. RDI),Revenue growth,YSTZ,RDI (reference anchor),21242,0.112134,0.016001,"[0.011863,0.020745]",0.020745,0.000324,0.0016,0.0016001,T2,T2
+B1 same start (baseline excl. RDI),ROE,ROE,3-axis composite,21242,0.39932,5.7e-05,"[0.000000,0.000308]",0.000308,0.000223,0.0016,0.0002728,T1 sufficient,T2
+B1 same start (baseline excl. RDI),ROE,ROE,3-axis parallel,21242,0.39932,0.001122,"[0.000529,0.001937]",0.001937,0.000929,0.0016,0.0002728,T2,T3
+B2 controlling RDI (baseline incl. RDI),ROE,ROE,3-axis composite,21242,0.402049,0.000116,"[0.000001,0.000428]",0.000428,0.000222,0.0016,0.0002728,T1 sufficient,T2
+B2 controlling RDI (baseline incl. RDI),ROE,ROE,3-axis parallel,21242,0.402049,0.000852,"[0.000376,0.001606]",0.001606,0.000926,0.0016,0.0002728,T2,T3
+B1 same start (baseline excl. RDI),ROE,ROE,RDI (reference anchor),21242,0.39932,0.002728,"[0.001463,0.004466]",0.004466,0.000222,0.0016,0.0002728,T2,T2
+B1 same start (baseline excl. RDI),Gross margin,XSMLL,3-axis composite,21242,0.893828,5.8e-05,"[0.000015,0.000138]",0.000138,3.9e-05,0.0016,2.79e-05,T1 sufficient,T3
+B1 same start (baseline excl. RDI),Gross margin,XSMLL,3-axis parallel,21242,0.893828,6.8e-05,"[0.000025,0.000167]",0.000167,0.000164,0.0016,2.79e-05,T1 sufficient,T3
+B2 controlling RDI (baseline incl. RDI),Gross margin,XSMLL,3-axis composite,21242,0.894108,4.4e-05,"[0.000007,0.000113]",0.000113,3.9e-05,0.0016,2.79e-05,T1 sufficient,T3
+B2 controlling RDI (baseline incl. RDI),Gross margin,XSMLL,3-axis parallel,21242,0.894108,6e-05,"[0.000020,0.000148]",0.000148,0.000164,0.0016,2.79e-05,T1 sufficient,T3
+B1 same start (baseline excl. RDI),Gross margin,XSMLL,RDI (reference anchor),21242,0.893828,0.000279,"[0.000128,0.000531]",0.000531,3.9e-05,0.0016,2.79e-05,T1 sufficient,T3

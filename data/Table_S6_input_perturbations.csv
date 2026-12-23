@@ -1,0 +1,4 @@
+﻿perturbation,design,result
+"Truncation length 9,000 → 12,000 chars","Re-scored the 1,135 docs hitting the cap (749 still hit the new cap)","Field-level ρs **0.848-0.976**; 15 ΔR² cells **all same sign**, max diff **3.5e-5**; only risk disclosure moves ≥1 band for 30.5%"
+Prompt v1 → v2,Re-run on the same gold standard,All fields' Δρ **positive** (+0.086 to +0.379)
+"**Segment start shifted 2,000 chars earlier**","600 docs, length strictly 9,000 chars, 78% overlap with original; 0 failures","F1 **0.942**/F2 0.923/F3 0.925/F5 0.904/F7 **0.945**, ≥1-band move 8.3-10.5%; only risk disclosure **0.770**, ≥1-band move **21.5%**, Δmean +0.0522"

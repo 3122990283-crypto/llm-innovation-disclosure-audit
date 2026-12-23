@@ -1,0 +1,31 @@
+﻿Y,baseline_spec,probe,N,within_R2_base,within_ΔR² (share of two-way TSS),partial_R2 (baseline residual SSR drop),Wald_chi2,p_Wald
+YSTZ,Baseline excl. RDI (Fin+length+controls),L2 3-axis composite (total),21242,0.076521,0.000013,0.000014,0.14,0.708388
+YSTZ,Baseline excl. RDI (Fin+length+controls),L2 3-axis parallel,21242,0.076521,0.000156,0.000169,1.79,0.617692
+YSTZ,Baseline excl. RDI (Fin+length+controls),RDI single column,21242,0.076521,0.032666,0.035372,139.95,0.000000
+YSTZ,Baseline incl. RDI (Fin+RDI+length+controls),L2 3-axis composite (total),21242,0.109187,0.000003,0.000003,0.03,0.864512
+YSTZ,Baseline incl. RDI (Fin+RDI+length+controls),L2 3-axis parallel,21242,0.109187,0.000216,0.000243,2.6,0.456705
+ROE,Baseline excl. RDI (Fin+length+controls),L2 3-axis composite (total),21242,0.050187,0.000017,0.000018,0.2,0.656701
+ROE,Baseline excl. RDI (Fin+length+controls),L2 3-axis parallel,21242,0.050187,0.000031,0.000033,0.35,0.950717
+ROE,Baseline excl. RDI (Fin+length+controls),RDI single column,21242,0.050187,0.000546,0.000575,4.75,0.029361
+ROE,Baseline incl. RDI (Fin+RDI+length+controls),L2 3-axis composite (total),21242,0.050733,0.000015,0.000016,0.17,0.676727
+ROE,Baseline incl. RDI (Fin+RDI+length+controls),L2 3-axis parallel,21242,0.050733,0.000026,0.000028,0.29,0.961309
+XSMLL,Baseline excl. RDI (Fin+length+controls),L2 3-axis composite (total),21242,0.131820,0.000073,0.000084,1.14,0.285424
+XSMLL,Baseline excl. RDI (Fin+length+controls),L2 3-axis parallel,21242,0.131820,0.000132,0.000152,2.03,0.566661
+XSMLL,Baseline excl. RDI (Fin+length+controls),RDI single column,21242,0.131820,0.000823,0.000948,3.71,0.053976
+XSMLL,Baseline incl. RDI (Fin+RDI+length+controls),L2 3-axis composite (total),21242,0.132643,0.000078,0.000090,1.23,0.267879
+XSMLL,Baseline incl. RDI (Fin+RDI+length+controls),L2 3-axis parallel,21242,0.132643,0.000148,0.000170,2.27,0.518401
+YSTZ,Baseline excl. RDI (Fin+controls),L0 3-variable parallel,21086,0.070051,0.033107,0.035601,166.84,0.000000
+YSTZ,Baseline excl. RDI (Fin+controls),L0 equal-weight z composite (1 col),21086,0.070051,0.008409,0.009042,52.23,0.000000
+YSTZ,Baseline excl. RDI (Fin+controls),RDI single column,21051,0.070051,0.029511,0.031734,99.93,0.000000
+ROE,Baseline excl. RDI (Fin+controls),L0 3-variable parallel,21017,0.086884,0.000152,0.000166,1.64,0.649736
+ROE,Baseline excl. RDI (Fin+controls),L0 equal-weight z composite (1 col),21017,0.086884,0.000091,0.000100,0.71,0.398271
+ROE,Baseline excl. RDI (Fin+controls),RDI single column,20982,0.086884,0.004181,0.004579,3.81,0.050981
+XSMLL,Baseline excl. RDI (Fin+controls),L0 3-variable parallel,21085,0.168027,0.002784,0.003346,18.59,0.000332
+XSMLL,Baseline excl. RDI (Fin+controls),L0 equal-weight z composite (1 col),21085,0.168027,0.001504,0.001807,11.01,0.000907
+XSMLL,Baseline excl. RDI (Fin+controls),RDI single column,21050,0.168027,0.006921,0.008319,9.23,0.002381
+YSTZ,Baseline incl. RDI (Fin+RDI+controls),L0 3-variable parallel,21051,0.097889,0.028340,0.031415,160.51,0.000000
+YSTZ,Baseline incl. RDI (Fin+RDI+controls),L0 equal-weight z composite (1 col),21051,0.097889,0.005442,0.006032,36.24,0.000000
+ROE,Baseline incl. RDI (Fin+RDI+controls),L0 3-variable parallel,20982,0.087609,0.000156,0.000171,1.7,0.637062
+ROE,Baseline incl. RDI (Fin+RDI+controls),L0 equal-weight z composite (1 col),20982,0.087609,0.000047,0.000052,0.37,0.540784
+XSMLL,Baseline incl. RDI (Fin+RDI+controls),L0 3-variable parallel,21050,0.170158,0.001904,0.002294,12.67,0.005416
+XSMLL,Baseline incl. RDI (Fin+RDI+controls),L0 equal-weight z composite (1 col),21050,0.170158,0.001043,0.001257,7.83,0.005150

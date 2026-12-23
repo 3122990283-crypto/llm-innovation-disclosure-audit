@@ -1,0 +1,7 @@
+﻿trimming_scheme,weight,PS_lower,PS_upper,target_population_FULLK_N,weighted_T1_n,ESS,ESS_over_weighted_T1,max_weight,SMD_after_SIZE_w,SMD_before_SIZE_w,SMD_after_LEVERAGE_w,SMD_before_LEVERAGE_w,SMD_after_Fin,SMD_before_Fin
+Common-support overlap,1/p,0.0065,1.0,32174,22430,5195.0,0.2316,152.68,-0.011,0.18,0.108,0.002,-0.053,-0.023
+Common-support overlap,Weight 95th-pct trimming,0.0065,1.0,32174,22430,22080.0,0.9844,1.52,0.111,0.18,-0.002,0.002,-0.014,-0.023
+"PS[0.1,0.9]",1/p,0.1,0.9,32174,6402,5248.0,0.8198,9.44,0.177,0.309,0.084,0.015,-0.068,-0.028
+"PS[0.1,0.9]",Weight 95th-pct trimming,0.1,0.9,32174,6402,6132.0,0.9578,2.19,0.238,0.309,0.05,0.015,-0.051,-0.028
+"PS[0.2,0.8]",1/p,0.2,0.8,32174,2858,2565.0,0.8974,4.98,0.225,0.321,0.14,0.089,-0.112,-0.082
+"PS[0.2,0.8]",Weight 95th-pct trimming,0.2,0.8,32174,2858,2689.0,0.9407,2.77,0.249,0.321,0.13,0.089,-0.107,-0.082

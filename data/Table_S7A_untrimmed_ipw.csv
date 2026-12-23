@@ -1,0 +1,13 @@
+﻿arm_and_frame,outcome,probe,unweighted ΔR² (same frame),IPW weighted ΔR²,weighted_baseline_R2,refit_numerical_bandwidth
+"Qwen（N=21,242，ESS=5,327）",Revenue growth,3-axis parallel,0.000671,0.000396,0.1297,1.1e-06
+"Qwen（N=21,242，ESS=5,327）",Revenue growth,4-axis parallel,0.000712,0.000686,0.1297,1.5e-06
+"Qwen（N=21,242，ESS=5,327）",ROE,3-axis parallel,0.001122,0.001425,0.3531,5.5e-06
+"Qwen（N=21,242，ESS=5,327）",ROE,4-axis parallel,0.001128,0.001487,0.3531,3.3e-06
+"Qwen（N=21,242，ESS=5,327）",Gross margin,3-axis parallel,0.000068,0.000124,0.8912,6.9e-07
+"Qwen（N=21,242，ESS=5,327）",Gross margin,4-axis parallel,0.000068,0.000125,0.8912,6.6e-07
+"Two-model (N=21,255, ESS=5,333)",Revenue growth,3-axis parallel,0.000514,0.000338,0.1298,1.7e-06
+"Two-model (N=21,255, ESS=5,333)",Revenue growth,4-axis parallel,0.000565,0.000698,0.1298,4.5e-06
+"Two-model (N=21,255, ESS=5,333)",ROE,3-axis parallel,0.001140,0.002036,0.3527,1.9e-07
+"Two-model (N=21,255, ESS=5,333)",ROE,4-axis parallel,0.001157,0.002162,0.3527,3.8e-06
+"Two-model (N=21,255, ESS=5,333)",Gross margin,3-axis parallel,0.000063,0.000151,0.8912,9.3e-07
+"Two-model (N=21,255, ESS=5,333)",Gross margin,4-axis parallel,0.000070,0.000156,0.8912,8.9e-07

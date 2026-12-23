@@ -1,0 +1,23 @@
+﻿sample_id,field,A_value,B_value,consensus_value,disposition,evidence_basis,verifiable
+GS034,F5_commercialization_distance,4,1,4,backfilled,"Reserved several widely recognized game IP licenses (e.g., SAO-related titles)",verifiable
+GS110,F5_commercialization_distance,1,3,3,backfilled,Accelerating AC352 helicopter flight tests and AC332 helicopter development,verifiable
+GS108,F5_commercialization_distance,3,1,3,backfilled,"Has formed cell/module design, trial production, commissioning and verification capabilities",verifiable
+GS130,F5_commercialization_distance,3,1,3,backfilled,Achieved trial spinning of specialty fibers and other technological results,verifiable
+GS063,F5_commercialization_distance,4,1,1,backfilled,Core components for pan-semiconductor process equipment are a business newly launched in 2022,verifiable
+GS096,F5_commercialization_distance,4,2,2,backfilled,Some products reached industrialization during the reporting period,verifiable
+GS122,F5_commercialization_distance,3,1,3,backfilled,Developing craft beer with customized flavors for characteristic product development and promotion,verifiable
+GS136,F5_commercialization_distance,3,1,2,backfilled,Stable production for 12 months; technology commercialization achieved,verifiable
+GS089,F5_commercialization_distance,3,1,3,backfilled,Some production lines were connected during the reporting period with a first trial product,verifiable
+GS114,F5_commercialization_distance,3,1,Undecidable,backfilled,Has an object but no stage terms in the paragraph,not verifiable
+GS106,F5_commercialization_distance,3,1,3,backfilled,Tianjin center focuses on early R&D and lab trials; Wuhan center on clinical translation and pilot testing,verifiable
+GS177,F5_commercialization_distance,2,4,4,backfilled,Completed R&D of multiple grades of polycarbonate diol (PCDL),verifiable
+GS186,F5_commercialization_distance,3,1,3,backfilled,Completed small-batch prototype orders and shipped to customers,verifiable
+GS279,F5_commercialization_distance,1,3,1,backfilled,Trial products from the R&D process have been sold externally,verifiable
+GS372,F5_commercialization_distance,4,2,4,backfilled,R&D completed; utility-model patent granted,verifiable
+GS535,F5_commercialization_distance,3,1,1,backfilled,Won the China Mobile IoT outdoor smart full-color night-vision camera tender,verifiable
+GS536,F5_commercialization_distance,3,1,3,backfilled,Has a new Alzheimer's drug in Phase III clinical trials,verifiable
+GS582,F5_commercialization_distance,1,3,5,backfilled,Still in the stability-testing stage,verifiable
+GS615,F5_commercialization_distance,3,1,1,backfilled,2024 revenue of this product category as a share of the firm's pharmaceutical sales,verifiable
+GS698,F5_commercialization_distance,2,4,4,backfilled,Completed development of a wireless variable-frequency remote unit prototype,verifiable
+GS742,F5_commercialization_distance,1,4,4,backfilled,The company's series of blood-type card products have entered the registration process,verifiable
+GS774,F5_commercialization_distance,1,3,Undecidable,backfilled,Has an object but no stage terms in the paragraph,not verifiable

@@ -1,0 +1,16 @@
+﻿size_stratum / outcome,N,within_stratum_RDI_ΔR²,L2 3-axis total ΔR² [95% CI],MDE₈₀,main_bound_verdict / within-stratum relative-bound verdict
+Tertile small | Revenue growth,5266,0.020649,"0.000044 [0.000000,0.001015]",0.001389,T1 sufficient/T1 sufficient (δ=0.002065)
+Tertile small | ROE,5266,0.006210,"0.000056 [0.000000,0.000629]",0.000892,T1 sufficient/T3 (δ=0.000621)
+Tertile small | Gross margin,5266,0.001343,"0.000247 [0.000060,0.000608]",0.000192,T1 sufficient/T3 (δ=0.000134)
+Tertile mid | Revenue growth,7899,0.015752,"0.000132 [0.000001,0.000919]",0.000879,T1 sufficient/T1 sufficient (δ=0.001575)
+Tertile mid | ROE,7899,0.002844,"0.000028 [0.000000,0.000409]",0.000600,T1 sufficient/T3 (δ=0.000284)
+Tertile mid | Gross margin,7899,0.000127,"0.000024 [0.000000,0.000129]",0.000101,T1 sufficient/T3 (δ=0.000013)
+Tertile large | Revenue growth,8077,0.010932,"0.000022 [0.000000,0.000623]",0.000831,T1 sufficient/T1 sufficient (δ=0.001093)
+Tertile large | ROE,8077,0.000910,"0.000118 [0.000001,0.000777]",0.000599,T1 sufficient/T3 (δ=0.000091)
+Tertile large | Gross margin,8077,0.000144,"0.000015 [0.000000,0.000123]",0.000101,T1 sufficient/T3 (δ=0.000014)
+Quintile Q1 smallest | Revenue growth,2362,0.019758,"0.000048 [0.000000,0.002238]",0.003113,T3／T3（δ=0.001976）
+Quintile Q1 smallest | ROE,2362,0.008067,"0.000058 [0.000000,0.002086]",0.002061,T3／T3（δ=0.000807）
+Quintile Q1 smallest | Gross margin,2362,0.001602,"0.000627 [0.000112,0.001505]",0.000445,T1 sufficient/T3 (δ=0.000160)
+Quintile Q5 largest | Revenue growth,4806,0.005272,"0.000026 [0.000000,0.001187]",0.001405,T1 sufficient/T3 (δ=0.000527)
+Quintile Q5 largest | ROE,4806,0.001062,"0.000240 [0.000001,0.001274]",0.000938,T1 sufficient/T3 (δ=0.000106)
+Quintile Q5 largest | Gross margin,4806,0.000002,"0.000007 [0.000000,0.000149]",0.000178,T1 sufficient/T3 (δ=0.000000)

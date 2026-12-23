@@ -1,0 +1,8 @@
+﻿variable,with_text_N,without_text_N,with_text_mean,without_text_mean,mean_diff (with − without),SMD,Welch p
+Next-year revenue growth (%),"21,255","4,213",8.99,20.10,-11.11,-0.333,<0.001
+Next-year ROE (%),"21,255","4,122",3.03,15.12,-12.09,-0.784,<0.001
+Next-year gross margin (%),"21,255","4,210",28.22,33.21,-4.99,-0.280,<0.001
+"Fin (financial composite, 6-item entropy-weight TOPSIS)","21,255","4,213",0.43,0.44,-0.02,-0.141,<0.001
+SIZE_w (log size),"21,255","4,213",22.30,20.77,+1.53,+1.273,<0.001
+LEVERAGE_w (leverage),"21,255","4,213",0.40,0.40,-0.00,-0.004,0.792
+R&D intensity RDI,"21,255","4,213",0.06,0.07,-0.01,-0.093,<0.001

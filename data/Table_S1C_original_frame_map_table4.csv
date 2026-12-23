@@ -1,0 +1,17 @@
+﻿conclusion,frame_used,frame_definition,N (by outcome),main_text_location
+H1 construct collapse and same-construct parallel,Same-sample main table,FULL(K) ∩ `Innov` non-missing (same frame as main-table common block),"25,245 (H1 three-component supplementary check by outcome: 25,245/25,156/25,242)",§4.1 Table 10
+"H2 retention rate (in-sample, 3 variables)",Parallel/weighted frame,"Figure 2 three variables (CAPEX/revenue, CIP/total assets, ln R&D personnel) after per-column dropna, same frame","21,048／20,979／21,047",§4.2 Figure 2
+H2 same-3-variable OOS control,Same 3-variable OOS frame,Figure 2 original 3 variables parallel vs train-window z equal-weight composite (baseline Fin+5 controls+RDI),"17,299／17,239／17,298",§4.2
+H2 OOS win rate and DM (Figure 2B full model),Structural-layer rolling frame,"Training cap 4 years ([t−4, t−1]); Figure 2B five-variable full parallel","17,188／17,129／17,187",§4.2 Figure 2B
+Economic-consequence quintiles,Quintile frame,"t+1 and R&D intensity non-missing, within-year quintiles","25,775／25,653／25,769",§4.1
+"**H3 semantic tri-state (main, B1 baseline)**",**Qwen modeling frame**,TEXT(K∩T) ∩ Qwen valid (B1 = Fin+ln_chars+5 controls+industry/year FE),"**21,242**",§4.3 Table 11
+H3 semantic tri-state (consistency),Two-model mean frame,"TEXT(K∩T), available-model mean","21,255",§4.3 Table 12
+"H3 relative bound, B2 and raw Fin components",Same Qwen main estimation frame,"Same N = 21,242 as B1 (B2 adds only the RDI column)","21,242","§4.3 Tables 13, 14"
+RQ1 semantic-layer OOS,Semantic-layer rolling frame,"L2-side rolling training window (cap 4 years, industry FE)","17,680",§4.4
+RQ2 credit boundary,ST warning frame,"Yearly 2021-2024, Shenzhen 00/30, non-ST in year t; L2 subframe 4-year pooled n = 9,801 (99 positives)","4 estimable years, 10-50 events/year",§4.4
+Firm FE and interactions/nonlinearity,Qwen main estimation frame (within-FE transform),"Firm+year two-way FE (N = 21,242) and pooled interaction tests","21,242",§4.5 Table 20
+RQ3 A1/A2 audit,Scoring output side,"21,255 distributed, firm-year denominator","21,242／21,238",§4.6
+RQ3 A3 cross-model,Both-models-valid frame,"Intersection (F4 stage field 21,095)","21,225 (F4 and *prog* axis 21,095)",§4.6
+RQ3 A4 vs human,Gold-standard scoring frame,L2 ∩ human,765 (F5: 714),§4.6
+Weighting and common-support truncation sensitivity,Propensity-weighted frame,TEXT(K∩T) + IPW (incl. common-support trimmed subsamples),"21,242 (untrimmed ESS 5,327); trimmed 21,219/6,154/2,730",§4.5 Table 18
+Size-stratification sensitivity,Within-year size tertile/quintile panels,Unweighted B1 baseline within-panel regressions,"Tertiles 5,266/7,899/8,077; quintile extremes 2,362/4,806",§4.5 Table 19

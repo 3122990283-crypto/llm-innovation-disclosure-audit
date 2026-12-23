@@ -1,0 +1,12 @@
+﻿step,firm_years_or_documents,note
+Annual-report PDF downloads (CNINFO),30613,Raw downloads
+MD&A txt files extracted,30052,Covers catalog years 2019-2025 (fiscal years 2018-2024)
+of which: extracted txt outside estimation window (FY2018-2019),6809,FY2018-2019 precedes the 2020 estimation start
+of which: extracted txt in estimation years but not registered in mda_len.csv,710,Failed length/format registration or financial-firm filters
+of which: full original texts in estimation years,23306,Downloaded full-text reports in window (catalog year = fiscal year + 1)
+Main-table regressable frame FULL(K): KR (in_K and next-year YSTZ and RDI non-missing),25468,Window 2020-2024
+FULL(K) with MD&A text (has_doc=1),21255,Key-matched to mda_len
+"FULL(K) without MD&A text (= 4,213 side branch)",4213,Bridge: = ① + ② + ③
+① Extracted txt exists but not in mda_len.csv,92,"Text extracted, length table not recorded"
+② No extracted txt but report exists in original full-text directory,35,Full text downloaded; MD&A localization/split failed
+③ No extracted txt and no report in original full-text directory for that fiscal year,4086,Report not in downloaded full-text library for that fiscal year (window coverage cap)

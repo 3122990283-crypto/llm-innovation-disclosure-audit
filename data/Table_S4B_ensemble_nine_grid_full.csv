@@ -1,0 +1,10 @@
+﻿outcome,probe,k,ΔR²,95% CI,upper95,MDE₈₀,P(Δ>δ_main),verdict
+Revenue growth,3-axis composite,1,0.000105,"[0.000001, 0.000512]",0.000512,0.000330,0.000,T1 sufficient
+Revenue growth,3-axis parallel,3,0.000514,"[0.000138, 0.001415]",0.001415,0.001375,0.007,T1 sufficient
+Revenue growth,4-axis parallel,4,0.000565,"[0.000199, 0.001514]",0.001514,0.002006,0.015,T1 narrow
+ROE,3-axis composite,1,0.000079,"[0.000001, 0.000356]",0.000356,0.000224,0.000,T1 sufficient
+ROE,3-axis parallel,3,0.001140,"[0.000571, 0.001989]",0.001989,0.000930,0.130,T2
+ROE,4-axis parallel,4,0.001157,"[0.000605, 0.002112]",0.002112,0.001357,0.165,T2
+Gross margin,3-axis composite,1,0.000054,"[0.000013, 0.000131]",0.000131,0.000039,0.000,T1 sufficient
+Gross margin,3-axis parallel,3,0.000063,"[0.000023, 0.000160]",0.000160,0.000164,0.000,T1 sufficient
+Gross margin,4-axis parallel,4,0.000070,"[0.000028, 0.000174]",0.000174,0.000240,0.000,T1 sufficient

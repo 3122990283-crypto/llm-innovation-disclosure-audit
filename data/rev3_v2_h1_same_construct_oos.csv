@@ -1,0 +1,13 @@
+﻿outcome,Y,model,n,test_year,MSE,baseline_MSE,R2_oos_vs_FinCTRL,DM_vs_FinCTRL (negative=better),DM_vs_Innov (negative=better than Innov),p_vs_Innov
+Revenue growth,YSTZ,Parallel 3 components,20373,2021-2024 (training cap 4 years),955.8165,979.1681,0.02385,-3.58,-0.06,0.9530953032419069
+Revenue growth,YSTZ,Innov entropy-weighted composite,20373,2021-2024 (training cap 4 years),955.9946,979.1681,0.02367,-4.73,,
+Revenue growth,YSTZ,Innov_eq equal-weight TOPSIS,20373,2021-2024 (training cap 4 years),968.1698,979.1681,0.01123,-4.29,3.85,0.00011730526950973059
+Revenue growth,YSTZ,RDI single column,20373,2021-2024 (training cap 4 years),964.294,979.1681,0.01519,-2.63,4.52,6.327919929839706e-06
+ROE,ROE,Parallel 3 components,20295,2021-2024 (training cap 4 years),155.8439,156.916,0.00683,-2.02,-2.35,0.019005527378792658
+ROE,ROE,Innov entropy-weighted composite,20295,2021-2024 (training cap 4 years),156.8372,156.916,0.0005,-0.41,,
+ROE,ROE,Innov_eq equal-weight TOPSIS,20295,2021-2024 (training cap 4 years),157.0392,156.916,-0.00079,1.15,0.81,0.41993090740888983
+ROE,ROE,RDI single column,20295,2021-2024 (training cap 4 years),156.2864,156.916,0.00401,-1.86,-3.21,0.0013147346265175394
+Gross margin,XSMLL,Parallel 3 components,20370,2021-2024 (training cap 4 years),37.6272,37.7391,0.00297,-1.38,-0.65,0.5141000359599457
+Gross margin,XSMLL,Innov entropy-weighted composite,20370,2021-2024 (training cap 4 years),37.6436,37.7391,0.00253,-1.28,,
+Gross margin,XSMLL,Innov_eq equal-weight TOPSIS,20370,2021-2024 (training cap 4 years),37.5684,37.7391,0.00452,-3.32,-1.78,0.07524425979746009
+Gross margin,XSMLL,RDI single column,20370,2021-2024 (training cap 4 years),37.6527,37.7391,0.00229,-1.05,0.43,0.6641923351942485

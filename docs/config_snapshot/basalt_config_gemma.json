@@ -1,0 +1,28 @@
+// Basalt v0.7.3 config for Gemma-4-26B-A4B (second local model) — RTX 5060 Ti 16 GB.
+// Pack: jesdga/Gemma-4-Basalt, Gemma-4-26B-A4B-it-NVFP4-F8.basalt, 18,425,226,881 B,
+// sha256 47b5c5a4fcabee663544a4a6b1f7551bfe780b4925b02b6f1cd0ff5ae8e2db9d.
+// Separate port 8081 so the Qwen4 config (8080, alias "qwen4-35b") is untouched.
+// 16 GB card per docs/models/gemma4.md: kv fp8 → 83 of 128 experts on card at 262144 ctx (108 at 8192);
+// vision off (text-only scoring), max-context 16384 (prompt seg cap 9000 chars ≈ 6.4K tokens).
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "C:/BasaltModels/Gemma-4-26B-A4B-it-NVFP4-F8.basalt",
+      "alias": "gemma-4-26b",
+      "gpu": "0",
+      "max-context": 16384,
+      "kv": "fp8",
+      "max-running": 4
+    }
+  ],
+  "engine": {
+    "vram-reserve-mib": 1024,
+    "ram-reserve-mib": 2048,
+    "fit-max-tokens": true
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8081
+  }
+}

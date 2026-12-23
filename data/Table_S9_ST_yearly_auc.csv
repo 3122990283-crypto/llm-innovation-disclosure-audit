@@ -1,0 +1,21 @@
+﻿test_year,arm,firm_years_n,positives,ΔAUC,SE,CI95_lo,CI95_hi,MDE80
+2021,3-axis composite vs Fin,2252,16,-0.0115,0.0107,-0.0325,0.0094,0.0299
+2022,3-axis composite vs Fin,2427,10,-0.0104,0.0074,-0.0249,0.0041,0.0207
+2023,3-axis composite vs Fin,2554,30,0.0002,0.0019,-0.0035,0.0039,0.0053
+2024,3-axis composite vs Fin,2568,43,0.0042,0.0025,-0.0007,0.009,0.0069
+2021,3-axis composite vs RDI,2252,16,-0.0087,0.0115,-0.0312,0.0139,0.0323
+2022,3-axis composite vs RDI,2427,10,-0.0172,0.0109,-0.0386,0.0042,0.0306
+2023,3-axis composite vs RDI,2554,30,0.0006,0.0014,-0.0022,0.0034,0.004
+2024,3-axis composite vs RDI,2568,43,0.0037,0.0022,-0.0006,0.0081,0.0063
+2021,3-axis parallel vs Fin,2252,16,-0.0004,0.0207,-0.041,0.0401,0.058
+2022,3-axis parallel vs Fin,2427,10,0.0359,0.0178,0.0009,0.0709,0.05
+2023,3-axis parallel vs Fin,2554,30,0.006,0.0116,-0.0167,0.0287,0.0325
+2024,3-axis parallel vs Fin,2568,43,0.0167,0.006,0.0049,0.0285,0.0168
+2021,Legacy entropy-weighted index Innov vs Fin,2252,16,-0.0035,0.0018,-0.0071,0.0001,0.0051
+2022,Legacy entropy-weighted index Innov vs Fin,2427,10,0.0081,0.0035,0.0011,0.015,0.0099
+2023,Legacy entropy-weighted index Innov vs Fin,2554,30,0.0006,0.0051,-0.0095,0.0107,0.0144
+2024,Legacy entropy-weighted index Innov vs Fin,2568,43,-0.0117,0.0051,-0.0217,-0.0018,0.0142
+2021,R&D intensity RDI vs Fin,2252,16,0.0094,0.0055,-0.0014,0.0203,0.0155
+2022,R&D intensity RDI vs Fin,2427,10,0.0127,0.0044,0.0041,0.0214,0.0123
+2023,R&D intensity RDI vs Fin,2554,30,-0.0041,0.0103,-0.0244,0.0161,0.029
+2024,R&D intensity RDI vs Fin,2568,43,-0.0121,0.0049,-0.0217,-0.0026,0.0136

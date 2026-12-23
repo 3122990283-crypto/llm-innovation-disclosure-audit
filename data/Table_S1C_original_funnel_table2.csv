@@ -1,0 +1,18 @@
+﻿stage,firm_years_or_documents,definition
+Annual-report PDFs,"30,613","CNINFO downloads; corpus base, not entering regressions directly"
+MD&A extracted txt,"30,052","Successfully localized and extracted MD&A files, catalog 2019-2025 (fiscal years 2018-2024)"
+of which: extracted txt outside window (FY2018-2019),"6,809",Before the 2020 estimation start; not in the panel window
+of which: extracted txt in estimation fiscal years,"23,243","MD&A txt actually available in FY2020-2024 window (= 30,052 − 6,809)"
+Regressable frame FULL(K),"25,468","`in_K` (`Fin`+5 controls+industry code non-missing) and next-year `YSTZ_t1` & `RDI` non-missing, FY2020-2024"
+With MD&A text (in length table `mda_len`),"22,533","Passed length/format checks after extraction and registered in `mda_len.csv` (FY2020-2024); 21,255 belong to FULL(K), 1,278 fail FULL(K) financial/RDI conditions"
+Extracted txt in window but not in length table,710,"Among 23,243 window txt not registered in `mda_len`; 92 belong to FULL(K), 618 outside FULL(K)"
+Original full-text library `cninfo/text` (window FY2020-2024),"23,306",Downloaded full annual-report texts (txt) in the estimation window (catalog year = fiscal year + 1)
+**Semantic modeling frame TEXT(K∩T)**,"**21,255**","In FULL(K) and `has_doc=1` (text registered in length table); covers 4,800 firms"
+Qwen valid,"21,242","21,255 − 13 (12 missing key fields + 1 output-length exhaustion)"
+Gemma valid,"21,238","21,255 − 17 (all output-length exhaustion)"
+Both models valid,"21,225",Comparable frame for cross-model consistency and human validity
+L1 lexicon non-missing (fiscal-year aligned),"21,347","Fiscal-year-aligned `innov_dict_ln` non-missing inside FULL(K) (= 21,255 + 92 extracted txt not in length table)"
+**Same-sample main table (Innov composite non-missing)**,"**25,245**","FULL(K) additionally requiring the entropy-weighted composite `Innov` non-missing (H1 compares `Innov` with `RDI`, not L1 lexicon)"
+Quintile frame,"25,775／25,653／25,769","By outcome t+1 and R&D intensity non-missing, within-year quintiles"
+Structural-layer OOS frame,"17,188／17,129／17,187","Rolling OOS (Figure 2B five-variable full model frame), by outcome"
+Semantic-layer OOS frame,"17,680",Different source from structural layer; never put in same table column

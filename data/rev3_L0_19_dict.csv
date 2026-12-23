@@ -1,0 +1,20 @@
+﻿system,dimension_name,code_column
+L0 19 dims,R&D staff share,rd_staff_share_w
+L0 19 dims,R&D personnel (ln),ln_RDPERSONNEL_w
+L0 19 dims,R&D spending per capita (ln),rd_per_capita_ln_w
+L0 19 dims,Capitalized R&D share,cap_ratio_w
+L0 19 dims,Intangibles/total assets,INTANG_TA_w
+L0 19 dims,Development expenditure/total assets,DEV_TA_w
+L0 19 dims,Goodwill/total assets,GOODWILL_TA_w
+L0 19 dims,CIP/total assets,CIP_TA_w
+L0 19 dims,CAPEX/total assets,CAPEX_TA_w
+L0 19 dims,CAPEX/revenue,CAPEX_REV_w
+L0 19 dims,Fixed assets/total assets,FIXED_TA_w
+L0 19 dims,Revenue per capita (ln),ln_avg_toi_w
+L0 19 dims,ROIC,ROIC_w
+L0 19 dims,Operating cash flow/fixed assets,NCO_FIXED_w
+L0 19 dims,Years listed,age_list_w
+L0 19 dims,Control-rights ratio,control_direct_ratio_w
+L0 19 dims,Invention-patent stock (ln),ln_inv_cum
+L0 19 dims,New invention patents (ln),ln_inv_new
+L0 19 dims,Total patent stock (ln),ln_pat_cum

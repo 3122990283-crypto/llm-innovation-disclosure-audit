@@ -1,0 +1,20 @@
+﻿no,dimension_name,code_column,system
+1,R&D staff share,rd_staff_share_w,L0 structured candidate
+2,R&D personnel (ln),ln_RDPERSONNEL_w,L0 structured candidate
+3,R&D spending per capita (ln),rd_per_capita_ln_w,L0 structured candidate
+4,Capitalized R&D share,cap_ratio_w,L0 structured candidate
+5,Intangibles/total assets,INTANG_TA_w,L0 structured candidate
+6,Development expenditure/total assets,DEV_TA_w,L0 structured candidate
+7,Goodwill/total assets,GOODWILL_TA_w,L0 structured candidate
+8,CIP/total assets,CIP_TA_w,L0 structured candidate
+9,CAPEX/total assets,CAPEX_TA_w,L0 structured candidate
+10,CAPEX/revenue,CAPEX_REV_w,L0 structured candidate
+11,Fixed assets/total assets,FIXED_TA_w,L0 structured candidate
+12,Revenue per capita (ln),ln_avg_toi_w,L0 structured candidate
+13,ROIC,ROIC_w,L0 structured candidate
+14,Operating cash flow/fixed assets,NCO_FIXED_w,L0 structured candidate
+15,Years listed,age_list_w,L0 structured candidate
+16,Control-rights ratio,control_direct_ratio_w,L0 structured candidate
+17,Invention-patent stock (ln),ln_inv_cum,L0 structured candidate
+18,New invention patents (ln),ln_inv_new,L0 structured candidate
+19,Total patent stock (ln),ln_pat_cum,L0 structured candidate

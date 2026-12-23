@@ -1,0 +1,10 @@
+{
+  "B1_RDI_deltaR2_N21242": {
+    "YSTZ": 0.016001,
+    "ROE": 0.002728,
+    "XSMLL": 0.000279
+  },
+  "SELF_B1_exact_passed": true,
+  "all_self_checks_passed": true,
+  "postprocess_seconds": 15.0
+}

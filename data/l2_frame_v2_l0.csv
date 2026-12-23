@@ -1,0 +1,73 @@
+﻿arm_or_spec,Y,probe,N,dR2,R2_base,note
+FULL(K),YSTZ,RDI,25468,0.020653,0.1448,
+FULL(K),YSTZ,Innov,25245,0.020469,0.14468,
+FULL(K),YSTZ,CAPEX/revenue,25462,0.020377,0.14477,
+FULL(K),YSTZ,Main-text new patents,3055,,,Too many missing in this spec (<50% coverage); not reported
+FULL(K),YSTZ,L1 lexicon,19826,0.0,0.1075,
+FULL(K),YSTZ,L2 composite,21242,0.00034,0.1116,
+TEXT(K∩T),YSTZ,RDI,21255,0.016528,0.11165,
+TEXT(K∩T),YSTZ,Innov,21043,0.016175,0.111,
+TEXT(K∩T),YSTZ,CAPEX/revenue,21252,0.018349,0.11163,
+TEXT(K∩T),YSTZ,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT(K∩T),YSTZ,L1 lexicon,19636,1e-06,0.10522,
+TEXT(K∩T),YSTZ,L2 composite,21242,0.00034,0.1116,
+TEXT+length,YSTZ,RDI,21255,0.016006,0.11218,
+TEXT+length,YSTZ,Innov,21043,0.015573,0.11166,
+TEXT+length,YSTZ,CAPEX/revenue,21252,0.018053,0.11216,
+TEXT+length,YSTZ,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT+length,YSTZ,L1 lexicon,19636,0.000138,0.10581,
+TEXT+length,YSTZ,L2 composite,21242,9.3e-05,0.11213,
+TEXT+IPW,YSTZ,RDI,21255,0.013705,0.12971,
+TEXT+IPW,YSTZ,Innov,21043,0.014149,0.12807,
+TEXT+IPW,YSTZ,CAPEX/revenue,21252,0.0228,0.12971,
+TEXT+IPW,YSTZ,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT+IPW,YSTZ,L1 lexicon,19636,0.000775,0.11761,
+TEXT+IPW,YSTZ,L2 composite,21242,0.0002,0.12967,
+FULL(K),ROE,RDI,25378,0.002251,0.44514,
+FULL(K),ROE,Innov,25156,0.001467,0.44616,
+FULL(K),ROE,CAPEX/revenue,25372,0.001409,0.44511,
+FULL(K),ROE,Main-text new patents,3051,,,Too many missing in this spec (<50% coverage); not reported
+FULL(K),ROE,L1 lexicon,19738,0.000156,0.39708,
+FULL(K),ROE,L2 composite,21242,2.8e-05,0.39931,
+TEXT(K∩T),ROE,RDI,21255,0.002754,0.39856,
+TEXT(K∩T),ROE,Innov,21043,0.001763,0.39955,
+TEXT(K∩T),ROE,CAPEX/revenue,21252,0.001015,0.39854,
+TEXT(K∩T),ROE,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT(K∩T),ROE,L1 lexicon,19636,0.000147,0.39795,
+TEXT(K∩T),ROE,L2 composite,21242,2.8e-05,0.39931,
+TEXT+length,ROE,RDI,21255,0.002761,0.39857,
+TEXT+length,ROE,Innov,21043,0.00174,0.39958,
+TEXT+length,ROE,CAPEX/revenue,21252,0.001005,0.39855,
+TEXT+length,ROE,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT+length,ROE,L1 lexicon,19636,0.000155,0.39795,
+TEXT+length,ROE,L2 composite,21242,5.7e-05,0.39932,
+TEXT+IPW,ROE,RDI,21255,0.005198,0.35254,
+TEXT+IPW,ROE,Innov,21043,0.002571,0.35844,
+TEXT+IPW,ROE,CAPEX/revenue,21252,0.000387,0.35248,
+TEXT+IPW,ROE,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT+IPW,ROE,L1 lexicon,19636,9.9e-05,0.35394,
+TEXT+IPW,ROE,L2 composite,21242,0.000166,0.35292,
+FULL(K),XSMLL,RDI,25465,0.000346,0.89212,
+FULL(K),XSMLL,Innov,25242,0.000393,0.89346,
+FULL(K),XSMLL,CAPEX/revenue,25459,0.000227,0.89215,
+FULL(K),XSMLL,Main-text new patents,3055,,,Too many missing in this spec (<50% coverage); not reported
+FULL(K),XSMLL,L1 lexicon,19824,2e-06,0.89315,
+FULL(K),XSMLL,L2 composite,21242,5.3e-05,0.89383,
+TEXT(K∩T),XSMLL,RDI,21255,0.000278,0.89385,
+TEXT(K∩T),XSMLL,Innov,21043,0.000309,0.89545,
+TEXT(K∩T),XSMLL,CAPEX/revenue,21252,0.0003,0.89388,
+TEXT(K∩T),XSMLL,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT(K∩T),XSMLL,L1 lexicon,19636,3e-06,0.89464,
+TEXT(K∩T),XSMLL,L2 composite,21242,5.3e-05,0.89383,
+TEXT+length,XSMLL,RDI,21255,0.00028,0.89385,
+TEXT+length,XSMLL,Innov,21043,0.000314,0.89545,
+TEXT+length,XSMLL,CAPEX/revenue,21252,0.000303,0.89388,
+TEXT+length,XSMLL,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT+length,XSMLL,L1 lexicon,19636,5e-06,0.89464,
+TEXT+length,XSMLL,L2 composite,21242,5.8e-05,0.89383,
+TEXT+IPW,XSMLL,RDI,21255,0.000385,0.89121,
+TEXT+IPW,XSMLL,Innov,21043,0.000369,0.89296,
+TEXT+IPW,XSMLL,CAPEX/revenue,21252,0.000237,0.89125,
+TEXT+IPW,XSMLL,Main-text new patents,3041,,,Too many missing in this spec (<50% coverage); not reported
+TEXT+IPW,XSMLL,L1 lexicon,19636,3e-06,0.8904,
+TEXT+IPW,XSMLL,L2 composite,21242,0.000102,0.89119,

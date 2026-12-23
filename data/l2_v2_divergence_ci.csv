@@ -1,0 +1,12 @@
+﻿item,column,n,n_firms,rho,rho_CI95,ICC21,ICC_CI95,boot_n
+F1 R&D intensity,rd_semantic_intensity,21225,4800,0.455,"[0.438, 0.471]",-0.005,"[-0.007, -0.002]",1000
+F2 specificity,specificity,21225,4800,0.864,"[0.858, 0.869]",0.891,"[0.886, 0.897]",1000
+F3 novelty,novelty,21225,4800,0.873,"[0.868, 0.878]",0.814,"[0.808, 0.821]",1000
+F5 commercialization distance,commercialization_distance,21225,4800,0.668,"[0.657, 0.679]",0.681,"[0.668, 0.693]",1000
+F6 risk disclosure,risk_tone,21225,4800,0.807,"[0.801, 0.813]",0.74,"[0.732, 0.747]",1000
+F7 digital transformation,digital_transform,21225,4800,0.884,"[0.880, 0.889]",0.865,"[0.859, 0.870]",1000
+Information intensity axis,L2_info,21225,4800,0.722,"[0.711, 0.732]",0.756,"[0.747, 0.763]",1000
+Deployment progress axis,L2_prog,21095,4798,0.669,"[0.658, 0.681]",0.711,"[0.699, 0.723]",1000
+Risk disclosure axis,L2_risk,21225,4800,0.763,"[0.755, 0.770]",0.82,"[0.813, 0.825]",1000
+Digital axis,L2_digital,21225,4800,0.872,"[0.867, 0.877]",0.878,"[0.874, 0.883]",1000
+3-axis composite,L2_all,21225,4800,0.824,"[0.816, 0.830]",0.859,"[0.853, 0.864]",1000

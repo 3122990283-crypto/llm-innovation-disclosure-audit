@@ -1,0 +1,4 @@
+﻿outcome,Y,n,test_year,parallel_MSE,equal_weight_composite_MSE,baseline_MSE,parallel_R2_oos_vs_baseline,composite_R2_oos_vs_baseline,DM_parallel_vs_composite,p_parallel_vs_composite,DM_parallel_vs_baseline,DM_composite_vs_baseline,parallel_yearly_MSE_beats_composite
+Revenue growth,YSTZ,17299,2021-2024 (training cap 4 years),923.6803,933.492,926.6884,0.00325,-0.00734,-2.87,0.004045884091872269,-0.61,2.25,3/4
+ROE,ROE,17239,2021-2024 (training cap 4 years),147.2447,147.8168,147.8447,0.00406,0.00019,-3.63,0.00028185179142713624,-3.62,-0.8,4/4
+Gross margin,XSMLL,17298,2021-2024 (training cap 4 years),35.2114,35.2602,35.3733,0.00458,0.0032,-1.38,0.16754180892659032,-2.14,-1.96,2/4

@@ -1,0 +1,4 @@
+﻿gate,criterion,measured,conclusion
+① Two-rater reliability pre-registration gate,"F1, F2 α ≥ 0.67 with CI lower bound ≥ 0.50; other fields α ≥ 0.40; applicability κ ≥ 0.60","α range 0.536-0.848 (F1 .848, F2 .797, CI lower bounds > 0.76; per-field values in Table 4); applicability κ = 0.711",**All seven pass**
+② Field usability tiers,"α ≥ 0.80 usable; 0.67-0.80 single-probe robustness (kept in axes); **α < 0.67 exploratory, excluded from composite**","Usable F1, F3, F7; 0.67-0.80 F2, F6; exploratory F4 (.656), F5 (.536)","Composite excludes F4, F5; three axes kept"
+③ Third-party arbitration gate,Third annotator min masked-cell α ≥ 0.67 and |mean diff| ≤ 0.5,F5 α rose only from .562 to .596 after re-adjudication (other pooled α .836),"**Gate ③ fails ⇒ F5 uses two-human consensus, not in main table**"

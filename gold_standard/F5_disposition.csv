@@ -1,0 +1,49 @@
+﻿sample_id,field,A_value,B_value,C_value,source,trigger,fy
+GS016,F5_commercialization_distance,2,Undecidable,2,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2021.0
+GS042,F5_commercialization_distance,1,Undecidable,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS020,F5_commercialization_distance,5,Undecidable,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2022.0
+GS034,F5_commercialization_distance,4,1,2,F5 pending review,F2-F7 diff >=2,2020.0
+GS148,F5_commercialization_distance,4,Undecidable,4,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS110,F5_commercialization_distance,1,3,4,F5 pending review,F2-F7 diff >=2,2020.0
+GS091,F5_commercialization_distance,Undecidable,5,5,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2021.0
+GS108,F5_commercialization_distance,3,1,4,F5 pending review,F2-F7 diff >=2,2021.0
+GS121,F5_commercialization_distance,4,Undecidable,4,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2022.0
+GS130,F5_commercialization_distance,3,1,2,F5 pending review,F2-F7 diff >=2,2021.0
+GS063,F5_commercialization_distance,4,1,1,F5 pending review,F2-F7 diff >=2,2024.0
+GS096,F5_commercialization_distance,4,2,1,F5 pending review,F2-F7 diff >=2,2022.0
+GS122,F5_commercialization_distance,3,1,Undecidable,F5 pending review,F2-F7 diff >=2,2021.0
+GS136,F5_commercialization_distance,3,1,1,F5 pending review,F2-F7 diff >=2,2022.0
+GS089,F5_commercialization_distance,3,1,3,F5 pending review,F2-F7 diff >=2,2022.0
+GS114,F5_commercialization_distance,3,1,Undecidable,F5 pending review,F2-F7 diff >=2,2022.0
+GS141,F5_commercialization_distance,2,Undecidable,2,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2021.0
+GS106,F5_commercialization_distance,3,1,4,F5 pending review,F2-F7 diff >=2,2020.0
+GS175,F5_commercialization_distance,Undecidable,5,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2023.0
+GS177,F5_commercialization_distance,2,4,1,F5 pending review,F2-F7 diff >=2,2023.0
+GS186,F5_commercialization_distance,3,1,3,F5 pending review,F2-F7 diff >=2,2022.0
+GS156,F5_commercialization_distance,3,Undecidable,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS298,F5_commercialization_distance,Undecidable,5,5,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS273,F5_commercialization_distance,2,Undecidable,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS349,F5_commercialization_distance,Undecidable,2,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2024.0
+GS279,F5_commercialization_distance,1,3,1,F5 pending review,F2-F7 diff >=2,2023.0
+GS320,F5_commercialization_distance,Undecidable,1,2,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2022.0
+GS372,F5_commercialization_distance,4,2,4,F5 pending review,F2-F7 diff >=2,2021.0
+GS357,F5_commercialization_distance,Undecidable,2,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2024.0
+GS360,F5_commercialization_distance,Undecidable,1,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS373,F5_commercialization_distance,1,Undecidable,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS391,F5_commercialization_distance,Undecidable,2,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2021.0
+GS409,F5_commercialization_distance,Undecidable,2,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS375,F5_commercialization_distance,Undecidable,2,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2023.0
+GS535,F5_commercialization_distance,3,1,1,F5 pending review,F2-F7 diff >=2,2020.0
+GS474,F5_commercialization_distance,2,Undecidable,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2024.0
+GS486,F5_commercialization_distance,Undecidable,2,3,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2022.0
+GS536,F5_commercialization_distance,3,1,4,F5 pending review,F2-F7 diff >=2,2022.0
+GS556,F5_commercialization_distance,Undecidable,1,4,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS582,F5_commercialization_distance,1,3,5,F5 pending review,F2-F7 diff >=2,2024.0
+GS615,F5_commercialization_distance,3,1,4,F5 pending review,F2-F7 diff >=2,2024.0
+GS650,F5_commercialization_distance,Undecidable,1,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2023.0
+GS559,F5_commercialization_distance,Undecidable,2,2,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2020.0
+GS622,F5_commercialization_distance,Undecidable,1,1,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2021.0
+GS670,F5_commercialization_distance,2,Undecidable,Undecidable,F5 evidence-sufficiency boundary (missing),F5 undecidable vs 1-5,2022.0
+GS698,F5_commercialization_distance,2,4,4,F5 pending review,F2-F7 diff >=2,2020.0
+GS742,F5_commercialization_distance,1,4,4,F5 pending review,F2-F7 diff >=2,2020.0
+GS774,F5_commercialization_distance,1,3,Undecidable,F5 pending review,F2-F7 diff >=2,2024.0

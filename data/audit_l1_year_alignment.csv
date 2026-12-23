@@ -1,0 +1,15 @@
+﻿ver,Y,probe,N,dR2,R2_base
+legacy (misaligned merge),YSTZ,RDI,21255,0.016006,0.112179
+legacy (misaligned merge),YSTZ,L1_ln (legacy misaligned),19636,0.000138,0.105813
+corrected (fiscal-year aligned),YSTZ,RDI,21255,0.016006,0.112179
+corrected (fiscal-year aligned),YSTZ,L1_ln (corrected),21255,3e-06,0.112179
+corrected (fiscal-year aligned),YSTZ,L1_rate (corrected),21255,5e-06,0.112179
+corrected (fiscal-year aligned),YSTZ,L2all,21242,9.3e-05,0.112134
+corrected (fiscal-year aligned),ROE,RDI,21255,0.002761,0.398573
+corrected (fiscal-year aligned),ROE,L1_ln (corrected),21255,5.8e-05,0.398573
+corrected (fiscal-year aligned),ROE,L1_rate (corrected),21255,0.000166,0.398573
+corrected (fiscal-year aligned),ROE,L2all,21242,5.7e-05,0.39932
+corrected (fiscal-year aligned),XSMLL,RDI,21255,0.00028,0.893851
+corrected (fiscal-year aligned),XSMLL,L1_ln (corrected),21255,4e-06,0.893851
+corrected (fiscal-year aligned),XSMLL,L1_rate (corrected),21255,7e-06,0.893851
+corrected (fiscal-year aligned),XSMLL,L2all,21242,5.8e-05,0.893828

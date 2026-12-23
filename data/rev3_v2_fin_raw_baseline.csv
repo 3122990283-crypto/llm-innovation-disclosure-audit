@@ -1,0 +1,10 @@
+﻿outcome,Y,probe,N,R2_base,ΔR²,CI95,upper95,MDE80,same_baseline_RDI_ΔR²,δ_rel,main_bound_verdict,relative_bound_verdict
+Revenue growth,YSTZ,3-axis composite,21242,0.113297,7e-05,"[0.000000,0.000421]",0.000421,0.00033,0.014912,0.0014912,T1 sufficient,T1 sufficient
+Revenue growth,YSTZ,3-axis parallel,21242,0.113297,0.000616,"[0.000227,0.001529]",0.001529,0.001374,0.014912,0.0014912,T1 sufficient,T2
+Revenue growth,YSTZ,RDI (same baseline),21242,0.113297,0.014912,"[0.011006,0.019425]",0.019425,0.000324,0.014912,0.0014912,T2,T2
+ROE,ROE,3-axis composite,21242,0.404367,7e-05,"[0.000000,0.000333]",0.000333,0.000222,0.000863,8.63e-05,T1 sufficient,T3
+ROE,ROE,3-axis parallel,21242,0.404367,0.000876,"[0.000409,0.001610]",0.00161,0.000922,0.000863,8.63e-05,T2,T3
+ROE,ROE,RDI (same baseline),21242,0.404367,0.000863,"[0.000271,0.001920]",0.00192,0.000221,0.000863,8.63e-05,T2,T3
+Gross margin,XSMLL,3-axis composite,21242,0.89415,6.3e-05,"[0.000015,0.000141]",0.000141,3.9e-05,0.000584,5.84e-05,T1 sufficient,T2
+Gross margin,XSMLL,3-axis parallel,21242,0.89415,7.4e-05,"[0.000027,0.000163]",0.000163,0.000164,0.000584,5.84e-05,T1 sufficient,T3
+Gross margin,XSMLL,RDI (same baseline),21242,0.89415,0.000584,"[0.000327,0.000930]",0.00093,3.9e-05,0.000584,5.84e-05,T1 sufficient,T2
