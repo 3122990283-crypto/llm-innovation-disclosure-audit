@@ -40,7 +40,7 @@ To keep the manuscript readable, file names and hash strings are not embedded in
 | Manuscript module (15-heading skeleton) | Reproduction scripts (`scripts/`) | Intermediate data and outputs (`data/`) |
 |---|---|---|
 | §3.2 L1 mechanical text lexicon construction and fiscal-year alignment | `l2_frame_l0.py`, `rev3_sample_bridge_audit.py` | `audit_l1_year_alignment.csv`; L1 raw file `innov_dict.csv` (catalog year = fiscal year + 1), length table `mda_len.csv` (fiscal-year key) |
-| §3.2 L0 entropy weights and rolling training window (`year ≤ t`) | `score_rolling.py` | entropy-weight and rolling-score intermediates see README Table 3 row |
+| §3.2 L0 entropy weights and rolling training window (`year ≤ t`) | `score_rolling.py` | entropy-weight and rolling-score intermediates see README Table S10 row |
 | §3.4 two-model averaging order and field reliability | `l2_divergence_ci.py`, `l2_common.py` | `l2_v2_divergence_ci.csv`, F4 cross-model consistency table |
 | §4.1 H1 same-construct parallel vs. entropy/equal weighting (incl. OOS) | `summarize_rev3_partA_v2.py` | `rev3_v2_h1_same_construct_insample.csv`, `rev3_v2_h1_same_construct_oos.csv` |
 | §4.1 H2 Figure 2A in-sample parallel vs. composite (CI and k/n) | `compute_h2_panelA_ci.py` | `parallel_vs_weighted.csv`, `h2_parallel_composite_ci.csv` |

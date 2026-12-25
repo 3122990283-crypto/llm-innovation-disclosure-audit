@@ -1,6 +1,8 @@
 # Online Appendix Supplementary Tables (Table S1–S8)
 
-For the manuscript *Representation Precedes Weighting: Boundaries and Implications of LLM Innovation Disclosure Scores for Digital Business Decisions*. This file collects all supplementary tables S1–S8 (independently numbered from the 10 numbered main-text tables); every panel has a machine-readable CSV counterpart (see `data/Table_S*` and the repository README index). In Panel titles, the legacy numbers in "Original main-text Table N (pre-compression archive)" are pre-compression numbers kept for provenance only; table numbers cited in notes and cells have been updated to current main-text tables 1–10 or appendix numbers S1–S8.
+Relocated detailed tables **S10–S13** and full derivations **SN1–SN5** are compiled in [`Supplementary_Appendix.pdf`](../Supplementary_Appendix.pdf).
+
+For the manuscript *Representation Precedes Weighting: Boundaries and Implications of LLM Innovation Disclosure Scores for Digital Business Decisions*. This file collects all supplementary tables S1–S8 (independently numbered from the six numbered main-text tables); every panel has a machine-readable CSV counterpart (see `data/Table_S*` and the repository README index). In Panel titles, the legacy numbers in "Original main-text Table N (pre-compression archive)" are pre-compression numbers kept for provenance only; table numbers cited in notes and cells have been updated to current main-text Tables 1–6 or supplementary Tables S1–S13 (Tables S10–S13 and Notes SN1–SN5 are in [`Supplementary_Appendix.pdf`](../Supplementary_Appendix.pdf)).
 
 ---
 
@@ -68,17 +70,17 @@ Note: among the 25,468 FULL(K) firm-years, `ROE_t1` and `XSMLL_t1` are not all n
 
 | Conclusion | Frame used | Frame definition | N (by outcome) | Main-text location |
 | --- | --- | --- | --- | --- |
-| H1 construct collapse and H1 same-construct parallel check | Same-sample main table | FULL(K) ∩ `Innov` non-missing (three-outcome same frame as main-table common block) | 25,245 (H1 three-component supplementary check by outcome non-missing: 25,245／25,156／25,242) | §4.1 Table 5 |
+| H1 construct collapse and H1 same-construct parallel check | Same-sample main table | FULL(K) ∩ `Innov` non-missing (three-outcome same frame as main-table common block) | 25,245 (H1 three-component supplementary check by outcome non-missing: 25,245／25,156／25,242) | §4.1 Table S11 |
 | H2 retention rate (in-sample, 3 variables) | Parallel/weighted frame | Figure 2 three variables (CAPEX/revenue, CIP/total assets, ln R&D personnel) after per-column dropna, same frame | 21,048／20,979／21,047 | §4.1 Figure 2 |
 | H2 same-3-variable OOS check | Same 3-variable OOS frame | Figure 2 original 3 variables parallel vs. train-window z equal-weighted composite (baseline Fin + 5 controls + RDI) | 17,299／17,239／17,298 | §4.1 |
 | H2 OOS win rate and DM (Figure 2B full model) | Structural-layer rolling frame | Training cap 4 years ([t−4, t−1]); Figure 2B five-variable full parallel model | 17,188／17,129／17,187 | §4.1 Figure 2B |
 | Economic-consequence quintiles | Quintile frame | t+1 and R&D intensity non-missing, within-year quintiles | 25,775／25,653／25,769 | §4.1 |
 | **H3 semantic-layer tri-state (main, B1 baseline)** | **Qwen modeling frame** | TEXT(K∩T) ∩ Qwen valid (B1 = Fin + ln_chars + 5 controls + industry/year FE) | **21,242** | §4.2 Table S4 |
 | H3 semantic-layer tri-state (consistency) | Two-model mean frame | TEXT(K∩T), available-model mean | 21,255 | §4.2 Table S4 |
-| H3 relative bound, B2 and raw-Fin-component baselines | Same Qwen main estimation frame | Same N = 21,242 as B1 (B2 adds only the RDI column) | 21,242 | §4.2 Table 6, Table 7 |
+| H3 relative bound, B2 and raw-Fin-component baselines | Same Qwen main estimation frame | Same N = 21,242 as B1 (B2 adds only the RDI column) | 21,242 | §4.2 Table 4, Table S12 |
 | RQ1 semantic-layer out-of-sample | Semantic-layer rolling frame | L2-side rolling training window (cap 4 years, industry FE) | 17,680 | §4.3 |
 | RQ2 credit boundary | ST warning frame | Yearly 2021–2024, Shenzhen 00/30, non-ST in year t; L2 subframe 4-year pooled n = 9,801 (99 positives) | 4 estimable years, 10–50 events/year | §4.3 |
-| Firm fixed effects and interaction nonlinearity | Qwen main estimation frame (within-FE transform) | Firm + year two-way FE (N = 21,242) and pooled interaction tests | 21,242 | §4.4 Table 7 |
+| Firm fixed effects and interaction nonlinearity | Qwen main estimation frame (within-FE transform) | Firm + year two-way FE (N = 21,242) and pooled interaction tests | 21,242 | §4.4 Table S12 |
 | RQ3 A1/A2 audit | Scoring output side | 21,255 distributed, firm-year denominator | 21,242／21,238 | §4.5 |
 | RQ3 A3 cross-model | Both models valid frame | Intersection (F4 stage field 21,095) | 21,225 (F4 and *prog* axis 21,095) | §4.5 |
 | RQ3 A4 vs human | Gold-standard scoring frame | L2 ∩ human | 765 (F5: 714) | §4.5 |
@@ -204,7 +206,7 @@ Note: the left five columns come from the H1 main-table common frame (`FULL(K) �
 
 | Gate | Criterion | Measured | Verdict |
 |---|---|---|---|
-| ① Two-annotator reliability pre-registration gate | F1, F2 α ≥ 0.67 with CI lower bound ≥ 0.50; other fields α ≥ 0.40; applicability κ ≥ 0.60 | α range 0.536–0.848 (F1 .848, F2 .797, CI lower bounds all > 0.76; per-field values and CIs in Table 4); applicability κ = 0.711 | **All seven pass** |
+| ① Two-annotator reliability pre-registration gate | F1, F2 α ≥ 0.67 with CI lower bound ≥ 0.50; other fields α ≥ 0.40; applicability κ ≥ 0.60 | α range 0.536–0.848 (F1 .848, F2 .797, CI lower bounds all > 0.76; per-field values and CIs in Table 3); applicability κ = 0.711 | **All seven pass** |
 | ② Field usability tiers | α ≥ 0.80 usable; 0.67–0.80 single-probe robustness (retained in axes); **α < 0.67 exploratory and excluded from composite** | Usable F1, F3, F7; 0.67–0.80 F2, F6; exploratory F4 (.656), F5 (.536) | Composite excludes F4, F5; three axes retained |
 | ③ Third-party arbitration qualification gate | Third annotator minimum α ≥ 0.67 on masked cells and |mean difference| ≤ 0.5 | F5 α rose only from .562 to .596 after re-adjudication (other pooled α .836) | **Gate ③ fails ⇒ F5 uses two-human consensus, not in main table** |
 
@@ -242,7 +244,7 @@ Supplementary note: Gate ① requires F1, F2 α ≥ 0.67 with CI lower bound ≥
 | Gross margin | 3-axis parallel | 3 | 0.000063 | [0.000023, 0.000160] | 0.000160 | 0.000164 | 0.000 | T1 sufficient |
 | Gross margin | 4-axis parallel | 4 | 0.000070 | [0.000028, 0.000174] | 0.000174 | 0.000240 | 0.000 | T1 sufficient |
 
-Note: both 9-cell panels are joint-block results for 3-axis composite (1 column), 3-axis parallel (3 columns) and 4-axis parallel (4 columns, incl. exploratory prog) on the same common frame; upper 95 is the unrounded 97.5th-percentile decision value (displayed at 10⁻⁶), and P(Δ>δ_main) is the share of 1,000 resamples with ΔR² above 0.0016. Main-text Table 6 gives the same ΔR², upper bounds, MDE₈₀ and dual-bound tri-state; this table additionally keeps the complete 95% CI and P(Δ>δ_main). Single-column 12 cells (3 outcomes × 3-axis total and info/risk/digital single axes) are reported in main-text §4.2; full intermediate details are in `../data/l2_tost_progdrop_qwen.csv` and `../data/l2_tost_progdrop_ens.csv` (18 probe rows each).
+Note: both 9-cell panels are joint-block results for 3-axis composite (1 column), 3-axis parallel (3 columns) and 4-axis parallel (4 columns, incl. exploratory prog) on the same common frame; upper 95 is the unrounded 97.5th-percentile decision value (displayed at 10⁻⁶), and P(Δ>δ_main) is the share of 1,000 resamples with ΔR² above 0.0016. Main-text Table 4 gives the same ΔR², upper bounds, MDE₈₀ and dual-bound tri-state; this table additionally keeps the complete 95% CI and P(Δ>δ_main). Single-column 12 cells (3 outcomes × 3-axis total and info/risk/digital single axes) are reported in main-text §4.2; full intermediate details are in `../data/l2_tost_progdrop_qwen.csv` and `../data/l2_tost_progdrop_ens.csv` (18 probe rows each).
 
 ---
 
@@ -273,7 +275,7 @@ Mechanism note: F1 R&D intensity and F2 specificity concentrate in the front of 
 
 ---
 
-**Appendix: complete archived A1–A6 measured table before merging into main-text Table 8 (A1–A6 original values unchanged)**
+**Appendix: complete archived A1–A6 measured table before merging into main-text Table 5 (A1–A6 original values unchanged)**
 
 **Original main-text Table 8 (pre-compression archive): A1–A6 measured values**
 
@@ -281,8 +283,8 @@ Mechanism note: F1 R&D intensity and F2 specificity concentrate in the front of 
 |---|---|---|
 | A1 Verbatim evidence hit | Qwen **98.94%** (normalized upper bound 99.91%); Gemma **97.58%** (99.03%); mean evidence **6.88／4.96 sentences/doc** | Firm-year denominator; misses mainly from truncated evidence sentences |
 | A2 Parse completeness | Qwen **21,242/21,255 = 99.939%**; Gemma **21,238/21,255 = 99.920%** | Failures by type: Qwen 13 = 12 missing key fields + 1 output-length exhaustion; Gemma 17 all output-length exhaustion |
-| A3 Cross-model consistency | Fields **6/7** pass (criterion ρs ≥ 0.60; only F1 fails: ρs 0.455 [0.438, 0.471], ρp −0.025, ICC −0.005 [−0.007, −0.002]); axis level **5/5** pass | All seven fields in Table 4; 3-axis composite ρs **0.824 [0.816, 0.830]**, ICC **0.859 [0.853, 0.864]** (n = 21,225, firm-cluster bootstrap 1,000×) |
-| A4 Human alignment | Five non-exploratory fields F1／F2／F3／F6／F7: ρ **0.822–0.863**, τb 0.711–0.747; F4／F5: ρ 0.449／0.454 | Qwen arm, frame 765 docs (F5 714); per-field two-human reliability in Table 4 |
+| A3 Cross-model consistency | Fields **6/7** pass (criterion ρs ≥ 0.60; only F1 fails: ρs 0.455 [0.438, 0.471], ρp −0.025, ICC −0.005 [−0.007, −0.002]); axis level **5/5** pass | All seven fields in Table 3; 3-axis composite ρs **0.824 [0.816, 0.830]**, ICC **0.859 [0.853, 0.864]** (n = 21,225, firm-cluster bootstrap 1,000×) |
+| A4 Human alignment | Five non-exploratory fields F1／F2／F3／F6／F7: ρ **0.822–0.863**, τb 0.711–0.747; F4／F5: ρ 0.449／0.454 | Qwen arm, frame 765 docs (F5 714); per-field two-human reliability in Table 3 |
 | A5 Perturbation stability | Three perturbations complete (Table S6) | Start perturbation gives field-level evidence only |
 | A6 Composition disclosure | Entropy-weight mean **68.0%** (range 65.4%–70.7%) on R&D intensity; same-frame variance share **92.2%**; four-axis VIF **1.2–2.4** | Entropy-weight training window and main-table regression frame logs |
 
@@ -388,7 +390,7 @@ Note: within each year, observations are grouped by `SIZE_w` tertiles (small/mid
 | XSMLL | Baseline incl. RDI (Fin+RDI+controls) | L0 3-variable parallel | 21050 | 0.170158 | 0.001904 | 0.002294 | 12.67 | 0.005416 |
 | XSMLL | Baseline incl. RDI (Fin+RDI+controls) | L0 equal-weight z composite (1 column) | 21050 | 0.170158 | 0.001043 | 0.001257 | 7.83 | 0.005150 |
 
-Note: exported in full from the reproducibility file `rev3_v2_firm_fe_exact.csv` (all 30 rows incl. the RDI-without-RDI baseline reference, the L0 controls under the baseline excluding RDI, and dual-row baselines not expanded in main-text Table 7 Panel B); the 3-axis parallel block p values under the RDI-inclusive baseline are 0.457／0.961／0.518; within estimation N = 21,242 (4,800 firms); firm-cluster SE and degrees of freedom are given natively by `PanelOLS`, two-way TSS is exactly absorbed by `pyhdfe`.
+Note: exported in full from the reproducibility file `rev3_v2_firm_fe_exact.csv` (all 30 rows incl. the RDI-without-RDI baseline reference, the L0 controls under the baseline excluding RDI, and dual-row baselines not expanded in main-text Table S12 Panel B); the 3-axis parallel block p values under the RDI-inclusive baseline are 0.457／0.961／0.518; within estimation N = 21,242 (4,800 firms); firm-cluster SE and degrees of freedom are given natively by `PanelOLS`, two-way TSS is exactly absorbed by `pyhdfe`.
 
 **Panel C. Interaction and quadratic nonlinearity: full coefficients, cluster SE and incremental ΔR²**
 

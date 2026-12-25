@@ -1,0 +1,303 @@
+\documentclass[systems,article,submit,moreauthors]{Definitions/mdpi}
+\setlength{\headheight}{16.2pt}
+\firstpage{1}
+\makeatletter
+\setcounter{page}{\@firstpage}
+\makeatother
+\MSidnumber{0}
+\pubvolume{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+\datereceived{}
+\datedecision{ }
+\dateaccepted{}
+\datepublished{}
+\Title{Supplementary Appendix: Full Relocated Tables and Supplementary Notes}
+\Author{Fei Zhou \authormark{1}, Shuang Zhai \authormark{1,*} and Feiyang Zhao \authormark{1}}
+\AuthorNames{Fei Zhou, Shuang Zhai and Feiyang Zhao}
+\address{%
+\affiliation{1}{School of Artificial Intelligence and Computer Science, Chongqing Institute of Engineering, Chongqing 401320, China}}
+\corres{Correspondence: 1337415686@qq.com (S. Zhai)}
+\abstract{This Supplementary Appendix provides the full content of Supplementary Tables S10--S13 and Supplementary Notes SN1--SN5 cited in the main text. Supplementary Tables S1--S9 (independently numbered) and their machine-readable CSV counterparts, along with scripts, prompts, gold-standard labels, and scoring logs, are included in the accompanying Supplementary Material archive and reproducibility repository.}
+\keyword{supplementary appendix; socio-technical decision systems; tri-state decidability; auditability}
+
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Q}[1]{>{\centering\arraybackslash}p{#1}}
+\begin{document}
+\setcounter{table}{9}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theequation}{S\arabic{equation}}
+
+\section*{1. Scope and Navigation of Supplementary Files}
+Supplementary numbering runs independently of the main text's six tables and three figures. \textbf{Supplementary Tables S1--S9} are provided as \texttt{docs/Table\_S1\_S8.md} and \texttt{docs/Table\_S9\_ST\_yearly\_details.md} in the reproducibility package and archive (with CSV files in \texttt{data/}). \textbf{Tables S10--S13} below reproduce in full the detailed descriptive, in-sample increment, baseline/FE/interaction, and cost-parameter tables referenced in main-text Sections 3.2, 4.1, 4.4, and 5.2 (corresponding to pre-compression main-text Tables 3, 5, 7, and 10; table and note citations have been updated to current numbering). \textbf{Supplementary Notes SN1--SN5} collect the full denominator reconciliations, calibration and simulation rules, multiple-testing families, IPW derivations, per-probe OOS and ST diagnostics, prompt-anchor drift analysis, and cost-model derivation referenced in the compressed main text.
+
+
+
+\section*{2. Supplementary Tables S10--S13}
+
+
+\begin{table}[H]
+\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Definitions and descriptive statistics of core variables (mean (SD), by estimation frame).\label{tabS10}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\begin{tabular}{P{3.10cm}P{5.20cm}Q{1.50cm}Q{1.50cm}Q{2.50cm}Q{2.50cm}}
+\toprule
+\textbf{Variable (short name)} & \textbf{Core definition and convention} & \textbf{Unit} & \textbf{Main $N$} & \textbf{Main mean (SD)} & \textbf{Qwen mean (SD)} \\
+\midrule
+Next-year revenue growth & Revenue YoY growth in fiscal year $t+1$ & \% & 25,245 & 10.79 (31.41) & 8.99 (30.21) \\
+Next-year ROE & ROE in fiscal year $t+1$ & \% & 25,155 & 5.02 (16.50) & 3.03 (16.12) \\
+Next-year gross margin & Gross margin in fiscal year $t+1$ & \% & 25,242 & 29.08 (18.22) & 28.22 (18.27) \\
+R\&D intensity (RDI) & R\&D expense / revenue (1\% winsorized) & ratio & 25,245 & 0.0612 (0.0696) & 0.0597 (0.0693) \\
+Legacy composite (Innov) & Entropy TOPSIS of log1p(R\&D expense), RDI, YoY R\&D with training window $\text{year} \leq t$ & 0--1 & 25,245 & 0.1693 (0.1278) & 0.1675 (0.1256) \\
+Financial composite (Fin) & 6-item entropy TOPSIS (margin, growth, current ratio, debt, CFO/rev., ROE) & 0--1 & 25,245 & 0.4300 (0.1310) & 0.4265 (0.1320) \\
+Firm size & Natural log of total assets (winsorized) & log CNY & 25,245 & 22.0425 (1.3798) & 22.3007 (1.2854) \\
+Leverage & Total liabilities / total assets (winsorized) & ratio & 25,245 & 0.3993 (0.1987) & 0.3999 (0.2000) \\
+Lagged revenue growth & Year-$t$ revenue growth (lagged control, winsorized) & \% & 25,245 & 12.94 (34.93) & 10.56 (33.06) \\
+Lagged ROE & Year-$t$ ROE (lagged control, winsorized) & \% & 25,245 & 6.91 (17.12) & 4.94 (15.38) \\
+Lagged gross margin & Year-$t$ gross margin (lagged control, winsorized) & \% & 25,245 & 30.09 (18.34) & 29.23 (18.38) \\
+Log text length & Natural log of segment length (cap 9,000 characters) & log & --- & --- & 7.8923 (0.7793) \\
+L1 log word frequency & log1p of whole-word hits among 40 deduplicated theme terms & ln words & 21,134 & 4.2413 (0.7187) & 4.2299 (0.7293) \\
+CAPEX/revenue & CAPEX / revenue (H2 variable 1) & ratio & 25,239 & 0.1214 (0.1615) & 0.1209 (0.1584) \\
+CIP/total assets & CIP / total assets (H2 variable 2) & ratio & 22,057 & 0.0438 (0.0559) & 0.0432 (0.0544) \\
+ln R\&D personnel & Natural log of R\&D headcount (H2 variable 3) & ln pers. & 23,851 & 5.4053 (1.2308) & 5.5146 (1.2314) \\
+Three-axis composite & Within-model $z$ equal-weight of \textit{info}, \textit{risk}, \textit{digital} (Qwen) & $z$ & --- & --- & 0.0000 (0.7167) \\
+\textit{info} axis & Equal-weight mean of $z$(F1), $z$(F2), and $z$(F3) & $z$ score & --- & --- & 0.0000 (0.9784) \\
+\textit{risk} axis & $z$(F6 risk disclosure) & $z$ score & --- & --- & 0.0000 (1.0000) \\
+\textit{digital} axis & $z$(F7 digital transformation) & $z$ score & --- & --- & 0.0000 (1.0000) \\
+F2 raw score & Raw band score (0--1) assigned by Qwen to F2 specificity & 0--1 & --- & --- & 0.7302 (0.1760) \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\tablefooter{Notes: overall frames are $N=25{,}245$ (main frame with non-missing Innov) and $N=21{,}242$ (Qwen primary arm); each variable's $N$ is its non-missing count in its frame. ROE non-missing ($25{,}155$) is one below Table~\ref{tabS11}'s ROE sample because this frame also fixes next-year revenue growth non-missing (see note to Table~\ref{tabS11}). Full 19 L0 names and raw database codes, 40 L1 terms, quantiles, and definitions are in Table S2. Mean Innov weights: RDI 68.0\%, R\&D YoY growth 22.4\%, ln R\&D expense 9.6\%; Fin top four weights: 27.7\%, 22.9\%, 19.5\%, 18.5\%. main-text Figure 2B uses five variables: CAPEX/revenue, ln R\&D personnel, ln revenue per capita, years listed, and intangibles/total assets (excluding CIP/assets). The three-axis composite mean is near zero with SD 0.717 because positive cross-axis correlation lowers composite variance.}
+\end{table}
+
+
+\vspace{4pt}
+
+
+\begin{table}[H]
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{In-sample incremental $\Delta R^{2}$ of parallel components versus composites and RDI (columns: 3 vs. 1 vs. 1 vs. 1).\label{tabS11}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\begin{tabular}{P{2.50cm}Q{1.80cm}Q{2.10cm}Q{2.80cm}Q{2.40cm}Q{2.50cm}Q{2.39cm}}
+\toprule
+\textbf{Outcome} & \textbf{$N$} & \textbf{Baseline $R^{2}$} & \textbf{3 components parallel} & \textbf{Entropy Innov} & \textbf{Equal-weight Innov\textsubscript{eq}} & \textbf{RDI alone} \\
+\midrule
+Revenue growth & 25,245 & 0.144675 & 0.026976 & 0.020469 & 0.007270 & 0.021422 \\
+ROE & 25,156 & 0.446160 & 0.006426 & 0.001467 & 0.000034 & 0.002230 \\
+Gross margin & 25,242 & 0.893463 & 0.000463 & 0.000393 & 0.000411 & 0.000352 \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\tablefooter{The parallel block has 3 columns; Innov, Innov\textsubscript{eq}, and RDI blocks each have 1 column. Within each outcome all four models share one complete-case frame requiring non-missing values of the outcome, ln(1 + R\&D expense), RDI, YoY R\&D growth, Innov, Innov\textsubscript{eq}, and controls, giving $N = 25{,}245$ / $25{,}156$ / $25{,}242$ as in the main RDI-inclusive regression. ROE's $N = 25{,}156$ exceeds Table~\ref{tabS10}'s 25,155 by one firm-year (firm 688192, 2021) whose next-year ROE is $-34.9\%$ but whose next-year revenue growth and gross margin are missing: Table~\ref{tabS11} requires only next-year ROE, whereas Table~\ref{tabS10} also fixes next-year revenue growth. Baseline includes Fin, five financial controls, and industry/year fixed effects and excludes RDI and text length.}
+\end{table}
+
+
+\vspace{4pt}
+
+
+\begin{table}[H]
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Baseline switching, firm fixed effects, and interaction/nonlinearity robustness.\label{tabS12}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\begin{tabular}{P{1.50cm}P{4.20cm}P{3.80cm}P{3.80cm}P{3.86cm}}
+\toprule
+\textbf{Panel} & \textbf{Setting and probe} & \textbf{Revenue growth} & \textbf{ROE} & \textbf{Gross margin} \\
+\midrule
+A & B1 excl. RDI (main) --- 3-axis composite & $\Delta R^{2}$ 0.000093; UB 0.000481; T1-s/T1-s & $\Delta R^{2}$ 0.000057; UB 0.000308; T1-s/T2 & $\Delta R^{2}$ 0.000058; UB 0.000138; T1-s/T3 \\
+A & B1 excl. RDI (main) --- 3-axis parallel & $\Delta R^{2}$ 0.000671; UB 0.001696; T2/T2 & $\Delta R^{2}$ 0.001122; UB 0.001937; T2/T3 & $\Delta R^{2}$ 0.000068; UB 0.000167; T1-s/T3 \\
+A & B2 incl. RDI --- 3-axis composite & $\Delta R^{2}$ 0.000004; UB 0.000232; T1-s/T1-s & $\Delta R^{2}$ 0.000116; UB 0.000428; T1-s/T2 & $\Delta R^{2}$ 0.000044; UB 0.000113; T1-s/T3 \\
+A & B2 incl. RDI --- 3-axis parallel & $\Delta R^{2}$ 0.000090; UB 0.000631; T1-s/T1-s & $\Delta R^{2}$ 0.000852; UB 0.001606; T2/T3 & $\Delta R^{2}$ 0.000060; UB 0.000148; T1-s/T3 \\
+A & Raw Fin comp. baseline --- 3-axis composite & $\Delta R^{2}$ 0.000070; UB 0.000421; T1-s/T1-s & $\Delta R^{2}$ 0.000070; UB 0.000333; T1-s/T3 & $\Delta R^{2}$ 0.000063; UB 0.000141; T1-s/T2 \\
+A & Raw Fin comp. baseline --- 3-axis parallel & $\Delta R^{2}$ 0.000616; UB 0.001529; T1-s/T2 & $\Delta R^{2}$ 0.000876; UB 0.001610; T2/T3 & $\Delta R^{2}$ 0.000074; UB 0.000163; T1-s/T3 \\
+\midrule
+B (FE) & Firm + year FE, excl. RDI, 3-axis composite & 0.000013 ($p=0.708$) & 0.000017 ($p=0.657$) & 0.000073 ($p=0.285$) \\
+B (FE) & Firm + year FE, excl. RDI, 3-axis par. & 0.000156 ($p=0.618$) & 0.000031 ($p=0.951$) & 0.000132 ($p=0.567$) \\
+B (FE) & Firm + year FE, incl. RDI, 3-axis composite & 0.000003 ($p=0.865$) & 0.000015 ($p=0.677$) & 0.000078 ($p=0.268$) \\
+B (FE) & Firm + year FE, incl. RDI, 3-axis par. & 0.000216 ($p=0.457$) & 0.000026 ($p=0.961$) & 0.000148 ($p=0.518$) \\
+B (FE) & Firm + year FE, excl. RDI, RDI alone (ref.) & 0.032666 ($p<0.001$) & 0.000546 ($p=0.029$) & 0.000823 ($p=0.054$) \\
+B (Int.) & RDI $\times$ F2 specificity & $b=-0.2315$ (0.2940); $p=0.431$; $\Delta R^{2}=0.000031$ & $b=0.0335$ (0.1131); $p=0.767$; $\Delta R^{2}=0.000002$ & $b=0.0340$ (0.0715); $p=0.635$; $\Delta R^{2}=0.000002$ \\
+B (Int.) & RDI $\times$ L2 3-axis composite & $b=-0.4463$ (0.2752); $p=0.105$; $\Delta R^{2}=0.000155$ & $b=0.0246$ (0.1134); $p=0.828$; $\Delta R^{2}=0.000002$ & $b=-0.0053$ (0.0634); $p=0.934$; $\Delta R^{2}=0.000000$ \\
+B (Int.) & RDI squared & $b=-0.1188$ (0.1615); $p=0.462$; $\Delta R^{2}=0.000041$ & $b=-0.0244$ (0.0622); $p=0.695$; $\Delta R^{2}=0.000006$ & $b=-0.0572$ (0.0317); $p=0.071$; $\Delta R^{2}=0.000026$ \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\tablefooter{Notes: UB = one-sided 95\% upper bound; T1-s = T1 sufficient. Panel A reports $\Delta R^{2}$, UB (97.5th percentile of 1,000 firm-cluster bootstraps), and main-bound and relative-bound verdicts in the Qwen primary arm ($N=21{,}242$, 4,800 firms). On B1 and B2, $\delta_{\mathrm{rel}}$ is $0.1\times$ the same-frame RDI increment (0.0016001 / 0.0002728 / 0.0000279). The raw Fin baseline replaces composite Fin with the five controls, log text length, debt-to-asset ratio, operating cash flow/revenue, and current ratio; its $\delta_{\mathrm{rel}}$ values are 0.0014912 / 0.0000863 / 0.0000584, corresponding to RDI increments of 0.014912 / 0.000863 / 0.000584. Panel B (FE) reports within-firm $\Delta R^{2}$ and joint Wald $p$ values after two-way fixed-effect absorption, with firm-cluster standard errors and baseline controls ($N=21{,}242$). Panel B (Int.) uses pooled OLS on B1 plus RDI with industry and year fixed effects and firm-cluster SEs; parentheses give cluster SEs, and RDI, F2, and the three-axis composite are within-year $z$-scored. Verdicts use unrounded values. All 30 fixed-effects rows and 9 interaction rows are in Table S8 (Panels B and C).}
+\end{table}
+
+
+\vspace{4pt}
+
+
+\begin{table}[H]
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Measured anchors and scenario parameters for cost and misuse-loss accounting.\label{tabS13}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\begin{tabular}{P{3.60cm}P{2.50cm}P{5.40cm}P{5.55cm}}
+\toprule
+\textbf{Parameter} & \textbf{Symbol} & \textbf{Measured anchor (source convention)} & \textbf{Scenario parameter (non-measured)} \\
+\midrule
+GPU time per score & $t_{\mathrm{auto}}$ & Qwen mean 7.21 s, median 7.11 s; Gemma mean 7.40 s, median 7.20 s (latency log); serial $\approx 14.61$ s/doc & --- \\
+Total scoring machine time & $H_{\mathrm{total}}$ & Qwen 42.57 GPU$\cdot$h, Gemma 43.67 GPU$\cdot$h (21,256 / 21,255 records, total 86.24 GPU$\cdot$h) & Local server with 8 RTX 5060 Ti (16 GB/card) GPUs; no cloud API cost \\
+Tokens and evidence/doc & tokens / evid. & Prompt mean 2,861 (Qwen) / 3,281 (Gemma); completion 195 / 188; evidence 6.88 / 4.96 & Measured means (rounded to integer) \\
+Unit compute cost & $c_{\mathrm{auto}}$ & --- (not a measured procurement item) & Scenario: $r_{\mathrm{gpu}} = 2.0$ CNY/GPU$\cdot$h $\to$ two-model $c_{\mathrm{auto}} \approx 0.0081$ CNY/doc \\
+Full human read cost & $t_{\mathrm{full}}$ / $c_{\mathrm{full}}$ & --- (full manual reading not timed) & Scenario: $t_{\mathrm{full}} = 12$ min/doc, wage 60 CNY/h (1 CNY/min) $\to$ $c_{\mathrm{full}} = 12$ CNY/doc \\
+Review cost per doc & $t_{\mathrm{rev}}$ / $c_{\mathrm{rev}}$ & Verbatim evidence hit rate 98.94\% (anchored) & Scenario: $t_{\mathrm{rev}} = 3$ min/doc $\to$ $c_{\mathrm{rev}} = 3$ CNY/doc \\
+Review trigger rates & $p_{\mathrm{base}} + p_{\mathrm{trig}}$ & --- (scenario management parameters) & Scenario: $p_{\mathrm{base}} = 5\% + p_{\mathrm{trig}} = 5\%$, total 10\% \\
+Expected misuse loss & $L_{\mathrm{misuse}}$ & ST $\Delta$AUC UB $<0.01$; increment bounds in Table S4 & Scenario: increase in misuse probability per decision times loss per event; no assumed business mean \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
+
+\vspace{4pt}
+
+
+\section*{Supplementary Note SN1: Sample Denominators, Branch Reconciliation, and Two-Model Aggregation}
+
+
+A note on denominators: the Qwen scoring log contains 21,256 physical records, one extra because a firm-year that failed initial parsing succeeded on retry; after deduplicating by firm-year and keeping valid records, the valid count is unchanged at 21,242. Percentages throughout the paper use firm-years as the denominator.
+
+\textbf{Reconciliation of the without-text branch.} Of the 30,052 extracted text files, 6,809 belong to FY2018--2019 outside the estimation window, leaving only 23,243 txt files in FY2020--2024, which is itself smaller than FULL(K)'s 25,468 regressable firm-years. The 4,213 gap closes exactly into three components: 92 already-extracted txt files not recorded in the length table, 35 downloaded full reports whose MD\&A was not extracted into txt, and 4,086 firm-years whose reports are not covered in the original download library for that fiscal year. The true loss of text downloaded locally but not entering regressions is only 127 observations (3.0\%), while 97.0\% stems from raw corpus download coverage (23,306 raw full texts within the window). The yearly missing share declines monotonically from 27.7\% in 2020 to 10.0\% in 2024; all bridge identities and yearly details are in Table S1.
+
+
+
+\textbf{Selection differences.} The with-text group is substantially larger in firm size (mean 22.30 vs. 20.77, standardized mean difference SMD = $+1.273$), whereas the without-text group has higher mean next-year revenue growth, ROE, and gross margin (20.10\% vs. 8.99\%, 15.12\% vs. 3.03\%, and 33.21\% vs. 28.22\%), with Welch $p < 0.001$ for all variables except leverage. The financial index Fin is similar across the two groups (mean 0.43 vs. 0.44, SMD $= -0.141$). Our target population is therefore firm-years with retrievable MD\&A text and measurable R\&D intensity, not all regressable listed firms unconditionally; common-support truncation and size-stratification checks are reported in Section 4.4 and Tables S7--S8, and full selection differences in Table S1.
+
+\textbf{Denominator of the two-model mean}: the two-model mean score averages available model scores on each observation, giving a frame of 21,255. Only \textbf{30 firm-years (0.14\%) are scored by a single available model} (17 scored only by Qwen and 13 scored only by Gemma), and the intersection with both models valid is 21,225.
+
+\textbf{Averaging-order difference}: the two-model three-axis composite in the main regression composites the three axes within each model before averaging across models, whereas the composite row in the parallel comparison of Section 4.2 (main-text Table 4) averages the axes across models before forming the composite. On revenue growth these two orders yield 0.000102 and 0.000105 ($\Delta = 3 \times 10^{-6}$) with identical tri-state verdicts. We take the first as the formal primary convention and the second for displaying parallel-structure comparisons, reporting both in table notes.
+
+\textbf{Limits of confidence fields}: Gemma's self-reported confidence takes only six values across the full frame, all within 0.8--1.0 (0.90 accounts for 52.6\% and 0 values below 0.60 occur), whereas Qwen has 2,183 rows (10.3\%) below 0.60. Consequently only 2 rows have a cross-model mean confidence below 0.60, making confidence-based stratification non-discriminating under the two-model mean. Robustness results filtering on low confidence are therefore always restricted to the Qwen primary arm (19,059 high-confidence rows and 2,183 low-confidence rows).
+
+
+
+\section*{Supplementary Note SN2: Bound Calibration, Simulation Checks, Multiple-Testing Families, and Weighting}
+
+
+This note records the full pre-specified execution, calibration, simulation, and multiple-testing rules referenced in Sections 2.2 and 3.3, together with exact bootstrap intervals and weighting derivations.
+
+Three execution rules prevent post hoc flexibility. First, \textbf{T1 is determined solely by whether the CI upper bound falls below the given bound $\delta$}, either $\delta_{\mathrm{main}}$ or $\delta_{\mathrm{rel}}$, with no additional requirement on MDE\textsubscript{80}. Every cell still reports MDE\textsubscript{80} and the flip probability $P(\Delta R^{2} > \delta_{\mathrm{main}})$. T1 is subdivided into sufficient-power exclusion, where MDE\textsubscript{80} is below $\delta_{\mathrm{main}}$, and low-power narrow intervals, where MDE\textsubscript{80} is at or above $\delta_{\mathrm{main}}$; only sufficient-power exclusions support strong-exclusion claims. Second, because $\Delta R^{2}$ in nested models is non-negative, we use only the \textbf{one-sided 95\% upper bound}, which is more conservative than a two-sided 95\% equivalence bound from two one-sided tests (TOST). Third, the classification rule is fixed and is never overridden by a flip probability below $0.05$ when the CI upper bound implies T2.
+
+
+
+The tri-state rule is \textbf{exhaustive and mutually exclusive}: classification involves only the upper bound and MDE\textsubscript{80}, and the two threshold comparisons cover all combinations, so every cell falls into exactly one of T1, T2, and T3. A simulation of 200,000 replications examines misclassification properties using MDE\textsubscript{80} values measured on the primary estimation sample. The parameter grid is released with the reproducibility package. When the true effect is twice the main bound ($\delta_{\mathrm{true}} = 2\delta_{\mathrm{main}} = 0.0032$), the proportion misclassified as T1 is only \textbf{0.27\%} (0.002665); when the true increment lies below the bound, the probability of classification into T1 approaches 1, matching T1's objective of excluding increments above $\delta_{\mathrm{main}}$.
+
+\textbf{Interval estimation}: all main $\Delta R^{2}$ values are computed with pooled OLS on the same estimation frame (starting baseline B1 above; alternative baseline B2 adds RDI to B1). Firm fixed effects extensions absorb firm and year fixed effects with firm-clustered standard errors, using as within-increment denominator the outcome total sum of squares after exact two-way projection absorption of fixed effects; interaction and nonlinear terms are within-year $z$-scored before multiplication or squaring. Regression coefficients use firm-clustered standard errors, and intervals and decision quantities for $\Delta R^{2}$ use a firm-cluster bootstrap that resamples whole firms 1,000 times. Each cell reports the 95\% interval, MDE\textsubscript{80} inverted from a non-central $F$ distribution at 80\% power, and the flip probability $P(\Delta R^{2} > \delta_{\mathrm{main}})$. Joint blocks report cluster-robust Wald statistics and $p$ values. Bootstrap resampling uses a fixed seed of 20261221. All 1,000 resample index sets are drawn once in the parent process, so parallel dispatch never changes any resample outcome.
+
+
+
+\textbf{Mechanical increments}: a parallel probe with $k$ columns adds $k - 1$ more regressors than a composite probe, generating a mechanical null increment of $E[\Delta R^{2}] = k/n$ from the extra $k$ columns. Section 4.1 reports both raw parallel/composite ratios and net ratios after subtracting $k/n$.
+
+\textbf{Exact bootstrap 95\% intervals behind Figure 2A.} On 1,000 firm-cluster resamples, parallel versus composite intervals are: revenue growth [0.012448, 0.021881] vs. [0.004201, 0.009901] (non-overlapping); ROE [0.001594, 0.003822] vs. [0.000001, 0.000570] (non-overlapping); and gross margin [0.000290, 0.000861] vs. [0.000122, 0.000557] (overlapping, reflecting proximity to the $k/n$ mechanical floor).
+
+\textbf{Boundaries of multiple-testing correction}:
+\begin{enumerate}
+\item \textbf{Tri-state verdicts do not screen by $p$ values and therefore neither produce $q$ values nor undergo BH correction.} They compare each cell's own upper 95\% bound, MDE\textsubscript{80}, and pre-fixed bound (main-text Table 1); family-level false-exclusion risk across simultaneous cells is constrained jointly by exogenous bound calibration, internal grading within T1, and reporting flip probabilities per cell.
+\item \textbf{BH for single-coefficient significance}: on the \textbf{Qwen primary arm ($N = 21{,}242$)}, the Benjamini--Hochberg (BH) procedure is applied once to the \textbf{$3 \times 5 = 15$ single-coefficient $t$ tests} (the three-axis composite plus the four single axes of information, progress, risk, and digital across three outcomes). Length-sensitivity analysis applies BH to the $p$ values of joint Wald tests within each (length specification $\times$ outcome) family; the two families are never mixed in citation.
+\item \textbf{BH for joint-block Wald tests}: BH is applied once across the \textbf{12 joint tests} (two arms $\times$ three outcomes $\times$ three-axis / four-axis parallel) listed in Table S5, and $q$ values are reported alongside unadjusted $p$ values.
+\item \textbf{BH for out-of-sample DM tests}: results of the structured-layer full parallel horse race are reported in Section 4.1; its tests undergo a \textbf{single global BH across 81 tests} (9 models $\times$ 3 outcomes $\times$ 3 baseline benchmarks) (main-text Ref.~24). Comparisons of semantic-layer OOS predictions against RDI are reported in Section 4.3, with BH applied \textbf{separately per outcome family of seven non-RDI models' DM tests}. Every $q$ cited in the text states its family.
+\end{enumerate}
+
+\textbf{Selection-correction method}: we estimate a Logit propensity model for whether MD\&A text is present (pseudo-$R^{2} = 0.635$, maximum weight after 1\% / 99\% trimming of 152.7); this model exhibits near-complete separation and fails to converge under two solvers, yielding a \textbf{Kish effective sample size (ESS) of 5,327, only 25.1\% of the Qwen frame of 21,242}. Because weighted regression minimizes weighted sums of squares, which is not on strictly the same scale as the unweighted $R^{2}$ used to calibrate $\delta_{\mathrm{main}}$, weighted results are used to test whether conclusion directions reverse (Section 4.4) and are not fed directly into three-state threshold verdicts.
+
+\textbf{Untrimmed propensity-score weighting.} Re-weighting the with-text group using the Logit propensity model for text availability (pseudo-$R^{2} = 0.635$, max weight 152.7 after 1\% / 99\% trimming; Qwen weighted $N = 21{,}242$ with ESS $= 5{,}327$, retaining only 25.1\% of the sample) gives weighted single-column increments of the three-axis composite of 0.000200 / 0.000166 / 0.000102. Three-axis parallel weighted $\Delta R^{2}$ on revenue growth and gross margin stays small (Qwen 0.000396 / 0.000124; two-model 0.000338 / 0.000151), whereas ROE parallel increases under re-weighting (Qwen 0.001425; two-model 0.002036). Because weighted regression minimizes weighted sum of squares (baseline $R^{2}$ on ROE changes from 0.399 to 0.353, off the unweighted scale used to calibrate $\delta_{\mathrm{main}}$), ESS is low, and cross-solver numerical bandwidth reaches $5.5 \times 10^{-6}$, we treat weighted results only as a descriptive check of whether conclusions change direction rather than judging threshold crossings directly. Because the propensity model is nearly completely separated and has no exclusion restriction, we do not extrapolate with a Heckman two-step procedure (point-estimate comparisons in Table S7, Panel A).
+
+\textbf{Common-support truncated IPW.} We apply $1/p$ weights with 95th-percentile trimming in three support regions: the natural overlap $[0.0065, 1.0]$ with $N = 21{,}219$, $PS \in [0.1, 0.9]$ with $N = 6{,}154$, and $PS \in [0.2, 0.8]$ with $N = 2{,}730$. Trimming lowers the maximum weight from 152.7 to \textbf{1.5--2.8} and raises ESS/$N$ to \textbf{94.5\%--98.5\%}; even untrimmed $1/p$ weights give ESS/$N$ of 83.3\%--90.0\% inside these supports. Size balance improves under $1/p$ weights, with size SMD falling from 0.180 to $-0.011$ in the overlap region and from 0.309 and 0.321 to 0.177 and 0.225 in the other two regions. Residual size imbalance remains roughly 0.11--0.25, so trimming mitigates tail concentration rather than achieving full balance. Weighted increments of the three-axis composite stay small across all schemes: 0.000125--0.000331 for revenue growth, 0.000163--0.000535 for ROE, and 0.000103--0.000195 for gross margin. Most schemes keep 95\% cluster-bootstrap upper bounds below the main bound. The narrowest support, $PS \in [0.2, 0.8]$, widens upper bounds to 0.0007--0.0028 because of smaller $N$, yet point estimates remain below $0.00035$. Bootstraps hold given weights fixed without re-estimating the propensity model, so intervals reflect sampling variation conditional on those weights. \textbf{No truncation scheme magnifies the weighted three-axis composite increment to a substantive size}; full CIs and balance diagnostics are in Table S7, Panel B.
+
+\textbf{Size stratification.} Within-year tertiles of firm size (small, medium, and large, with $N \approx 5{,}266$--$8{,}077$ per group) estimated under unweighted B1 give three-axis composite increments that are \textbf{all T1 sufficient under the main bound}, with upper bounds of 0.000123--0.001015 and MDE\textsubscript{80} below the main bound. These increments equal 0.2\%--18.4\% of within-stratum RDI increments. Under within-stratum relative bounds of $0.1$ times the within-stratum RDI increment, only revenue-growth strata remain T1 sufficient under both bounds, while ROE and gross margin shift to T3. In extreme quintiles (smallest Q1 with $N = 2{,}362$ and largest Q5 with $N = 4{,}806$), revenue growth and ROE in Q1 fall into T3 because smaller $N$ pushes MDE\textsubscript{80} above the main bound. Their point estimates nevertheless stay small at 0.000048 and 0.000058, consistent with the tertile results (full table in Table S8, Panel A).
+
+\textbf{Full Wald, transition, and resolution details behind Section 4.2.}
+
+\textbf{Single-column probe verdicts.} Combining the three-axis composite with the three single axes gives 12 single-column cells (3 outcomes $\times$ 4 single-column probes). Under the \textbf{main bound $\delta_{\mathrm{main}}$ and the Qwen primary arm}, all \textbf{12 cells are T1 sufficient}, with upper bounds between 0.000037 and 0.001453 and MDE\textsubscript{80} between 0.000039 and 0.000330. Under the two-model mean, 11 of the 12 cells are T1 sufficient; the sole exception is the digital single axis on ROE, whose upper bound of 0.001606 exceeds $\delta_{\mathrm{main}}$ by only $6 \times 10^{-6}$ (less than quantile-noise magnitude of about $5 \times 10^{-5}$) and is therefore classified as T2 by rule---a typical on-the-boundary case. Per-cell estimates for the three retained single axes are released in the package.
+
+
+
+\textbf{Scale boundaries of exclusion.} Excluding $\delta_{\mathrm{main}}$ means excluding contributions close to one-tenth of the anchor outcome's RDI increment. On each outcome's own relative scale $\delta_{\mathrm{rel}}$, however, only three-axis composite on revenue growth (upper bound 0.000481 against $\delta_{\mathrm{rel}} = 0.0016001$) among Qwen's 12 single-column cells maintains dual-bound consistent T1 sufficient; most other single-column cells shift to T2 or T3 as the bound tightens. Our precise statement is therefore that \textbf{on revenue growth, where both bounds agree, the semantic three-axis composite is sufficiently excluded above 0.1 times the RDI increment; on ROE and gross margin, increments of that size are excluded only under the absolute main bound $\delta_{\mathrm{main}}$}, rather than claiming that increments are mathematically zero or that one-tenth of RDI increment can be excluded at every relative scale. For parallel blocks in T2, we likewise never equate non-significance with exclusion.
+
+
+
+Under the two-model mean, the sole low-power narrow-interval cell is four-axis parallel on revenue growth, with upper bound $0.001514 < \delta_{\mathrm{main}}$ but MDE\textsubscript{80} $= 0.002006 > \delta_{\mathrm{main}}$. It is flagged separately in main-text Figure 3 and Table S4 and is not cited in conclusions. Instead, the formal revenue-growth parallel reference under the two-model mean is the three-axis parallel cell, with upper bound 0.001415 and MDE\textsubscript{80} of 0.001375.
+
+
+
+\textbf{Narrowing after re-judgment under the relative bound.} Applying $\delta_{\mathrm{rel}}$ directly to the same interval upper bounds and MDE\textsubscript{80} values (threshold-independent quantities, so no re-sampling is needed), Qwen's nine cells move from 5 T1 / 3 T2 / 1 T3 under the main bound to \textbf{1 T1 / 2 T2 / 6 T3} under the relative bound (the sole T1 being three-axis composite on revenue growth), and the two-model arm moves from 7 / 2 / 0 to \textbf{3 T1 / 1 T2 / 5 T3} (of these three T1 cells, only three-axis composite and three-axis parallel on revenue growth are T1 sufficient; four-axis parallel on revenue growth is T1 narrow and is not cited as strong exclusion).
+
+
+
+Each state transition has a specific cause. First, \textbf{gross margin shifts to T3 because of statistical resolution constraints}: its $\delta_{\mathrm{rel}} = 0.0000279$ lies below the cell's MDE\textsubscript{80} of $0.000039$, equaling only 72\% of MDE\textsubscript{80} and falling below the smallest increment reliably resolvable at 80\% power, which by rule places it in the T3 undecidable state. The T1 verdict under $\delta_{\mathrm{main}}$ cannot be extrapolated to that relative scale because $\delta_{\mathrm{main}}$ is 5.7 times this cell's RDI increment. Second, \textbf{ROE shifts to T2 indeterminate}: $\delta_{\mathrm{rel}} = 0.0002728$ exceeds MDE\textsubscript{80} of $0.000223$, so design power is sufficient, but the three-axis composite upper bound of 0.000308 exceeds $\delta_{\mathrm{rel}}$ by about $3.5 \times 10^{-5}$ and prevents excluding remaining signal above the relative bound. Third, \textbf{only revenue growth agrees under both calibrations}, since $\delta_{\mathrm{rel}} = 0.0016001$ and $\delta_{\mathrm{main}} = 0.0016$ differ by only $10^{-7}$. Hence strong-exclusion statements in the abstract and conclusions cover only the three-axis composite on revenue growth. For ROE and gross margin, we report exclusion under the absolute main bound $\delta_{\mathrm{main}}$ alongside the relative-bound verdict. Out-of-sample $R^{2}$ and credit $\Delta$AUC boundaries involve no $\Delta R^{2}$ threshold verdicts and are unaffected by bound calibration. Baseline switching, fixed effects, and interaction extensions are given in Section 4.4, Table~\ref{tabS12}.
+
+
+
+\textbf{Significance is not crossing the substantive bound.} We run firm-clustered joint Wald tests on three-axis and four-axis parallel blocks and apply one BH correction across \textbf{12 tests} (two arms $\times$ three outcomes $\times$ three/four axes): all 12 joint blocks are significant, with BH $q$ all at or below \textbf{0.0118}, yet significance only indicates non-zero coefficients inside a block rather than exceeding a substantive bound---Qwen's significant three-axis parallel blocks on revenue growth and ROE ($\chi^{2} = 14.43$ and $36.42$) still have upper bounds in T2. The same holds at the single-coefficient level: in the 15-test BH family of main regressions, the three-axis composite coefficient on gross margin has $q = 0.0025$ (highly significant), yet $\Delta R^{2}$ is only 0.000058 with upper bound 0.000138, whereas three-axis composite on revenue growth has $q = 0.1965$ (insignificant) while its increment is likewise confined inside the substantive bound by the upper bound. Statistical significance tests whether an effect differs from zero, whereas tri-state classification tests whether a substantively sized increment is excluded: the two complement rather than replace each other (full statistics in Table S5).
+
+
+
+\textbf{Efficiency gains from dropping exploratory axes.} Adding the \textit{prog} axis increases joint-block increments by only $4.1 \times 10^{-5}$ (revenue growth), $6 \times 10^{-6}$ (ROE), and approximately 0 (gross margin), while raising the minimum detectable effect of the four-axis block by about 31\%, 32\%, and 32\% relative to the three-axis block. Because three-axis and four-axis frames have identical numbers of firm-years (dropping \textit{prog} loses no observations), Gate 2's exclusion of F4 and F5 yields pure statistical benefit: Qwen's revenue-growth parallel block moves from T3 (undecidable, requiring $N \approx 26{,}600$) at four axes to a T2 decidable interval at three axes, and the two-model mean moves from a four-axis low-power narrow interval to T1 sufficient for three-axis parallel.
+
+
+
+\section*{Supplementary Note SN3: Out-of-Sample DM, Credit Power, and Robustness Derivations}
+
+
+This note reports complete out-of-sample DM family statistics, credit $\Delta$AUC power decomposition, and baseline-switching, fixed-effect, and input-perturbation derivations referenced in Sections 4.3 and 4.4.
+
+Empirical results consistently show that semantic scores do not outperform RDI out of sample. On the semantic rolling out-of-sample frame ($N = 17{,}680$ across all three outcomes), the rolling test compares eight models per outcome; apart from the RDI baseline itself, all \textbf{21 rows of DM statistics relative to RDI are positive (+1.03 to +3.99, positive values meaning larger error)}, and the \textbf{15 L2 cells} formed by five L2 probes (four single axes plus four-axis parallel) $\times$ three outcomes \textbf{are all positive as well}. Applying BH correction within each outcome family of seven tests gives $q = 0.0007$--$0.0034$ for the five revenue-growth L2 cells, all significantly worse than RDI. On ROE, the \textit{info}, \textit{prog}, and \textit{risk} probes have $q = 0.0454$ and are significantly worse, while four-axis parallel and \textit{digital} have $q = 0.0686$ and $q = 0.2263$. On gross margin, $q$ values span 0.2465--0.3030. \textbf{None of the 15 L2 cells beats the RDI baseline, and 8 are significantly worse after BH adjustment at $q \leq 0.0454$.} Full model-by-model comparisons are released in the package. Together with the in-sample bounds in Section 4.2, this rules out insufficient in-sample power causing missed detection as an alternative explanation: on out-of-sample prediction, the semantic layer provides no increment beyond RDI, giving a negative answer to RQ1.
+
+\textbf{Parallel credit signal.} When all three axes enter simultaneously relative to the Fin baseline, pooled fixed-effect and random-effects $\Delta$AUC are both \textbf{$+0.0153$}, with SE $= 0.0050$, 95\% CI [0.0055, 0.0250], $z = 3.06$, and unadjusted $p = 0.0022$. This remains significant after BH correction within the five-test L2 pooled subfamily (BH $q = \mathbf{0.0111}$) and aligns in direction with H2's information-retention effect. The yearly point estimates are uneven: they are $-0.0004$ in 2021, $+0.0359$ in 2022, $+0.0060$ in 2023, and $+0.0167$ in 2024, for a four-year total of only 99 events, with 10--43 events per year. Annual sample sizes, event counts, standard errors, and 95\% CIs are reported in Table S9.
+
+
+
+Why can a low-event sample of only 99 positive cases yield a significant pooled gain? Neither mere low-power luck nor strong evidence alone summarizes this pattern, for three econometric reasons. First, \textbf{paired standard errors of $\Delta$AUC are much smaller than single-model AUC standard errors}. Rankings from the Fin baseline and the augmented logit model are highly correlated on the same firms, so DeLong paired covariance cancels much of the common variance. Pooled SE is therefore only 0.0050, and yearly SEs range narrowly from 0.0060 to 0.0207 (Table S9). The pooled MDE\textsubscript{80} of $0.0139$ is below the point estimate of $0.0153$, implying about 86\% power at the point estimate rather than a fluke of a low-power test. Second, \textbf{no significant yearly heterogeneity is detected}. The random-effects heterogeneity statistic is $Q = 2.61$ with 3 degrees of freedom and $p \approx 0.46$, and $I^{2} = 0$. Given their standard errors in Table S9, 2022's higher point estimate remains statistically compatible with 2024's estimate, although it is also true that positive signal comes mainly from 2022 and 2024 while 2021 is slightly negative and 2023's CI crosses zero. Third, \textbf{the signal is specific to parallel structure rather than the composite}. Compressing the same three axes into a composite drops $\Delta$AUC back to $+0.0009$, indicating that parallel representation captures directional differences averaged away in the composite. We nevertheless treat this as an \textbf{exploratory observation}: 99 events provide thin yearly support, the sample comes from a single exchange, comparisons used subfamily-level BH correction, and there is no independent replication. We therefore \textbf{do not use it as a basis for credit decisions}, leaving verification over longer event series and Shanghai samples to future work. Full yearly and pooled details for all arms are in Table S9 and the reproducibility package.
+
+This section examines the robustness of our bounds from four angles: baseline specification and functional form, firm fixed effects, input-reading perturbations, and sample-selection mechanisms. Core results on baseline switching, fixed effects, and interaction extensions are consolidated in Table~\ref{tabS12}.
+
+Three conclusions emerge from Panel A of Table~\ref{tabS12}. First, \textbf{after controlling for RDI in baseline B2, the remaining L2 increment shrinks further}. On revenue growth, three-axis composite $\Delta R^{2}$ drops from 0.000093 to \textbf{0.000004} with upper bound 0.000232; on ROE and gross margin the values are 0.000116 with upper bound 0.000428 and 0.000044 with upper bound 0.000113. All three remain T1 sufficient under the main bound, while under the relative bound only revenue growth remains T1 sufficient. Simultaneously, three-axis parallel on revenue growth under B2 also enters T1 under both bounds, with $\Delta R^{2} = 0.000090$, upper bound $0.000631 < \delta_{\mathrm{rel}} = 0.0016001$, and MDE\textsubscript{80} $= 0.001351 < \delta_{\mathrm{rel}}$. Once RDI is entered separately, the upper bound on the net remaining contribution of the three semantic axes to revenue growth therefore \textbf{remains bounded below one-tenth} of the RDI increment. Second, \textbf{replacing composite Fin with raw financial components leaves both the tri-state pattern and dual-bound strong exclusion unchanged}. Across all three baselines, strong exclusion on revenue growth holds under both bounds, and ROE and gross margin remain T2 or T3 under the relative bound, matching main-text Table 4. Third, \textbf{RDI itself provides a useful tri-state reference}. Its increment of 0.016001 over B1 has upper bound 0.020745 above $\delta_{\mathrm{main}}$ and is judged T2, because this test asks whether RDI lies below one-tenth of its own increment; we never apply exclusion interpretations to the RDI benchmark.
+
+\textbf{Fixed effects and interactions.} Using firm and year two-way fixed effects with firm-cluster standard errors, we test within-firm variation: within-firm Wald tests for the L2 three-axis composite and three-axis parallel \textbf{are insignificant across all three outcomes whether or not the baseline includes RDI ($p > 0.26$ throughout)}. With the RDI-inclusive baseline, $p$ values are 0.865, 0.677, and 0.268 for the three-axis composite and 0.457, 0.961, and 0.518 for three-axis parallel, with a maximum within $\Delta R^{2}$ of only 0.000216. By contrast, standalone RDI on the same frame retains a within-firm increment of \textbf{0.0327 ($p < 0.001$)} on revenue growth. Thus the small $10^{-4}$-scale pooled L2 increments mainly accompany long-run between-firm differences rather than within-firm performance drivers. For comparison, three-input parallel on revenue growth has a within $\Delta R^{2}$ of 0.0283 (equal-weight composite 0.0054, both $p < 0.001$), so the parallel advantage partly persists within firms. Nor do we detect synergy or nonlinearity of high RDI $\times$ high specificity in pooled baselines: $p$ values for RDI $\times$ F2 specificity are 0.431 / 0.767 / 0.635, for RDI $\times$ three-axis composite 0.105 / 0.828 / 0.934, and for $\mathrm{RDI}^{2}$ 0.462 / 0.695 / 0.071, with maximum added $\Delta R^{2}$ of only 0.000155 (less than one-tenth of $\delta_{\mathrm{main}}$). Specification extensions, perturbations, and weighting evidence jointly show that L2 text scores have a narrow and clear predictive boundary, placing their position squarely in disclosure governance and audit indexing.
+
+\textbf{Input perturbation tests.} When the truncation cap increases from 9,000 to 12,000 characters, 1,135 texts that hit the cap are re-scored (749 still hit the new cap); field-level $\rho_{\mathrm{s}}$ are \textbf{0.848--0.976} and all 15 $\Delta R^{2}$ cells keep the same sign with a maximum difference of only \textbf{$3.5 \times 10^{-5}$}, while only F6 (risk disclosure) moves by $\geq 1$ band for \textbf{30.5\%} of documents. Changing the prompt from v1 to v2 raises $\rho$ against human ratings on all fields on the same gold standard ($\Delta\rho$ \textbf{+0.086 to +0.379}). In the start-shift perturbation (2,000-character earlier start on 600 documents, window still strictly 9,000 characters with 78\% overlap), $\rho_{\mathrm{s}}$ for F1/F2/F3/F5/F7 are \textbf{0.904--0.945} (F1 0.942 and F7 0.945), while F6 drops to \textbf{0.770}, moves $\geq 1$ band for \textbf{21.5\%}, and shifts mean by $+0.0522$. The field structure is clear: F1 and F2 concentrate in the front part of MD\&A and are robust to window perturbation, whereas F6 risk statements are scattered across the whole text and sensitive to reading position; F6 must therefore be bound to fixed window and start-position rules when used for review prompts. Start perturbation provides field-level evidence only on 600 documents, and $10^{-4}$-level $\Delta R^{2}$ is unpowered in that subsample.
+
+
+
+\section*{Supplementary Note SN4: Prompt-Anchor Diagnostics of F1 Cross-Model Scale Drift}
+
+
+\textbf{Where F1's drastic scale drift comes from.} Raw score distributions on the two-model overlap frame ($N = 21{,}225$) reveal the mechanism. Gemma's scores are tightly squeezed at the bottom: mean 0.127, median 0.04 (4 points on a 100-point scale), and interquartile range only [0.03, 0.06] (3--6 points, IQR of just 0.03), with \textbf{83.8\% of samples below 0.20 (20 points)}. Qwen's scores cluster in the middle-high range: mean 0.716, median 0.72 (72 points), interquartile range [0.62, 0.88], with \textbf{92.3\% of samples above 0.45 (45 points)}. This pattern maps directly onto anchor text in the prompt: novelty, risk disclosure, and digital transformation all carry explicit numeric score lines in the prompt (for example, risk disclosure specifies ``naming a risk object 40 points, explaining impact adds 30, proposing mitigation adds 30, no risk statement 0 points''), \textbf{whereas F1 is specified only by an abstract definition---``information content of R\&D disclosure, counting verifiable items''---without specifying how many items map to which score band}. F1 band assignment is therefore left entirely to the generic five-band quota table. Adjacent bands in that generic quota table leave room for interpretation: one band is ``45--64: only mentions R\&D direction or target name, without quantification,'' and another is ``0--19: this dimension genuinely has no content, score 0--10.'' Gemma's median of 4 sits exactly at the midpoint of the latter band, suggesting that it classifies many routine R\&D statements into the 0--10 band; Qwen's median of 72 falls in the 65--84 band, classifying similar statements into middle-high bands. \textbf{The drift therefore reflects divergent tier assignments caused by the prompt's generic quota lacking field-specific anchors on F1, together with scale compression, rather than a complete absence of shared understanding between the two models.} Because three-quarters of Gemma's observations are compressed into a 0.03-wide band with many tied ranks, Pearson correlation and ranking resolution are further depressed.
+
+
+
+\textbf{Why within-year $z$-scoring alone is insufficient: three layers of isolation.} Within-year $z$-scoring aligns only means and standard deviations and cannot recover ranking information compressed into the 3--6 point interval. We therefore enforce three constraints. (1) \textbf{Do not use $z$-scored F1 alone as an independently reliable measure}---cross-model comparisons report $\rho_{\mathrm{s}}$, $\rho_{\mathrm{p}}$, and ICC simultaneously, with raw F1 explicitly marked as failing in main-text Table 3; F1 enters only the equal-weight info axis alongside cross-model-consistent F2 (ICC = 0.891) and F3 (ICC = 0.814), yielding an info axis with cross-model $\rho_{\mathrm{s}} = 0.722$ and ICC = 0.756 and a three-axis composite with $\rho_{\mathrm{s}} = 0.824$ and ICC = 0.859. (2) \textbf{Construct clarity and single-instrument validity corroborate each other}---F1 has the highest two-human $\alpha$ among all seven fields at 0.848 and Qwen's human alignment $\rho$ is 0.826, showing that R\&D information volume is clear to humans and that cross-model drift mainly comes from Gemma's band placement; the main analysis pre-fixes the Qwen primary arm, with the two-model arm serving as consistency check, and tri-state exclusion of the three-axis composite is identical under both arms. (3) \textbf{Never share raw-score thresholds across models}---all governance thresholds (Section 5.2) are built on evidence sentences or within-year $z$ scores, never treating 0--1 raw bands as a common scale. Adding an explicit item-to-score-line mapping for F1 of the kind already given for risk disclosure could further narrow cross-model band gaps and is left as future measurement work.
+
+
+
+\section*{Supplementary Note SN5: Cost--Misuse Function and Break-Even Derivation}
+
+
+\textbf{Cost--misuse trade-off.} Keeping scores confined to the governance positions above requires more than principled advice to use with caution: it requires comparing labor costs saved by automation against expected losses from out-of-bounds misuse. Below, we parameterize this constraint with a cost function and a break-even condition.
+
+Suppose an institution processes $N$ annual reports per year under a hybrid flow of automated scoring plus partial review. Its annual total cost can be written as:
+\begin{equation}
+C(N) = N \cdot c_{\mathrm{auto}} + N \cdot (p_{\mathrm{base}} + p_{\mathrm{trig}}) \cdot c_{\mathrm{rev}} + L_{\mathrm{misuse}},
+\end{equation}
+Here $c_{\mathrm{auto}} = t_{\mathrm{auto}} \cdot r_{\mathrm{gpu}}$ is automated compute cost per report, with $t_{\mathrm{auto}}$ the per-report machine time and $r_{\mathrm{gpu}}$ the combined GPU-hour depreciation and electricity rate. The term $c_{\mathrm{rev}} = w_{\mathrm{h}} \cdot t_{\mathrm{rev}}$ is the labor cost of one evidence-sentence review, combining hourly reviewer wage $w_{\mathrm{h}}$ and review duration $t_{\mathrm{rev}}$. Routine spot-check and triggered-review rates are $p_{\mathrm{base}}$ and $p_{\mathrm{trig}}$. Expected misuse loss is $L_{\mathrm{misuse}} = N \cdot l_{\mathrm{e}} \cdot E[L_{\mathrm{unit}}]$, where $l_{\mathrm{e}}$ is the probability of misuse in an inappropriate decision stage and $E[L_{\mathrm{unit}}]$ is the average loss per misuse event, such as expected loss from wrongly approving or rejecting a credit facility. The reference benchmark is full manual reading cost, $C_{\mathrm{human}}(N) = N \cdot c_{\mathrm{full}} = N \cdot w_{\mathrm{h}} \cdot t_{\mathrm{full}}$, with $t_{\mathrm{full}}$ the manual MD\&A reading time per report.
+
+Table~\ref{tabS13} separates \textbf{measured anchors from this study} from \textbf{scenario parameters}: values in the right column are not measured labor hours or financial expenditures from our study, but demonstration settings into which an institution can substitute its own parameters.
+
+\textbf{Break-even accounting (demonstration based on the above scenario parameters)}: substituting the table's scenario values gives $c_{\mathrm{auto}} \approx 0.0081$ CNY/doc, $c_{\mathrm{full}} = 12$ CNY/doc, and $c_{\mathrm{rev}} = 3$ CNY/doc. At a combined review rate of 10\%, operating cost of the hybrid flow is $c_{\mathrm{auto}} + 0.1 \times c_{\mathrm{rev}} \approx 0.308$ CNY/doc, about \textbf{2.6\% of full manual reading} (operating cost saving of about \textbf{97.4\%}). This ratio is insensitive to compute unit prices: even if the combined GPU-hour rate varies from 0.5 to 5 CNY/GPU$\cdot$h and review time from 2 to 5 minutes per case, automated-side costs remain tiny and total cost is dominated by human review.
+
+Net operating cost saved per document by the hybrid flow over full manual reading is $S = c_{\mathrm{full}} - [c_{\mathrm{auto}} + (p_{\mathrm{base}} + p_{\mathrm{trig}}) \cdot c_{\mathrm{rev}}]$, which is $S \approx 11.69$ CNY/doc under our scenario parameters. Let $\Delta L_{\mathrm{misuse}}$ denote the annual increase in expected misuse loss from applying scores to prediction decisions. \textbf{The break-even condition is then clear: whenever the average increase in expected misuse loss per document, $\Delta L_{\mathrm{misuse}}/N$, is smaller than the net saving $S$, the hybrid flow yields positive net economic benefit; once $\Delta L_{\mathrm{misuse}}/N > S$, misuse losses outweigh the labor savings.} This is the economic reason scores must be strictly confined to specific uses: marginal compute cost saved by automated scoring is tiny, while the loss of a single erroneous loan approval or erroneous platform delisting is orders of magnitude larger. Confining scores to evidence review and disclosure governance essentially spends a very small review cost to push down $l_{\mathrm{e}}$ (probability of misuse), thereby protecting against large tail losses.
+
+
+
+\end{document}
