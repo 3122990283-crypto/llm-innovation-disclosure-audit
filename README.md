@@ -1,6 +1,6 @@
 # Supplementary Material & Reproducibility Package
 
-**Paper**: Representation Precedes Weighting: Boundaries and Implications of LLM Innovation Disclosure Scores for Digital Business Decisions
+**Paper**: Representation Precedes Weighting: Boundaries and Implications of LLM Innovation Disclosure Scores for Socio-Technical Decision Systems
 
 **Authors**: Fei Zhou, Shuang Zhai, Feiyang Zhao (Chongqing Institute of Engineering)
 

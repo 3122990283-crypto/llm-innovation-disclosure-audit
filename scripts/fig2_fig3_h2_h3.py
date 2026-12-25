@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""图 2（H2 样本内+样本外双面板）与图 3（H3 三态定界森林图），JTAER 英文 Times 风格。
+"""图 2（H2 样本内+样本外双面板）与图 3（H3 三态定界森林图），英文 Times 风格。
 
 数据全部运行时读已核验 CSV（Panel A CI 来自 compute_h2_panelA_ci.py 的 1,000 次公司簇 bootstrap）。
 图 3 不画已撤回的 δ_lit；参考线为 δ_main 与各结局 δ_rel，右侧双列色块分别给主界/相对界判定。
